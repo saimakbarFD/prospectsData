@@ -508,7 +508,7 @@
     "dalmerconstruction"
    ],
    "desc": "carpenter's hands on a table saw, dark",
-   "photographer": "Minh Đức|meanduck"
+   "photographer": "Minh \u0110\u1ee9c|meanduck"
   },
   {
    "id": "photo-1556156653-e5a7c69cc263",
@@ -1327,10 +1327,12 @@
   {
    "id": "photo-1681853108586-f29b4ef5c0fb",
    "topics": [
-    "moving & handyman service-landscaping"
+    "moving & handyman service-landscaping",
+    "lawn care green lawn fence house"
    ],
    "demos": [
-    "geminigenerallaborlogistics"
+    "geminigenerallaborlogistics",
+    "thelawnbarber"
    ],
    "desc": "Grassy yard with wood fence and house",
    "photographer": "Giorgio Trovato (@giorgiotrovato)"
@@ -1388,7 +1390,7 @@
     "interstatepropertysolutions"
    ],
    "desc": "modern beige duplex with two garages",
-   "photographer": "Danielle-Claude Bélanger|dcbelanger"
+   "photographer": "Danielle-Claude B\u00e9langer|dcbelanger"
   },
   {
    "id": "photo-1769409302549-48176f1b0c3f",
@@ -1476,7 +1478,7 @@
     "przexteriors"
    ],
    "desc": "Overcast sky above a residential neighborhood of rooftops, PRZ Exteriors Mesquite TX",
-   "photographer": "ESMA // 에스마|esima1311"
+   "photographer": "ESMA // \uc5d0\uc2a4\ub9c8|esima1311"
   },
   {
    "id": "photo-1793922014224-ca6db8d65e73",
@@ -1652,7 +1654,7 @@
     "metroplexhousedoctors"
    ],
    "desc": "carpenter working wood in a workshop",
-   "photographer": "Minh Đức"
+   "photographer": "Minh \u0110\u1ee9c"
   },
   {
    "id": "photo-1630444945993-ffe41629055e",
@@ -1759,7 +1761,7 @@
     "montecristofencing"
    ],
    "desc": "Two rustic wooden fence posts with wire",
-   "photographer": "aurélie sgnl",
+   "photographer": "aur\u00e9lie sgnl",
    "username": "entre2vue"
   },
   {
@@ -1909,11 +1911,13 @@
   {
    "id": "photo-1561831710-3a8abd9657cf",
    "topics": [
-    "landscaping hero"
+    "landscaping hero",
+    "lawn care hero Florida house palms striped lawn"
    ],
    "demos": [
     "greenparadisesolutions",
-    "marlinpressurewashing"
+    "marlinpressurewashing",
+    "thelawnbarber"
    ],
    "desc": "White house with palm trees and lawn in Florida",
    "photographer": "Tessa Edmiston"
@@ -2049,7 +2053,7 @@
     "montelawncare"
    ],
    "desc": "person relaxing on a lounge chair in a green garden",
-   "photographer": "Dušan Tizić"
+   "photographer": "Du\u0161an Tizi\u0107"
   },
   {
    "id": "photo-1782613064276-750c3a3ccdec",
@@ -2766,10 +2770,12 @@
   {
    "id": "photo-1630709437016-ee675b9b29b8",
    "topics": [
-    "lawn care service: hero: orange ride-on lawn mower on green grass, wide"
+    "lawn care service: hero: orange ride-on lawn mower on green grass, wide",
+    "lawn care ride-on mower"
    ],
    "demos": [
-    "yourlawnwecare"
+    "yourlawnwecare",
+    "thelawnbarber"
    ],
    "desc": "hero: orange ride-on lawn mower on green grass, wide",
    "photographer": "Zac Gudakov|zacgudakov"
@@ -2949,7 +2955,7 @@
     "cocohomeservices"
    ],
    "desc": "Cleaner steam-cleaning a tiled bathroom wall",
-   "photographer": "Aurum Gebäudereinigung Kassel"
+   "photographer": "Aurum Geb\u00e4udereinigung Kassel"
   },
   {
    "id": "photo-1758523670969-dd1b1254062d",
@@ -3228,6 +3234,105 @@
    ],
    "desc": "house cleaning after: tidy bright living room, tan sofa, wood floor",
    "photographer": "Kara Eads|karaeads"
+  },
+  {
+   "id": "photo-1683316924890-6a8c5ab10d29",
+   "topics": [
+    "lawn care about worker string trimming yard"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1605117882932-f9e32b03fea9",
+   "topics": [
+    "lawn care edging walkway"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1784641337536-329644723325",
+   "topics": [
+    "lawn care trimmed hedge house"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1590820292118-e256c3ac2676",
+   "topics": [
+    "lawn mowing push mower"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1779636489748-c66b48a94c39",
+   "topics": [
+    "lawn care edging string trimmer sidewalk"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1792475247918-9e75c96f8314",
+   "topics": [
+    "lawn care hedge trimming"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1777225858021-4b985e29c204",
+   "topics": [
+    "lawn care garden bed"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1635628001185-d4437faea3e1",
+   "topics": [
+    "lawn care leaf cleanup wheelbarrow"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1734079692160-fcbe4be6ab96",
+   "topics": [
+    "lawn care yard cleanup wheelbarrow"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1777428762787-03867c2013a6",
+   "topics": [
+    "lawn care front yard"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
+  },
+  {
+   "id": "photo-1583608205776-bfd35f0d9f83",
+   "topics": [
+    "lawn care Florida home lawn"
+   ],
+   "demos": [
+    "thelawnbarber"
+   ]
   }
  ],
  "examplePairs": [
