@@ -2,7 +2,7 @@
  "slug": "willisrenovations",
  "title": "Willis Renovations | General Contractor in San Antonio, TX",
  "description": "Willis Renovations offers kitchen and bath remodels, flooring, patios, painting and home repairs in San Antonio, TX. Free estimates. Call (210) 874-8263.",
- "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@f0bf06bf42ba83eb10cb5b8c3a268d1b8bd2c36b/thelawnbarber/favicon.webp",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@08b00e1d91e11b82cf887201d554c34a6913834e/willisrenovations/favicon.webp",
  "demo": {
   "presets": {
    "gencon": {
@@ -265,12 +265,80 @@
     "accentHi": "#D4A27C",
     "bright": "#D4A27C"
    },
-   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@f0bf06bf42ba83eb10cb5b8c3a268d1b8bd2c36b/thelawnbarber/logo.webp",
-   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@f0bf06bf42ba83eb10cb5b8c3a268d1b8bd2c36b/thelawnbarber/logo-dark.webp",
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@08b00e1d91e11b82cf887201d554c34a6913834e/willisrenovations/logo.webp",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@08b00e1d91e11b82cf887201d554c34a6913834e/willisrenovations/logo-dark.webp",
    "logoHeight": "",
    "logoMark": "",
-   "images": {},
-   "credits": [],
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1560185008-37a6ea85a4d4?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1567507145544-da3fe1b4f8f9?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1559647746-9b2f216d2dc3?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1788204366064-622462bc0d25?auto=format&fit=crop&q=70&w=900",
+    "benefit-2": "https://images.unsplash.com/photo-1792630861888-8dd18579d7f8?auto=format&fit=crop&q=70&w=900",
+    "service-kitchens": "https://images.unsplash.com/photo-1782105000530-aae334d16e68?auto=format&fit=crop&q=70&w=900",
+    "service-bathrooms": "https://images.unsplash.com/photo-1682888818696-906287d759f5?auto=format&fit=crop&q=70&w=900",
+    "service-flooring": "https://images.unsplash.com/photo-1622936063167-e32e9f955438?auto=format&fit=crop&q=70&w=900",
+    "service-patios": "https://images.unsplash.com/photo-1643857880448-a46e0ad132fe?auto=format&fit=crop&q=70&w=900",
+    "service-painting": "https://images.unsplash.com/photo-1789841417999-67a24a247c90?auto=format&fit=crop&q=70&w=900",
+    "service-repairs": "https://images.unsplash.com/photo-1761986757577-140af8859587?auto=format&fit=crop&q=70&w=900",
+    "service-carpentry": "https://images.unsplash.com/photo-1593430980369-68efc5a5eb34?auto=format&fit=crop&q=70&w=900",
+    "project-0": "https://images.unsplash.com/photo-1683629357963-adf2b1fa9ad9?auto=format&fit=crop&q=70&w=1100",
+    "project-1": "https://images.unsplash.com/photo-1560449752-3fd4bdbe7df0?auto=format&fit=crop&q=70&w=1100"
+   },
+   "credits": [
+    {
+     "n": "Francesca Tosolini",
+     "u": "fromitaly"
+    },
+    {
+     "n": "Simone Impei",
+     "u": "frizz"
+    },
+    {
+     "n": "Brett Jordan",
+     "u": "brett_jordan"
+    },
+    {
+     "n": "Pawel Czerwinski",
+     "u": "pawel_czerwinski"
+    },
+    {
+     "n": "Josh Lemmon",
+     "u": "wolfie_website"
+    },
+    {
+     "n": "Franco Debartolo",
+     "u": "francotheshooter"
+    },
+    {
+     "n": "Zac Gudakov",
+     "u": "zacgudakov"
+    },
+    {
+     "n": "Ernys",
+     "u": "ernys"
+    },
+    {
+     "n": "carsyn Damron",
+     "u": "carsyndamron"
+    },
+    {
+     "n": "Barney Goodman",
+     "u": "bgoodpic"
+    },
+    {
+     "n": "Derrick Pare",
+     "u": "derrickpare"
+    },
+    {
+     "n": "Pickawood",
+     "u": "pickawood"
+    },
+    {
+     "n": "Brian Zajac",
+     "u": "brianzajac"
+    }
+   ],
    "showTemplatePanel": false,
    "areaGroups": [
     {

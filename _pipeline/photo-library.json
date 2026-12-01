@@ -508,7 +508,7 @@
     "dalmerconstruction"
    ],
    "desc": "carpenter's hands on a table saw, dark",
-   "photographer": "Minh \u0110\u1ee9c|meanduck"
+   "photographer": "Minh Đức|meanduck"
   },
   {
    "id": "photo-1556156653-e5a7c69cc263",
@@ -1307,7 +1307,8 @@
     "moving & handyman service-painting"
    ],
    "demos": [
-    "geminigenerallaborlogistics"
+    "geminigenerallaborlogistics",
+    "willisrenovations"
    ],
    "desc": "Person painting a wall with a roller",
    "photographer": "Barney Goodman (@bgoodpic)"
@@ -1390,7 +1391,7 @@
     "interstatepropertysolutions"
    ],
    "desc": "modern beige duplex with two garages",
-   "photographer": "Danielle-Claude B\u00e9langer|dcbelanger"
+   "photographer": "Danielle-Claude Bélanger|dcbelanger"
   },
   {
    "id": "photo-1769409302549-48176f1b0c3f",
@@ -1478,7 +1479,7 @@
     "przexteriors"
    ],
    "desc": "Overcast sky above a residential neighborhood of rooftops, PRZ Exteriors Mesquite TX",
-   "photographer": "ESMA // \uc5d0\uc2a4\ub9c8|esima1311"
+   "photographer": "ESMA // 에스마|esima1311"
   },
   {
    "id": "photo-1793922014224-ca6db8d65e73",
@@ -1629,7 +1630,8 @@
     "drywall repair"
    ],
    "demos": [
-    "metroplexhousedoctors"
+    "metroplexhousedoctors",
+    "willisrenovations"
    ],
    "desc": "man plastering a wall with a trowel",
    "photographer": "Derrick Pare"
@@ -1654,7 +1656,7 @@
     "metroplexhousedoctors"
    ],
    "desc": "carpenter working wood in a workshop",
-   "photographer": "Minh \u0110\u1ee9c"
+   "photographer": "Minh Đức"
   },
   {
    "id": "photo-1630444945993-ffe41629055e",
@@ -1761,7 +1763,7 @@
     "montecristofencing"
    ],
    "desc": "Two rustic wooden fence posts with wire",
-   "photographer": "aur\u00e9lie sgnl",
+   "photographer": "aurélie sgnl",
    "username": "entre2vue"
   },
   {
@@ -2053,7 +2055,7 @@
     "montelawncare"
    ],
    "desc": "person relaxing on a lounge chair in a green garden",
-   "photographer": "Du\u0161an Tizi\u0107"
+   "photographer": "Dušan Tizić"
   },
   {
    "id": "photo-1782613064276-750c3a3ccdec",
@@ -2672,7 +2674,8 @@
     "remodel service-bathrooms: remodeled bathroom marble vanity green cabinets"
    ],
    "demos": [
-    "remyremodeling"
+    "remyremodeling",
+    "willisrenovations"
    ]
   },
   {
@@ -2955,7 +2958,7 @@
     "cocohomeservices"
    ],
    "desc": "Cleaner steam-cleaning a tiled bathroom wall",
-   "photographer": "Aurum Geb\u00e4udereinigung Kassel"
+   "photographer": "Aurum Gebäudereinigung Kassel"
   },
   {
    "id": "photo-1758523670969-dd1b1254062d",
@@ -3333,6 +3336,138 @@
    "demos": [
     "thelawnbarber"
    ]
+  },
+  {
+   "id": "photo-1560185008-37a6ea85a4d4",
+   "topics": [
+    "bright kitchen island brown cabinets"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "bright kitchen island brown cabinets",
+   "n": "Francesca Tosolini",
+   "u": "fromitaly"
+  },
+  {
+   "id": "photo-1567507145544-da3fe1b4f8f9",
+   "topics": [
+    "man drilling wooden plank renovation"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "man drilling wooden plank renovation",
+   "n": "Simone Impei",
+   "u": "frizz"
+  },
+  {
+   "id": "photo-1559647746-9b2f216d2dc3",
+   "topics": [
+    "measuring tape planning"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "measuring tape planning",
+   "n": "Brett Jordan",
+   "u": "brett_jordan"
+  },
+  {
+   "id": "photo-1788204366064-622462bc0d25",
+   "topics": [
+    "white wall molding trim detail"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "white wall molding trim detail",
+   "n": "Pawel Czerwinski",
+   "u": "pawel_czerwinski"
+  },
+  {
+   "id": "photo-1792630861888-8dd18579d7f8",
+   "topics": [
+    "renovated living room gray walls hardwood"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "renovated living room gray walls hardwood",
+   "n": "Josh Lemmon",
+   "u": "wolfie_website"
+  },
+  {
+   "id": "photo-1782105000530-aae334d16e68",
+   "topics": [
+    "bright kitchen island white cabinets"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "bright kitchen island white cabinets",
+   "n": "Franco Debartolo",
+   "u": "francotheshooter"
+  },
+  {
+   "id": "photo-1622936063167-e32e9f955438",
+   "topics": [
+    "installer working on floor"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "installer working on floor",
+   "n": "Ernys",
+   "u": "ernys"
+  },
+  {
+   "id": "photo-1643857880448-a46e0ad132fe",
+   "topics": [
+    "covered patio stone columns Texas"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "covered patio stone columns Texas",
+   "n": "carsyn Damron",
+   "u": "carsyndamron"
+  },
+  {
+   "id": "photo-1593430980369-68efc5a5eb34",
+   "topics": [
+    "wood built-in bookshelves"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "wood built-in bookshelves",
+   "n": "Pickawood",
+   "u": "pickawood"
+  },
+  {
+   "id": "photo-1683629357963-adf2b1fa9ad9",
+   "topics": [
+    "white luxury kitchen marble (3D render)"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "white luxury kitchen marble (3D render)",
+   "n": "Brian Zajac",
+   "u": "brianzajac"
+  },
+  {
+   "id": "photo-1560449752-3fd4bdbe7df0",
+   "topics": [
+    "living room wood floors bookshelf"
+   ],
+   "demos": [
+    "willisrenovations"
+   ],
+   "desc": "living room wood floors bookshelf",
+   "n": "Francesca Tosolini",
+   "u": "fromitaly"
   }
  ],
  "examplePairs": [
