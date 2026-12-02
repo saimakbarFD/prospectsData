@@ -1,0 +1,376 @@
+{
+ "slug": "lealfamilylandscaping",
+ "title": "Leal & Family Landscaping | Landscaping & Lawn Care in Fort Myers, FL",
+ "description": "Leal & Family Landscaping LLC: landscape installation, sod, mulch and rock beds, palm trimming and lawn care in Fort Myers, FL. Call (239) 603-1459 for a free estimate.",
+ "favicon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cpath%20d%3D%22M4%2048A28%2028%200%200%201%2060%2048Z%22%20fill%3D%22%235FD3BC%22/%3E%3Crect%20x%3D%224%22%20y%3D%2252%22%20width%3D%2256%22%20height%3D%224%22%20rx%3D%222%22%20fill%3D%22%235FD3BC%22/%3E%3Crect%20x%3D%2221%22%20y%3D%2225%22%20width%3D%227%22%20height%3D%2223%22%20fill%3D%22%230E2E2B%22/%3E%3Crect%20x%3D%2221%22%20y%3D%2241%22%20width%3D%2221%22%20height%3D%227%22%20fill%3D%22%230E2E2B%22/%3E%3Cpath%20d%3D%22M28%2027C29%2017%2038%2011%2047%2012C46%2022%2038%2028%2028%2027Z%22%20fill%3D%22%232BA58F%22/%3E%3C/svg%3E",
+ "demo": {
+  "presets": {
+   "landscaping": {
+    "label": "Landscaping",
+    "noun": "Landscaping",
+    "demoBrand": "Leal & Family Landscaping",
+    "announce": "Free estimates · Now booking landscaping in {city} and nearby towns",
+    "eyebrow": "{city} landscaping",
+    "h1": [
+     "Yards that",
+     "look good",
+     "all year."
+    ],
+    "sub": "Landscape installs, sod, mulch and rock beds, palm trimming and weekly lawn care for {city} homes. A family run crew that shows up on time and leaves your yard clean.",
+    "badge": {
+     "big": "Family run",
+     "small": "landscaping"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Free estimates",
+     "Family owned and run",
+     "Clean finish every visit"
+    ],
+    "ticker": [
+     [
+      "Free estimates",
+      "Booking now"
+     ],
+     [
+      "Landscaping",
+      "Design & install"
+     ],
+     [
+      "Sod",
+      "Fresh, even lawns"
+     ],
+     [
+      "Mulch & rock",
+      "Clean beds"
+     ],
+     [
+      "Palms",
+      "Trimmed & tidy"
+     ],
+     [
+      "Fort Myers",
+      "Serving now"
+     ]
+    ],
+    "sunTitle": [
+     "Plan",
+     "Plant",
+     "Maintain"
+    ],
+    "benefits": [
+     {
+      "t": "Plants that handle Florida heat",
+      "d": "We pick palms, shrubs and ground cover that thrive in Southwest Florida sun and rain, so your yard stays green with less work."
+     },
+     {
+      "t": "Clean lines and tidy beds",
+      "d": "Sharp edges, fresh mulch or rock and neat borders that make the whole front of your home look finished."
+     },
+     {
+      "t": "A family crew you can count on",
+      "d": "The same family run crew every visit. We show up when we say and clean up before we leave."
+     }
+    ],
+    "stepsTitle": "How it works",
+    "stepsSub": "Simple, clear and planned around your schedule.",
+    "steps": [
+     {
+      "t": "Free estimate",
+      "d": "We walk your yard with you and listen to what you want done."
+     },
+     {
+      "t": "Clear price",
+      "d": "You get the plan and the price up front. No pressure and no surprises."
+     },
+     {
+      "t": "We get to work",
+      "d": "We plant, lay sod, refresh beds or trim, then leave the yard clean."
+     }
+    ],
+    "baTitle": "Before and after.",
+    "baSub": "Example photos. Your finished yards will go here.",
+    "baTabs": [],
+    "galleryTitle": "The kind of yards we take on",
+    "cmpTitle": "Doing it yourself vs. calling Leal & Family",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Weekends lost to yard work in the heat",
+     "Plants that burn out in the summer sun",
+     "Patchy grass and weedy beds",
+     "Hauling mulch, rock and debris yourself",
+     "The yard gets away from you in rainy season"
+    ],
+    "good": [
+     "Your weekends back",
+     "Plants picked for Florida weather",
+     "Even sod and clean, weed free beds",
+     "We haul it in and haul the mess out",
+     "A regular schedule so the yard stays sharp"
+    ],
+    "svcTitle": "Landscaping and lawn care, done right",
+    "svcSub": "For {city} homes and businesses.",
+    "services": [
+     {
+      "slug": "landscape-installation",
+      "name": "Landscape design & installation",
+      "d": "New beds, shrubs, palms and flowers planned around your home and planted to last in Florida weather."
+     },
+     {
+      "slug": "lawn-care",
+      "name": "Lawn mowing & edging",
+      "d": "Even cuts and crisp edges on a weekly or every other week schedule, with clippings blown off hard surfaces."
+     },
+     {
+      "slug": "sod-installation",
+      "name": "Sod installation",
+      "d": "Old, patchy grass removed and fresh St. Augustine or other sod laid for a full, even lawn."
+     },
+     {
+      "slug": "mulch-rock",
+      "name": "Mulch & rock beds",
+      "d": "Fresh mulch or decorative rock, weed barrier and clean borders that keep beds neat for months."
+     },
+     {
+      "slug": "palm-trimming",
+      "name": "Palm & tree trimming",
+      "d": "Dead fronds, seed pods and low branches cut back so palms and trees look healthy and tidy."
+     },
+     {
+      "slug": "hedge-trimming",
+      "name": "Hedge & shrub trimming",
+      "d": "Hedges and shrubs shaped and cleaned up so the front of your home looks sharp."
+     },
+     {
+      "slug": "yard-cleanup",
+      "name": "Yard cleanups",
+      "d": "Overgrown yards, storm debris and leaves cleared and hauled away so you can start fresh."
+     }
+    ],
+    "sticker": {
+     "top": "{city}, {state}",
+     "big": "Landscaping",
+     "band": "Family run"
+    },
+    "reviews": [
+     {
+      "q": "They redid our front beds with new plants and rock and it looks like a different house. On time, fair price and they cleaned up everything.",
+      "n": "Linda M."
+     },
+     {
+      "q": "Our lawn was half dead after the summer. They put in new sod and now it is thick and green. Great family crew to work with.",
+      "n": "Robert & Ann S."
+     },
+     {
+      "q": "They trim our palms and cut the grass every week. Always friendly, always tidy, and the yard has never looked better.",
+      "n": "Carlos D."
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What landscaping services do you offer?",
+      "a": "Landscape design and installation, sod, mulch and rock beds, palm and tree trimming, hedge trimming, yard cleanups and weekly lawn care. Tell us what your yard needs and we will take a look."
+     },
+     {
+      "q": "How does pricing work?",
+      "a": "After a free estimate you get a clear price based on the size of the yard, the plants and materials, and the work needed. No surprises."
+     },
+     {
+      "q": "Can you help pick plants for my yard?",
+      "a": "Yes. We suggest plants that fit your style, your budget and the Southwest Florida sun and rain, so they stay healthy."
+     },
+     {
+      "q": "Do you offer regular lawn care?",
+      "a": "Yes. Most customers choose weekly or every other week mowing, edging and trimming, so the yard always looks sharp."
+     },
+     {
+      "q": "Which areas do you serve?",
+      "a": "{city} and the nearby towns listed above. Call {phone} if you are not sure you are in range."
+     }
+    ],
+    "ctaTitle": "Book your free estimate",
+    "ctaSub": "Tell us what your yard needs and we will call you back to set up a visit.",
+    "formAsk": "What does your yard need?",
+    "heroTitle": [
+     "Beautiful yards,",
+     "built to last."
+    ],
+    "heroEyebrow": "Landscaping in {city}, {state}",
+    "projects": [
+     {
+      "t": "Front yard landscape refresh",
+      "cat": "Landscaping · {city}"
+     },
+     {
+      "t": "New sod and garden beds",
+      "cat": "Sod & beds · {city}"
+     }
+    ],
+    "steps4": [
+     {
+      "t": "Free estimate",
+      "d": "We walk your yard with you and listen to what you want done."
+     },
+     {
+      "t": "Clear plan & price",
+      "d": "You get the plants, materials and price up front. No pressure and no surprises."
+     },
+     {
+      "t": "Install day",
+      "d": "We plant, lay sod and finish the beds on the day we say, then clean up everything."
+     },
+     {
+      "t": "Keep it looking good",
+      "d": "Weekly or every other week lawn care and trimming so the yard stays sharp."
+     }
+    ],
+    "ctaBandTitle": "Ready for a yard you love?",
+    "ctaBandText": "Get a free estimate for your {city} yard. Call {phone} or send a request below."
+   }
+  },
+  "settings": {
+   "niche": "landscaping",
+   "brandName": "Leal & Family Landscaping",
+   "logoWord": "Leal & Family",
+   "logoShowName": true,
+   "owner": "Hernandez Perez",
+   "tagline": "Fort Myers, FL",
+   "city": "Fort Myers",
+   "state": "FL",
+   "zip": "",
+   "address": "",
+   "phone": "(239) 603-1459",
+   "email": "Leal_Familylandscaping@yahoo.com",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "areas": [
+    "Fort Myers",
+    "North Fort Myers",
+    "Cape Coral",
+    "Lehigh Acres",
+    "Iona",
+    "Estero",
+    "San Carlos Park",
+    "Bonita Springs",
+    "Fort Myers Beach",
+    "Sanibel"
+   ],
+   "colors": {
+    "primary": "#0E2E2B",
+    "accent": "#1F7A6C",
+    "highlight": "#5FD3BC",
+    "bright": "#5FD3BC"
+   },
+   "logoUrl": "",
+   "logoUrlDark": "",
+   "logoHeight": "",
+   "logoMark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><path d=\"M4 48A28 28 0 0 1 60 48Z\" fill=\"#5FD3BC\"/><rect x=\"4\" y=\"52\" width=\"56\" height=\"4\" rx=\"2\" fill=\"#5FD3BC\"/><rect x=\"21\" y=\"25\" width=\"7\" height=\"23\" fill=\"#0E2E2B\"/><rect x=\"21\" y=\"41\" width=\"21\" height=\"7\" fill=\"#0E2E2B\"/><path d=\"M28 27C29 17 38 11 47 12C46 22 38 28 28 27Z\" fill=\"#2BA58F\"/></svg>",
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1647157825867-dde35935639a?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1796184309427-f25d63b917bb?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1586358510202-c7b00924a0e8?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1775584049555-ed4018aef988?auto=format&fit=crop&q=70&w=900",
+    "benefit-2": "https://images.unsplash.com/photo-1782386963665-b83ce1d6752e?auto=format&fit=crop&q=70&w=900",
+    "service-landscape-installation": "https://images.unsplash.com/photo-1622383563227-04401ab4e5ea?auto=format&fit=crop&q=70&w=1100",
+    "service-lawn-care": "https://images.unsplash.com/photo-1458245201577-fc8a130b8829?auto=format&fit=crop&q=70&w=1100",
+    "service-sod-installation": "https://images.unsplash.com/photo-1792829370233-63a52a7632e6?auto=format&fit=crop&q=70&w=1100",
+    "service-mulch-rock": "https://images.unsplash.com/photo-1786550028419-2f6696405f60?auto=format&fit=crop&q=70&w=1100",
+    "service-palm-trimming": "https://images.unsplash.com/photo-1795059405661-e83404b840fb?auto=format&fit=crop&q=70&w=1100",
+    "service-hedge-trimming": "https://images.unsplash.com/photo-1617576683096-00fc8eecb3af?auto=format&fit=crop&q=70&w=1100",
+    "service-yard-cleanup": "https://images.unsplash.com/photo-1734079692160-fcbe4be6ab96?auto=format&fit=crop&q=70&w=1100",
+    "project-0": "https://images.unsplash.com/photo-1784293449032-200db587788c?auto=format&fit=crop&q=70&w=1100",
+    "project-1": "https://images.unsplash.com/photo-1636301587190-88cbb412fea0?auto=format&fit=crop&q=70&w=1100"
+   },
+   "credits": [
+    {
+     "n": "Sean Foster",
+     "u": "fosterious"
+    },
+    {
+     "n": "David Cayeros",
+     "u": "davca71"
+    },
+    {
+     "n": "Mick Haupt",
+     "u": "rocinante_11"
+    },
+    {
+     "n": "Emanuel Haas",
+     "u": "dermanuskript"
+    },
+    {
+     "n": "Erwin Bosman",
+     "u": "erwinbosman"
+    },
+    {
+     "n": "Jonathan Kemper",
+     "u": "jupp"
+    },
+    {
+     "n": "Daniel Watson",
+     "u": "danielwatsondesign"
+    },
+    {
+     "n": "Iain",
+     "u": "photoken123"
+    },
+    {
+     "n": "David Billington",
+     "u": "davelo"
+    },
+    {
+     "n": "Jim Luo",
+     "u": "jimluo"
+    },
+    {
+     "n": "Crystal Jo",
+     "u": "crystalsjo"
+    },
+    {
+     "n": "FRAEM GmbH",
+     "u": "fraem"
+    },
+    {
+     "n": "Tania Melnyczuk",
+     "u": "alphabetania"
+    }
+   ],
+   "showTemplatePanel": false,
+   "areaGroups": [
+    {
+     "t": "Fort Myers & Cape Coral",
+     "list": [
+      "Fort Myers",
+      "North Fort Myers",
+      "Cape Coral",
+      "Lehigh Acres",
+      "Iona"
+     ]
+    },
+    {
+     "t": "South Lee County",
+     "list": [
+      "Estero",
+      "San Carlos Park",
+      "Bonita Springs",
+      "Fort Myers Beach",
+      "Sanibel"
+     ]
+    }
+   ],
+   "bigWord": "LEAL & FAMILY"
+  },
+  "about": {
+   "title": "A family business, start to finish",
+   "sub": "{brand} is a family run landscaping company in {city}. We treat every yard like it is our own: careful work, honest prices and a clean finish.",
+   "points": [
+    "You talk to the family that does the work, not a call center.",
+    "Straight answers on price, timing and plant choices.",
+    "Serving {city}, Cape Coral, Estero and nearby towns."
+   ]
+  }
+ },
+ "design": "haven"
+}

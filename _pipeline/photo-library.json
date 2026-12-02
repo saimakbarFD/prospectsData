@@ -2041,7 +2041,8 @@
     "lawn care benefit-1"
    ],
    "demos": [
-    "montelawncare"
+    "montelawncare",
+    "lealfamilylandscaping"
    ],
    "desc": "green and black lawn mower on green grass",
    "photographer": "Daniel Watson"
@@ -3316,7 +3317,8 @@
     "lawn care yard cleanup wheelbarrow"
    ],
    "demos": [
-    "thelawnbarber"
+    "thelawnbarber",
+    "lealfamilylandscaping"
    ]
   },
   {
@@ -3468,6 +3470,150 @@
    "desc": "living room wood floors bookshelf",
    "n": "Francesca Tosolini",
    "u": "fromitaly"
+  },
+  {
+   "id": "photo-1647157825867-dde35935639a",
+   "topics": [
+    "blue florida house with palm trees, landscaped front yard"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "blue florida house with palm trees, landscaped front yard",
+   "n": "Sean Foster",
+   "u": "fosterious"
+  },
+  {
+   "id": "photo-1796184309427-f25d63b917bb",
+   "topics": [
+    "landscaper carrying string trimmer through tall grass"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "landscaper carrying string trimmer through tall grass",
+   "n": "David Cayeros",
+   "u": "davca71"
+  },
+  {
+   "id": "photo-1586358510202-c7b00924a0e8",
+   "topics": [
+    "pink hibiscus among foxtail fern"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "pink hibiscus among foxtail fern",
+   "n": "Mick Haupt",
+   "u": "rocinante_11"
+  },
+  {
+   "id": "photo-1775584049555-ed4018aef988",
+   "topics": [
+    "succulents on decorative stone bed"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "succulents on decorative stone bed",
+   "n": "Emanuel Haas",
+   "u": "dermanuskript"
+  },
+  {
+   "id": "photo-1782386963665-b83ce1d6752e",
+   "topics": [
+    "gloved hands planting seedlings"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "gloved hands planting seedlings",
+   "n": "Erwin Bosman",
+   "u": "erwinbosman"
+  },
+  {
+   "id": "photo-1622383563227-04401ab4e5ea",
+   "topics": [
+    "gloved hands planting a seedling"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "gloved hands planting a seedling",
+   "n": "Jonathan Kemper",
+   "u": "jupp"
+  },
+  {
+   "id": "photo-1792829370233-63a52a7632e6",
+   "topics": [
+    "aerial newly laid sod"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "aerial newly laid sod",
+   "n": "Iain",
+   "u": "photoken123"
+  },
+  {
+   "id": "photo-1786550028419-2f6696405f60",
+   "topics": [
+    "petunias mulch and rock bed"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "petunias mulch and rock bed",
+   "n": "David Billington",
+   "u": "davelo"
+  },
+  {
+   "id": "photo-1795059405661-e83404b840fb",
+   "topics": [
+    "trimming palm trees with pole"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "trimming palm trees with pole",
+   "n": "Jim Luo",
+   "u": "jimluo"
+  },
+  {
+   "id": "photo-1617576683096-00fc8eecb3af",
+   "topics": [
+    "pruning juniper shrub with shears"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "pruning juniper shrub with shears",
+   "n": "Crystal Jo",
+   "u": "crystalsjo"
+  },
+  {
+   "id": "photo-1784293449032-200db587788c",
+   "topics": [
+    "lush garden beds with flowers and rock path"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "lush garden beds with flowers and rock path",
+   "n": "David Billington",
+   "u": "davelo"
+  },
+  {
+   "id": "photo-1636301587190-88cbb412fea0",
+   "topics": [
+    "house with green lawn and garden"
+   ],
+   "demos": [
+    "lealfamilylandscaping"
+   ],
+   "desc": "house with green lawn and garden",
+   "n": "Tania Melnyczuk",
+   "u": "alphabetania"
   }
  ],
  "examplePairs": [
