@@ -1,0 +1,377 @@
+{
+ "slug": "abovebelowservices",
+ "title": "Above & Below Services | Lawn Care in Fort Myers, FL",
+ "description": "Above & Below Services offers lawn mowing, edging, hedge and palm trimming, mulch and yard cleanups in Fort Myers, FL. Free estimates. Call (239) 834-5360.",
+ "favicon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cpath%20d%3D%22M14%2031C13%2022%2010%2015%206%2010C14%2014%2018%2022%2019%2031Z%22%20fill%3D%22%236CC24A%22%2F%3E%3Cpath%20d%3D%22M27%2031C26%2020%2028%2011%2032%203C36%2011%2038%2020%2037%2031Z%22%20fill%3D%22%238BD65E%22%2F%3E%3Cpath%20d%3D%22M45%2031C46%2022%2050%2015%2058%2010C54%2015%2051%2022%2050%2031Z%22%20fill%3D%22%236CC24A%22%2F%3E%3Crect%20x%3D%223%22%20y%3D%2231%22%20width%3D%2258%22%20height%3D%225%22%20rx%3D%222.5%22%20fill%3D%22%23F4EBD6%22%2F%3E%3Cpath%20d%3D%22M32%2036V58M32%2044L22%2052M32%2044L42%2052M22%2052L17%2058M42%2052L47%2058M32%2050L27%2057M32%2050L37%2057%22%20stroke%3D%22%23EDB83D%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E",
+ "demo": {
+  "presets": {
+   "lawncare": {
+    "label": "Lawn care",
+    "noun": "Lawn Care",
+    "demoBrand": "Above & Below Services",
+    "announce": "Free estimates · Now booking lawn care in {city} and nearby towns",
+    "eyebrow": "{city} lawn care",
+    "h1": [
+     "Green lawns.",
+     "Sharp edges.",
+     "Every visit."
+    ],
+    "sub": "Mowing, edging, hedge and palm trimming and yard cleanups for {city} homes. We take care of your lawn from the top of the grass to the roots, so it stays thick and green all year.",
+    "badge": {
+     "big": "Top to roots",
+     "small": "lawn care"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Free estimates",
+     "Weekly & biweekly plans",
+     "Clean finish every visit"
+    ],
+    "ticker": [
+     [
+      "Free estimates",
+      "Booking now"
+     ],
+     [
+      "Mowing",
+      "Weekly & biweekly"
+     ],
+     [
+      "Edging",
+      "Sharp, clean lines"
+     ],
+     [
+      "Hedges",
+      "Trimmed to shape"
+     ],
+     [
+      "Palms",
+      "Neatly trimmed"
+     ],
+     [
+      "Fort Myers",
+      "Serving now"
+     ]
+    ],
+    "sunTitle": [
+     "Mow",
+     "Edge",
+     "Finish"
+    ],
+    "benefits": [
+     {
+      "t": "Sharp edges every visit",
+      "d": "We line up driveways, walkways and beds so the whole yard looks freshly cut, not just mowed."
+     },
+     {
+      "t": "Cut for Florida grass",
+      "d": "Mower height and schedule matched to St. Augustine and other warm season turf, so your lawn stays thick through the rainy season."
+     },
+     {
+      "t": "A clean finish",
+      "d": "Clippings blown off the driveway and sidewalks, gates closed, and nothing left behind but a tidy yard."
+     }
+    ],
+    "stepsTitle": "How it works",
+    "stepsSub": "Simple, clear and planned around your schedule.",
+    "steps": [
+     {
+      "t": "Free estimate",
+      "d": "We look at your yard and listen to what you want done."
+     },
+     {
+      "t": "Clear price",
+      "d": "You get the work and the price up front. No pressure and no surprises."
+     },
+     {
+      "t": "Fresh cut, clean finish",
+      "d": "We mow, edge, trim and clean up, then leave the yard looking sharp."
+     }
+    ],
+    "baTitle": "Before and after the cut.",
+    "baSub": "Example photos. Your finished yards will go here.",
+    "baTabs": [],
+    "galleryTitle": "The kind of yards we take on",
+    "cmpTitle": "Doing it yourself vs. calling Above & Below",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Weekends lost to mowing in the Florida heat",
+     "Uneven cuts and missed edges",
+     "Overgrown hedges and palms",
+     "Hauling clippings and fronds yourself",
+     "Skipping a week and the yard gets away from you"
+    ],
+    "good": [
+     "Your weekends back",
+     "Even cuts and sharp edges",
+     "Hedges and palms kept tidy",
+     "We blow it clean and haul the mess",
+     "A regular schedule so the yard stays fresh"
+    ],
+    "svcTitle": "Lawn care from the top down",
+    "svcSub": "Lawn care for {city} homes.",
+    "services": [
+     {
+      "slug": "lawn-mowing",
+      "name": "Lawn mowing",
+      "d": "Even, clean cuts on a weekly or every other week schedule, with clippings blown off hard surfaces."
+     },
+     {
+      "slug": "edging",
+      "name": "Edging & trimming",
+      "d": "Crisp lines along driveways, sidewalks and beds, plus string trimming around fences and trees."
+     },
+     {
+      "slug": "hedge-trimming",
+      "name": "Hedge & shrub trimming",
+      "d": "Hedges and shrubs shaped and tidied so the front of your home looks sharp."
+     },
+     {
+      "slug": "palm-trimming",
+      "name": "Palm trimming",
+      "d": "Dead and hanging fronds trimmed and hauled away so your palms look clean and healthy."
+     },
+     {
+      "slug": "mulch-beds",
+      "name": "Mulch & bed care",
+      "d": "Weeding, cleanup and fresh mulch to keep your beds neat and your plants healthy."
+     },
+     {
+      "slug": "yard-cleanup",
+      "name": "Yard & debris cleanups",
+      "d": "Leaves, fronds, branches and storm debris cleared, so your yard can start fresh."
+     },
+     {
+      "slug": "lawn-plans",
+      "name": "Weekly & biweekly plans",
+      "d": "Set a schedule once and we keep your lawn looking fresh all year."
+     }
+    ],
+    "sticker": {
+     "top": "{city}, {state}",
+     "big": "Lawn care",
+     "band": "Weekly & biweekly"
+    },
+    "reviews": [
+     {
+      "q": "Our lawn has never looked this good. The edges are sharp, the hedges are neat and they always blow everything clean before they leave.",
+      "n": "Linda M."
+     },
+     {
+      "q": "We were tired of mowing in the summer heat. Now the lawn gets cut every week without us thinking about it, and it stays thick and green.",
+      "n": "Rob & Jen T."
+     },
+     {
+      "q": "After a storm our yard was full of fronds and branches. They cleared it in one visit and trimmed the palms too. Fair price and easy to work with.",
+      "n": "Gary P."
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What lawn care services do you offer?",
+      "a": "Mowing, edging, string trimming, hedge and shrub trimming, palm trimming, mulch and bed care, and yard and debris cleanups. Tell us what your yard needs and we'll take a look."
+     },
+     {
+      "q": "How does pricing work?",
+      "a": "After a free estimate you get a clear price based on the size of your yard and the work needed. No surprises."
+     },
+     {
+      "q": "How often should my lawn be mowed in Fort Myers?",
+      "a": "In the rainy season most lawns need a cut every week. In the cooler months every other week is often enough. We'll suggest a schedule that fits your yard."
+     },
+     {
+      "q": "Do I need to be home when you come?",
+      "a": "No. As long as we can reach the yard and gates are unlocked, we take care of everything and leave it clean."
+     },
+     {
+      "q": "Which areas do you serve?",
+      "a": "{city} and the nearby towns listed above. Call {phone} if you're not sure you're in range."
+     }
+    ],
+    "ctaTitle": "Book your free estimate",
+    "ctaSub": "Tell us what your yard needs and we'll call you back to set up a visit.",
+    "formAsk": "What does your yard need?",
+    "heroTitle": [
+     "Lawn care that",
+     "rises above."
+    ],
+    "heroEyebrow": "Lawn Care in {city}, {state}",
+    "projects": [
+     {
+      "t": "Front yard fresh cut",
+      "cat": "Lawn care · {city}"
+     },
+     {
+      "t": "Full yard cleanup",
+      "cat": "Cleanup · {city}"
+     }
+    ],
+    "steps4": [
+     {
+      "t": "Free estimate",
+      "d": "We look at your yard and listen to what you want done."
+     },
+     {
+      "t": "Clear price",
+      "d": "You get the work and the price up front. No pressure and no surprises."
+     },
+     {
+      "t": "Fresh cut",
+      "d": "We mow, edge, trim and blow everything clean on the day we say."
+     },
+     {
+      "t": "Keep it green",
+      "d": "Weekly or every other week, we come back so the yard stays looking fresh."
+     }
+    ],
+    "ctaBandTitle": "Ready for a greener lawn?",
+    "ctaBandText": "Get a free estimate for your {city} yard. Call {phone} or send a request below."
+   }
+  },
+  "settings": {
+   "niche": "lawncare",
+   "brandName": "Above & Below Services",
+   "logoWord": "Above & Below",
+   "logoShowName": true,
+   "owner": "",
+   "tagline": "Fort Myers, FL",
+   "city": "Fort Myers",
+   "state": "FL",
+   "zip": "",
+   "address": "",
+   "phone": "(239) 834-5360",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "areas": [
+    "Fort Myers",
+    "Cape Coral",
+    "North Fort Myers",
+    "Lehigh Acres",
+    "Estero",
+    "Bonita Springs",
+    "Fort Myers Beach",
+    "San Carlos Park",
+    "Iona",
+    "Sanibel"
+   ],
+   "colors": {
+    "primary": "#1B2A1C",
+    "accent": "#2E6B34",
+    "highlight": "#EDB83D",
+    "bright": "#EDB83D",
+    "accentHi": "#EDB83D"
+   },
+   "logoUrl": "",
+   "logoUrlDark": "",
+   "logoHeight": "",
+   "logoMark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><path d=\"M14 31C13 22 10 15 6 10C14 14 18 22 19 31Z\" fill=\"#6CC24A\"/><path d=\"M27 31C26 20 28 11 32 3C36 11 38 20 37 31Z\" fill=\"#8BD65E\"/><path d=\"M45 31C46 22 50 15 58 10C54 15 51 22 50 31Z\" fill=\"#6CC24A\"/><rect x=\"3\" y=\"31\" width=\"58\" height=\"5\" rx=\"2.5\" fill=\"#F4EBD6\"/><path d=\"M32 36V58M32 44L22 52M32 44L42 52M22 52L17 58M42 52L47 58M32 50L27 57M32 50L37 57\" stroke=\"#EDB83D\" stroke-width=\"3.2\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1759355787092-4d354b31829f?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1791824271587-bd468fa9c137?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1689728222087-6984f72460c4?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1746868395159-500294ceb4d7?auto=format&fit=crop&q=70&w=900",
+    "benefit-2": "https://images.unsplash.com/photo-1775686381778-dcab010bb976?auto=format&fit=crop&q=70&w=900",
+    "service-lawn-mowing": "https://images.unsplash.com/photo-1590820292118-e256c3ac2676?auto=format&fit=crop&q=70&w=900",
+    "service-edging": "https://images.unsplash.com/photo-1689728318937-17d24bc0a65c?auto=format&fit=crop&q=70&w=900",
+    "service-hedge-trimming": "https://images.unsplash.com/photo-1792475247918-9e75c96f8314?auto=format&fit=crop&q=70&w=900",
+    "service-palm-trimming": "https://images.unsplash.com/photo-1763908663725-b49ee40459f0?auto=format&fit=crop&q=70&w=900",
+    "service-mulch-beds": "https://images.unsplash.com/photo-1790426540559-9b31d4419237?auto=format&fit=crop&q=70&w=900",
+    "service-yard-cleanup": "https://images.unsplash.com/photo-1742093798423-d001d215e59f?auto=format&fit=crop&q=70&w=900",
+    "service-lawn-plans": "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&q=70&w=1100",
+    "project-0": "https://images.unsplash.com/photo-1628340981113-fe1949fe5cc0?auto=format&fit=crop&q=70&w=1100",
+    "project-1": "https://images.unsplash.com/photo-1729058015948-592a8e4a1772?auto=format&fit=crop&q=70&w=1100"
+   },
+   "credits": [
+    {
+     "n": "ubeyonroad",
+     "u": "ubeyonroad"
+    },
+    {
+     "n": "Margo Evardson",
+     "u": "stadinstudio"
+    },
+    {
+     "n": "Michael Kahn",
+     "u": "mklibrary"
+    },
+    {
+     "n": "Lukasz Szmigiel",
+     "u": "szmigieldesign"
+    },
+    {
+     "n": "Roger Starnes Sr",
+     "u": "rstar50"
+    },
+    {
+     "n": "Andres Siimon",
+     "u": "johnmcclane"
+    },
+    {
+     "n": "Vanburn Gonsalves",
+     "u": "vanburn"
+    },
+    {
+     "n": "Michael Moloney",
+     "u": "mjmolo"
+    },
+    {
+     "n": "Jason Gooljar",
+     "u": "jasongooljar24"
+    },
+    {
+     "n": "Austin",
+     "u": "austin_7792"
+    },
+    {
+     "n": "todd kent",
+     "u": "churchoftodd"
+    },
+    {
+     "n": "Se. Tsuchiya",
+     "u": "s_tsuchiya"
+    },
+    {
+     "n": "Alexandra Gold",
+     "u": "alexandragold"
+    }
+   ],
+   "showTemplatePanel": false,
+   "areaGroups": [
+    {
+     "t": "Fort Myers area",
+     "list": [
+      "Fort Myers",
+      "North Fort Myers",
+      "Iona",
+      "San Carlos Park",
+      "Fort Myers Beach"
+     ]
+    },
+    {
+     "t": "Around Lee County",
+     "list": [
+      "Cape Coral",
+      "Lehigh Acres",
+      "Estero",
+      "Bonita Springs",
+      "Sanibel"
+     ]
+    }
+   ],
+   "bigWord": "ABOVE & BELOW"
+  },
+  "about": {
+   "title": "Local lawn care, done right",
+   "sub": "{brand} keeps {city} yards looking sharp from the grass blades down to the roots: careful cuts, clean edges and a crew that shows up when we say.",
+   "points": [
+    "Straight answers on price, timing and options.",
+    "Weekly and every other week plans that fit your yard.",
+    "Serving {city}, Cape Coral, Estero and nearby towns."
+   ]
+  }
+ },
+ "design": "haven"
+}
