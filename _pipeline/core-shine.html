@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<link rel="icon" href="__FAVICON__">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Inter:wght@700&family=Manrope:wght@700;800&family=Poppins:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+<!-- Design 5 ("shine"): Saim's Proshine homepage kept exactly. Content, images and colors come from window.DEMO. -->
+<style>
+/* =====================================================================
+   Proshine homepage – static conversion of the Elementor template kit
+   (homepage.json + header.json + footer.json + global.json)
+   Breakpoints (from global.json): laptop ≤1366, tablet-extra ≤1200,
+   tablet ≤1024, mobile-extra ≤880, mobile ≤879. Container width 1280.
+   ===================================================================== */
+:root{
+  --primary:#F15546; --secondary:#1A1A1A; --text:#8C8C8C; --accent:#F15546;
+  --nero:#1A1A1A; --white:#FFFFFF; --dim-gray:#4D4A4D; --whisper:#EEEEEE91;
+  --transparent:#02010100; --border-form:#BFBFBF96; --text-2:#A2A0A0;
+  --pattens-blue:#EDF6FE; --sunglow:#FFCC28; --white-smoke:#F8F8F8; --semi-white:#FFFFFF1C;
+  --accent-soft:#F155467A; --on-dark:var(--primary); --on-accent:var(--secondary);
+  --content:1280px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:16px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white-smoke);color:var(--text);
+  font-family:"Barlow",sans-serif;font-weight:500;font-size:18px;line-height:2em;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;overflow-x:clip}
+h1,h2,h3,h4,h5,h6{margin:0;padding:0;font-weight:inherit;font-size:inherit;color:inherit}
+p{margin:0 0 .9rem}
+a{color:var(--secondary);text-decoration:none;transition:color .3s}
+a:hover{color:var(--primary)}
+img{max-width:100%;height:auto;vertical-align:middle;border:0}
+ul{margin:0;padding:0;list-style:none}
+button,input,select,textarea{font:inherit}
+
+/* ---------- global typography (Elementor kit) ----------
+   Globals without a line-height inherit the body's computed 36px,
+   exactly as Elementor renders them. */
+.t-62f0049{font-family:"Barlow",sans-serif;font-size:78px;font-weight:700;line-height:1.1em;letter-spacing:-1.1px}
+.t-8cca5a9{font-family:"Inter",sans-serif;font-size:400px;font-weight:700}
+.t-bf80a84{font-family:"Manrope",sans-serif;font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:.8px}
+.t-9694e9c{font-family:"Barlow",sans-serif;font-size:42px;font-weight:600;line-height:1.3em;letter-spacing:-.4px}
+.t-170d030{font-family:"Barlow",sans-serif;font-size:30px;font-weight:600;line-height:34px}
+.t-7fac90a{font-family:"Barlow",sans-serif;font-size:14px;font-weight:600;letter-spacing:.2px}
+.t-b61f963{font-family:"Barlow",sans-serif;font-size:17px;font-weight:600}
+.t-ce69048{font-family:"Barlow",sans-serif;font-size:18px;font-weight:700;line-height:2em}
+.t-2ad535a{font-family:"Barlow",sans-serif;font-size:20px;font-weight:600;line-height:1.8em}
+.t-e56442f{font-family:"Barlow",sans-serif;font-size:24px;font-weight:600;line-height:1.8em}
+.t-cedd32a{font-family:"Barlow",sans-serif;font-size:16px;font-weight:600}
+.t-8b8a374{font-family:"Barlow",sans-serif;font-size:16px;font-weight:500;line-height:2em}
+.t-529fd87{font-family:"Barlow",sans-serif;font-size:15px;font-weight:600;text-transform:capitalize;letter-spacing:-.2px}
+.t-0922c9a{font-family:"Poppins",sans-serif;font-size:33px;font-weight:700;line-height:21px;letter-spacing:-2.1px}
+.t-text{font-family:"Barlow",sans-serif;font-size:18px;font-weight:500;line-height:2em}
+.t-accent{font-family:"Barlow",sans-serif;font-size:16px;font-weight:600}
+
+/* ---------- Elementor flexbox container model ---------- */
+:where(.c){display:flex;flex-direction:column;gap:20px;padding:10px;position:relative;width:100%;flex:0 1 auto;min-width:0}
+:where(.c.boxed){flex-direction:column;flex-wrap:nowrap;gap:0}
+:where(.c.boxed)>.in{display:flex;flex-direction:column;gap:20px;width:100%;max-width:var(--content);margin:0 auto;flex-grow:1;position:relative}
+.w{position:relative;min-width:0;max-width:100%}
+.bg-cover{background-position:center center;background-repeat:no-repeat;background-size:cover}
+.overlay{position:absolute;inset:0;pointer-events:none;border-radius:inherit}
+
+/* ---------- widgets ----------
+   Elementor puts a widget's margin/padding on its inner .elementor-widget-container, so %
+   margins resolve against the widget's own width; the values below are pre-multiplied. */
+.heading{margin:0}
+.text-editor p:last-child{margin-bottom:.9rem}
+.btn{display:inline-block;font-family:"Barlow",sans-serif;font-size:16px;font-weight:600;line-height:1;
+  padding:27px 40px;border:1px solid var(--primary);border-radius:5px;text-align:center;cursor:pointer;
+  transition:all .3s;text-decoration:none;white-space:nowrap}
+.btn:focus-visible{outline:2px solid var(--secondary);outline-offset:3px}
+.btn--solid{background:var(--primary);color:var(--white);border-color:var(--accent-soft)}
+.btn--solid:hover{background:var(--primary);color:var(--white)}
+.btn--ghost-light{background:var(--transparent);color:var(--white);border-color:var(--accent-soft)}
+.btn--ghost-light:hover{background:var(--primary);color:var(--white)}
+.btn--ghost-dark{background:var(--transparent);color:var(--secondary);border-color:var(--primary)}
+.btn--ghost-dark:hover{background:var(--primary);color:var(--white)}
+
+/* icon (stacked circle) */
+.icon-stacked{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;padding:13px;
+  border-radius:100%;background:var(--primary);color:var(--on-accent);font-size:20px;line-height:1}
+.icon-stacked i{width:1em;height:1em;display:flex;align-items:center;justify-content:center}
+.w-icon{line-height:1;margin-top:4px}
+
+/* icon list */
+.icon-list{--space:0px;--indent:5px;--isize:14px}
+.icon-list li{display:flex;align-items:center;padding-bottom:calc(var(--space)/2)}
+.icon-list li+li{margin-top:calc(var(--space)/2)}
+.icon-list .il-icon{display:flex;flex-shrink:0;color:var(--primary);font-size:var(--isize)}
+.icon-list .il-icon i{width:1.25em;text-align:center}
+.icon-list .il-text{padding-left:var(--indent)}
+.icon-list a{display:flex;align-items:center;color:inherit}
+.icon-list.inline{display:flex;flex-wrap:wrap;margin:0 calc(var(--space)/-2)}
+.icon-list.inline li{position:relative;margin:0 calc(var(--space)/2);padding:0}
+.icon-list.inline li+li{margin-top:0}
+.icon-list.inline li:not(:last-child)::after{content:"";position:absolute;top:50%;transform:translateY(-50%);
+  right:calc(var(--space)/-2);height:52%;border-left:1px solid var(--pattens-blue)}
+
+/* ElementsKit video popup button */
+.ekit-video{line-height:0}
+.ekit-video .vbtn{position:relative;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--border-form);
+  border-radius:50%;background:var(--transparent);color:var(--white);font-size:17px;transition:all .3s;cursor:pointer}
+.ekit-video .vbtn:hover{background:var(--primary);border-color:var(--primary);color:var(--white)}
+.ekit-video .vbtn i{margin-left:3px}
+.vbtn--80{width:80px;height:80px}
+.vbtn--100{width:100px;height:100px}
+
+/* animations (Elementor entrance animations) */
+.anim{visibility:hidden}
+.anim.animated{visibility:visible;animation-duration:1.25s;animation-fill-mode:both}
+.anim.slow.animated{animation-duration:2s}
+@keyframes fadeInUp{from{opacity:0;transform:translate3d(0,100%,0)}to{opacity:1;transform:none}}
+@keyframes slideInDown{from{transform:translate3d(0,-100%,0);visibility:visible}to{transform:translate3d(0,0,0)}}
+.animated.fadeInUp{animation-name:fadeInUp}
+.animated.slideInDown{animation-name:slideInDown}
+@media (prefers-reduced-motion:reduce){.anim{visibility:visible}.anim.animated{animation:none}}
+
+/* =====================================================================
+   HEADER (header.json · 3752367f)
+   ===================================================================== */
+.site-header{background:var(--white);padding:20px 0}
+.site-header>.in{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0}
+.hd-col{width:33%;flex-direction:row;padding:0}
+.hd-col--mid{justify-content:center}
+.hd-col--right{justify-content:flex-end}
+.offcanvas-toggle{width:12%;padding-left:18px;margin-top:-2px}
+.offcanvas-toggle button{display:inline-flex;align-items:center;justify-content:center;background:var(--transparent);border:0;
+  padding:4px 8px;line-height:1;cursor:pointer;color:var(--primary);transition:color .3s}
+.offcanvas-toggle button:hover{color:var(--secondary)}
+.offcanvas-toggle svg{width:25px;height:25px;display:block}
+.logo{text-align:center;color:var(--primary)}
+.logo a{color:inherit}
+
+/* off-canvas panel */
+.offcanvas{position:fixed;inset:0;z-index:1000;visibility:hidden;pointer-events:none}
+.offcanvas.is-open{visibility:visible;pointer-events:auto}
+.offcanvas__backdrop{position:absolute;inset:0;background:rgba(26,26,26,.5);opacity:0;transition:opacity .4s}
+.offcanvas.is-open .offcanvas__backdrop{opacity:1}
+.offcanvas__panel{position:absolute;top:0;left:0;bottom:0;width:min(400px,90vw);background:var(--white);padding:40px;
+  transform:translateX(-100%);transition:transform .4s;overflow-y:auto}
+.offcanvas.is-open .offcanvas__panel{transform:none}
+.offcanvas__close{position:absolute;top:20px;right:20px;background:var(--transparent);border:0;color:var(--secondary);
+  font-family:"Barlow",sans-serif;font-weight:600;font-size:15px;cursor:pointer;display:flex;gap:8px;align-items:center}
+.offcanvas__close:hover{color:var(--primary)}
+.offcanvas__nav{margin-top:50px}
+.offcanvas__nav a{display:block;color:var(--secondary);border-bottom:1px solid #EEEEEE}
+.offcanvas__nav a:hover{color:var(--primary)}
+.offcanvas__contact{margin-top:30px;color:var(--text)}
+
+/* =====================================================================
+   1 · HERO (5b964b1d)
+   ===================================================================== */
+.hero{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:flex-start;padding:210px 0 80px;z-index:3;overflow-x:clip}
+.hero__big{flex-direction:row;gap:0;padding:0}
+.hero__big .heading{width:calc(100% + 2rem);max-width:none;margin-left:-2rem;text-align:center;color:var(--whisper)}
+.hero__main{flex-direction:row;flex-wrap:wrap;align-items:flex-start;margin-bottom:-9rem;padding:0}
+.hero__copy{margin-bottom:30px;padding:0}
+.hero__title{width:73%;margin-top:-11rem;color:var(--secondary)}
+.hero__result{width:73%;margin-top:-1.5rem;color:var(--primary)}
+.hero__btn{margin-top:13px}
+.hero__car{margin:-18rem 0 -1rem 11rem;padding-left:20%;z-index:1;text-align:center}
+.hero__car img{width:100%}
+
+/* contact bar 58f036b0 */
+.hero-bar{padding:30px 0;border-radius:3px;
+  background:linear-gradient(270deg,var(--secondary) 82%,var(--transparent) 82%)}
+.hero-bar>.in{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0}
+.hero-bar__thumb{width:22%;gap:0;margin-top:-4rem;padding:0;min-height:209px;justify-content:center;align-items:center;
+  border-radius:3px;background-color:var(--whisper)}
+.hero-bar__thumb .ekit-video{width:20%;text-align:left}
+.hero-bar__info{flex-direction:row;flex-wrap:wrap;width:78%;gap:0;padding:0 20px 0 0;background:var(--secondary)}
+.hb-item{flex-direction:row;align-items:center;gap:0;border:0 solid var(--semi-white)}
+.hb-item--care{width:24%;border-width:0 1px;padding:0 0 0 30px}
+.hb-item--hours{width:26%;border-right-width:1px;padding:0 0 0 20px}
+.hb-item--mail{width:25%;border-right-width:1px;padding:0 20px}
+.hb-item--addr{width:25%;padding:0 0 0 20px}
+.hb-ico{width:29%;flex:none;justify-content:center;padding:0}
+.hb-txt{justify-content:center;margin:-13px 0 0 -3px;padding:0 0 0 3px}
+.hb-txt .hb-label{color:var(--white)}
+.hb-txt .hb-value{color:var(--on-dark);margin:-27px 0 0}
+.hb-item--care .hb-value{margin-left:-2px}
+.hb-hours{margin-top:-9px;color:var(--white)}
+
+/* =====================================================================
+   2 · SHINE / COUNTERS (28ca0ca4)
+   ===================================================================== */
+.shine{min-height:335px;padding:150px 0 100px;background-color:var(--white)}
+.shine>.in{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:0}
+.shine .overlay{background:var(--secondary);opacity:.66}
+.shine__top>.in{flex-direction:row;flex-wrap:wrap;gap:0}
+.shine__top{padding:0}
+.shine__col{width:50%;padding:0}
+.shine__col--video{justify-content:center;align-items:center}
+.shine__col--video .ekit-video{width:20%;text-align:left}
+.shine__counters{padding:40px 0 0;margin-top:40px;border-top:1px solid var(--semi-white)}
+.shine__counters>.in{flex-direction:row;flex-wrap:wrap;gap:0}
+.counter-col{width:25%;padding:0}
+.counter{width:82%;margin-left:-10rem;color:var(--on-dark)}
+.counter__num{display:flex;justify-content:flex-end}
+.counter__text{color:var(--white);margin-top:-9px}
+
+/* =====================================================================
+   3 · SERVICE (3f482353)
+   ===================================================================== */
+.service{background:var(--secondary);padding:100px 0}
+.service>.in{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:0}
+.service__left{width:50%;padding:0 0 94px;background:var(--secondary);position:sticky;top:0}
+.service__intro{width:80%;padding:50px 0}
+.service__grid{flex-direction:row;flex-wrap:wrap;width:50%;gap:30px;padding:0;background:var(--secondary)}
+.svc-card{width:47%;min-height:447px;justify-content:flex-end;padding:40px;border-radius:3px;background-color:var(--secondary)}
+.svc-card--mb{margin-bottom:100px}
+.svc-card--mt{margin-top:-100px}
+.svc-card .heading{color:var(--white);margin-top:-1%}
+.sec2-title,.svc-title{margin-top:-1%}
+
+/* =====================================================================
+   4 · ABOUT (799ccb18)
+   ===================================================================== */
+.about{background:var(--white);min-height:672px;padding:94px 0}
+.about>.in{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:40px 0}
+/* Column split, image height and badge follow the kit screenshot (homepage.jpg), not the later JSON revision */
+.about__media{width:46.1%;flex-direction:column;align-items:flex-end;gap:0;padding:0;margin-top:5px}
+.about__video{width:100%;height:388px;min-height:388px;flex:none;justify-content:center;padding:0}
+.about__video .ekit-video{width:100%;text-align:center}
+.about__badge{width:46%;justify-content:center;align-items:flex-end;background:var(--primary);border:8px solid var(--white);
+  border-radius:3px;width:258px;height:301px;flex:none;margin:-63px 30px 0 0;padding:0 20px}
+.about__badge .heading{width:100%;text-align:center;color:var(--white)}
+.about__badge .badge-label{margin-top:-16px}
+.about__content{width:50%;padding:0}
+.about__content .sub{color:var(--primary)}
+.about__title{width:100%;align-self:center;margin:-11px 0 20px;color:var(--secondary)}
+.about__quote{border-left:1px solid var(--whisper);padding:0}
+.about__quote>.in{gap:20px}
+.about__lorem{margin-top:-10px;padding-left:80px;color:var(--text)}
+.about__bench{width:100%;margin:-1rem 0 -1.5rem;padding-left:80px;color:var(--secondary)}
+.about__list{width:99.612%;flex:none;margin-top:9px;padding-left:40px;color:var(--secondary)}
+.about__btn{margin-top:4px;padding-left:80px}
+
+/* =====================================================================
+   5 · REVIEW (5b2f69e6)
+   ===================================================================== */
+.review{min-height:1035px;padding:0 20px}
+.review>.in{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:20px}
+.review .overlay{background:var(--secondary);opacity:.95}
+.review__left{width:50%;padding:94px 0;position:sticky;top:0}
+.review__title{width:98%;margin-top:-1.96%;padding-right:50px;color:var(--white)}
+.review__text{width:89%;margin-top:5px;color:var(--text-2)}
+.review__cta{flex-direction:row;flex-wrap:wrap;gap:0;padding:0}
+.review__cta-ico{width:8%;padding:0}
+.review__cta-txt{width:60%;padding:0 0 0 20px}
+.review__cta-txt .heading{width:93%;color:var(--white)}
+.review__cta-btn{width:32%;padding:0}
+.review__list{width:48%;gap:0;padding:0}
+/* ElementsKit testimonial (style5). The slider wrapper clips overflow, so the configured
+   box-shadow (0 4px 10px 17px rgba(238,238,238,.74)) is not visible on the page. */
+.testimonial{margin-left:3rem;background:var(--white);padding:39px 55px 59px;position:relative;overflow:hidden}
+.testimonial__stars{display:flex;gap:3px;color:#FEC42D;font-size:15px;line-height:34px;margin:12px 0 37px}
+.testimonial__review{color:var(--text);margin:0 0 30px}
+.testimonial__bio{display:flex;align-items:center;padding-bottom:3px}
+.testimonial__img{width:70px;height:70px;border-radius:50%;overflow:hidden;margin-right:15px;flex:none}
+.testimonial__img img{width:100%;height:100%;object-fit:cover}
+.testimonial__name{display:block;color:var(--primary)}
+.testimonial__des{display:block;color:var(--text-2)}
+.review__dots{display:none}
+
+/* =====================================================================
+   6 · BOOKING (7f7e7fda)
+   ===================================================================== */
+.booking{background:var(--primary);padding:94px 0}
+.booking>.in{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:0}
+.booking .overlay{background-position:center center;background-repeat:no-repeat;background-size:cover;background-attachment:fixed;opacity:.07}
+.booking__form-col{width:45%;flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:0;padding:50px 0;border-radius:3px}
+.booking__form-col .w{width:100%}
+.booking__content{width:48%;align-items:flex-start;padding:0 0 0 6rem}
+.booking__content .sub,.booking__content .heading,.booking__content .text-editor{color:var(--white)}
+.booking__title{width:100%;margin-top:-2%}
+.booking__bench{width:100%}
+.booking__text{width:100%;margin-top:-19px}
+.booking__list{width:99.612%;flex:none;margin-top:-13px;color:var(--white)}
+
+/* MetForm-style form */
+.mf-form{display:flex;flex-direction:column;gap:20px;padding-top:8px}
+.mf-field{margin-bottom:26px}
+.mf-label{display:block;color:var(--white);font-family:"Barlow",sans-serif;font-size:24px;font-weight:600;line-height:32px;margin:0 0 8px}
+.mf-input{display:block;width:100%;background:var(--transparent);color:var(--white);border:0;border-bottom:1px solid var(--border-form);
+  border-radius:0;padding:10px 0 15px;font-family:"Barlow",sans-serif;font-size:14px;font-weight:600;letter-spacing:.2px;line-height:32px;
+  height:58px;outline:0;transition:border-color .3s;-webkit-appearance:none;appearance:none}
+.mf-input::placeholder{color:#FFFFFF80;font-size:18px;font-weight:500;letter-spacing:0}
+.mf-input:focus{border-bottom-color:var(--white)}
+.mf-select{position:relative}
+.mf-select::after{content:"\f0d7";font-family:"Font Awesome 6 Free";font-weight:900;position:absolute;right:4px;top:50%;
+  transform:translateY(-50%);font-size:12px;color:#FFFFFF80;pointer-events:none}
+.mf-select select{height:46px;padding:5px 0 9px;color:#FFFFFF80;font-size:18px;font-weight:500;letter-spacing:0;cursor:pointer}
+.mf-select select:valid{color:var(--white);font-size:14px;font-weight:600}
+.mf-select option{color:var(--secondary)}
+.mf-btn{align-self:flex-start;margin-top:-14px;background:var(--secondary);color:var(--white);border:0;border-radius:2px;
+  padding:20px 40px;font-family:"Barlow",sans-serif;font-size:16px;font-weight:600;line-height:30px;cursor:pointer;transition:all .3s}
+.mf-btn:hover{background:var(--white);color:var(--secondary)}
+.mf-response{display:none;color:var(--white);margin-top:10px}
+.mf-response.is-visible{display:block}
+
+/* =====================================================================
+   7 · NEWS (325fa852)
+   ===================================================================== */
+.news{padding:94px 0;overflow:hidden}
+.news>.in{align-items:center}
+.news .sub{color:var(--primary)}
+.news__title{width:48%;text-align:center;margin-top:-.96%;padding-bottom:10px;color:var(--secondary)}
+.news__posts{width:100%;margin-top:-9px}
+.posts{display:flex;flex-wrap:wrap;margin:0 -15px}
+.posts__col{flex:0 0 33.3333%;max-width:33.3333%;padding:0 15px}
+.post-card{background:var(--white);padding:30px;margin:10px 0 20px;border-bottom:1px solid var(--whisper);height:calc(100% - 30px)}
+.post-card__thumb{display:block;border-radius:2px;overflow:hidden}
+.post-card__thumb img{width:100%;border-radius:2px;transition:transform .4s}
+.post-card:hover .post-card__thumb img{transform:scale(1.04)}
+.post-card__meta{margin-top:20px;color:var(--primary)}
+.post-card__title{margin:10px 0 12px;color:var(--nero)}
+.post-card__title a{color:inherit}
+.post-card__title a:hover{color:var(--primary)}
+.post-card__excerpt{color:var(--text);margin:0 0 9px}
+
+/* =====================================================================
+   FOOTER (footer.json · 205ee355 / 5fc37356)
+   ===================================================================== */
+.site-footer{background:var(--secondary);padding:94px 0}
+.site-footer>.in{flex-direction:row;flex-wrap:wrap;align-items:flex-start;gap:10px}
+.ft-col{padding:0;justify-content:flex-start}
+.ft-col--brand{width:25%;margin-right:30px}
+.ft-col--about{width:15%;flex:none;margin-left:20px}
+.ft-col--links{width:13%;flex:none}
+.ft-col--member{width:14%;flex:none;margin-left:20px}
+.ft-col--news{width:21%;flex:none;padding-left:20px}
+.ft-logo{margin-top:15px;color:var(--on-dark)}
+.ft-logo a{color:inherit}
+.ft-about{margin-top:8px;color:var(--white)}
+.ft-divider{padding:2px 0}
+.ft-divider span{display:block;border-top:1px solid var(--semi-white)}
+.ft-heading{color:var(--white)}
+.ft-list{--space:5px;--indent:2px;--isize:14px;margin-top:10px;color:var(--white)}
+.ft-list .il-icon{color:var(--white)}
+.ft-list a:hover{color:var(--white);opacity:.8}
+.social{display:flex;flex-wrap:wrap;gap:21px 10px}
+.social a{display:inline-flex;align-items:center;justify-content:center;width:calc(12px + 1.2em);height:calc(12px + 1.2em);font-size:12px;
+  border-radius:10%;background:var(--transparent);color:var(--on-dark);transition:opacity .3s}
+.social a:hover{opacity:.9;color:var(--white)}
+.social i{width:1em;height:1em;display:flex;align-items:center;justify-content:center}
+.ft-news-text{margin-top:3px;color:var(--white)}
+.nl-form{display:flex;flex-direction:column}
+.nl-input{width:100%;background:var(--transparent);border:0;border-bottom:1px solid var(--semi-white);color:var(--on-dark);
+  padding:10px 0 15px 20px;font-family:"Barlow",sans-serif;font-size:14px;font-weight:600;letter-spacing:.2px;line-height:32px;outline:0;height:58px}
+.nl-input::placeholder{color:var(--text-2);font-size:16px;font-weight:500;letter-spacing:0}
+.nl-input:focus{border-bottom-color:var(--on-dark)}
+.nl-btn{margin-top:20px;width:100%;background:var(--transparent);color:var(--on-dark);border:1px solid var(--accent);border-radius:2px;
+  padding:18px 30px;font-family:"Barlow",sans-serif;font-size:16px;font-weight:600;line-height:1;cursor:pointer;transition:all .3s}
+.nl-btn:hover{background:var(--white);color:var(--primary)}
+.footer-bar{background:var(--primary);border-top:1px solid var(--pattens-blue);padding:10px 0}
+.footer-bar>.in{flex-direction:row;flex-wrap:wrap;align-items:center;gap:0}
+.fb-left{width:50%;padding:0}
+.fb-left .heading{color:var(--white)}
+.fb-right{width:50%;flex-direction:row;align-items:center;justify-content:flex-end;gap:10px;padding:0;background:var(--primary)}
+.fb-links{--space:24px;color:var(--white)}
+.fb-links a{color:var(--white)}
+.fb-links .il-text{padding-left:2px}
+
+/* video lightbox */
+.lightbox{position:fixed;inset:0;z-index:1100;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:20px}
+.lightbox.is-open{display:flex}
+.lightbox__inner{position:relative;width:min(960px,100%);aspect-ratio:16/9;background:#000}
+.lightbox__inner iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.lightbox__close{position:absolute;top:-44px;right:0;background:none;border:0;color:#fff;font-size:28px;cursor:pointer;line-height:1}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* =====================================================================
+   RESPONSIVE
+   ===================================================================== */
+/* laptop ≤1366 */
+@media (max-width:1366px){
+  .hb-ico{width:59.625px}
+  .about__bench,.booking__bench{width:739.078px;max-width:100%}
+}
+/* tablet ≤1024 */
+@media (max-width:1024px){
+  body{font-size:15px}
+  .t-62f0049{font-size:50px;line-height:1.1em}
+  .t-8cca5a9{font-size:200px}
+  .t-bf80a84{font-size:12px}
+  .t-9694e9c{font-size:39px;line-height:1.3em}
+  .t-170d030{font-size:22px;line-height:1.2em}
+  .t-7fac90a{font-size:13px}
+  .t-ce69048{font-size:17px}
+  .t-2ad535a{font-size:16px}
+  .t-e56442f{font-size:19px}
+  .t-529fd87{font-size:14px;line-height:1.2em}
+  .t-text{font-size:15px}
+  .t-accent,.btn{font-size:15px}
+
+  .site-header{padding:20px}
+  .offcanvas-toggle{width:5%;margin-top:-12px;padding:0 0 0 84%;align-self:flex-end}
+
+  .hero{padding:200px 20px 0}
+  /* Overlap fix (not in the template): the JSON's tablet margins (-5.3rem on "Result",
+     -22px on the button) stack the text on itself, and the car covered the headline.
+     "Result" now sits one line below, and the car is held in the right 44% next to the
+     text, with its bottom lined up with the button. */
+  .hero__title{width:54%}
+  .hero__result{width:54%;margin-top:-20px}
+  .hero__btn{margin-top:10px}
+  .hero__car{margin:calc(-18% - 20px) 0 0 auto;padding-left:0;width:44%}
+  .hero-bar__thumb{margin-top:-4rem;min-height:239px}
+  .hero-bar__thumb .ekit-video{width:100%;text-align:center;align-self:center;margin:0;padding:0}
+  .hero-bar__info{width:76%;padding:0}
+  .hb-item--care,.hb-item--hours,.hb-item--mail,.hb-item--addr{width:50%}
+  .hb-item--care{padding:20px 0 20px 40px}
+  .hb-item--hours{padding:20px 0 20px 40px;border-width:0}
+  .hb-item--mail{padding:20px 0 20px 40px;border-width:0 1px 0 0;margin-top:20px}
+  .hb-item--addr{padding:0 0 0 40px;margin-top:20px}
+  .hb-ico{width:12%}
+  .hb-txt{margin:-6px 0 0 20px;padding:0 0 0 20px}
+  .hb-item--care .hb-txt{width:98%}
+
+  .sec2-title,.svc-title,.svc-card .heading{margin-top:0}
+  /* JSON tablet widths right-align the numbers at odd offsets; keep them on the text's left edge */
+  .counter,.counter--1,.counter--2,.counter--3,.counter--4{width:100%;margin-left:0}
+  .counter__num{justify-content:flex-start}
+  .shine{padding:calc(9rem + 60px) 20px 80px}
+
+  .service{padding:50px 20px}
+  .svc-card{width:100%;min-height:211px}
+  .svc-card--mb,.svc-card--mt{margin:0}
+
+  .about{padding:80px 20px}
+  .about__list{width:75.71%}
+
+  .review__title{margin-top:0}
+  .review__list .testimonial{margin-left:0}
+  .review__list{width:calc(50% - 20px)}
+  .review__cta-ico{width:13%}
+  .review__cta-txt{width:87%}
+  .review__cta-btn{width:100%}
+  .review__cta-btn .w{margin-top:20px}
+  .review__cta-btn .btn{display:block;width:100%}
+
+  .booking{padding:50px 20px}
+  .booking__form-col{width:45%;justify-content:flex-start}
+  .booking__content{width:55%}
+  .booking__title{margin-top:0}
+  .booking__list{width:75.71%}
+
+  .news__title{margin-top:0}
+
+  .site-footer{padding:94px 20px}
+  .site-footer>.in{gap:0}
+  .ft-col--brand{width:30%;margin-right:0}
+  .ft-col--about{width:26%;margin-left:20px}
+  .ft-col--links{width:25%;padding-left:50px}
+  .ft-col--member{width:14%}
+  .ft-col--news{width:34%;margin-top:30px;padding-left:0}
+  .ft-about{margin-top:5px}
+  .ft-list{--space:14px;margin-top:0}
+  .ft-news-text{margin-top:-7px}
+  .footer-bar{padding:20px}
+  .fb-left{width:65%}
+  .fb-right{width:35%}
+  .fb-links{--space:14px}
+}
+/* mobile ≤879: containers without a mobile width fall back to 100% (Elementor default) */
+@media (max-width:879px){
+  .t-62f0049{font-size:37px;line-height:1.2em}
+  .t-bf80a84{font-size:12px}
+  .t-9694e9c{font-size:28px}
+  .t-170d030{font-size:21px}
+  .t-7fac90a{font-size:14px}
+  .t-ce69048{font-size:16px}
+  .t-2ad535a{font-size:16px;line-height:1.8em}
+  .t-e56442f{font-size:18px}
+  .t-529fd87{font-size:14px;line-height:1.2em;letter-spacing:.7px}
+  .t-accent,.btn{font-size:15px}
+  .btn{padding:20px}
+
+  .site-header{padding:20px}
+  .hd-col--left{width:10%}
+  .hd-col--mid{width:90%;align-items:flex-end}
+  .hd-col--mid .logo{text-align:right;width:100%}
+  .hd-col--right{width:100%}
+  .hd-col--right .w{width:100%;margin-top:20px}
+  .hd-col--right .btn{display:block;width:100%}
+
+  .hero{padding:150px 20px 0}
+  .hero__title,.hero__result{width:100%}
+  .hero__result{margin-top:-20px;padding:0}
+  .hero__btn{margin-top:10px}
+  .hero__car{margin:0;padding-left:0;width:100%}
+  .hero-bar{padding:30px 0 0}
+  .hero-bar__thumb{width:100%;border-radius:3px 3px 0 0}
+  .hb-item--care{padding:20px 0 20px 30px}
+  .hb-item--hours{padding:30px 0 20px 40px;border-width:1px 0}
+  .hb-item--mail{padding:20px 0 20px 30px;border-width:0}
+  .hb-item--addr{padding:20px 0 20px 30px;border-top-width:1px}
+  .hb-ico{width:10%}
+  .hb-item--care .hb-txt{width:64%}
+  .hb-item--mail .hb-txt{width:47%}
+  .hb-item--addr .hb-txt{width:70%}
+
+  /* the contact bar hangs 9rem into this section; 120px (JSON) hid the subheading under it */
+  .shine{padding:calc(9rem + 50px) 20px 50px}
+  .counter,.counter--1,.counter--2,.counter--3,.counter--4{width:100%;margin-left:0}
+  .counter__num{justify-content:flex-start}
+  .shine__col{width:100%}
+  .shine__col--video .ekit-video{width:100%;text-align:left;align-self:flex-start;margin-top:30px}
+
+  .service{padding:0 20px 50px}
+  .service__left{width:100%;padding:0;position:relative}
+  .service__intro{width:100%;padding:50px 0}
+  .service__intro .btn-wrap{margin-top:-4px}
+  .service__grid{width:100%;gap:0}
+  .svc-card{min-height:225px;padding:30px}
+  .svc-card--1{margin:0 0 20px}
+  .svc-card--3,.svc-card--4,.svc-card--5,.svc-card--6{margin:20px 0 0}
+
+  .about{padding:50px 20px}
+  .about__badge{margin:-63px 20px 0 0;width:220px;height:257px}
+  .about__media{margin-top:0}
+  .about__content{margin-top:0}
+  .about__title{margin:0 0 20px}
+  .about__btn{padding-left:40px}
+  .about__lorem,.about__bench{padding-left:40px}
+  .about__list{width:100%}
+
+  .review{padding:50px 20px}
+  .review__left{width:100%;position:relative;padding:0 0 20px}
+  /* mobile: testimonials become a swipe carousel (scroll-snap + dots, auto-advance) */
+  .review__list{width:100%;flex-direction:row;flex-wrap:nowrap;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+  .review__list::-webkit-scrollbar{display:none}
+  .review__list .testimonial{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;margin:0;padding:35px 30px 40px}
+  .testimonial__stars{margin:0 0 20px}
+  .review__dots{display:flex;justify-content:center;gap:10px;width:100%;margin-top:25px}
+  .review__dots button{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#FFFFFF59;cursor:pointer;transition:background .2s,transform .2s}
+  .review__dots button[aria-current="true"]{background:var(--primary);transform:scale(1.2)}
+  .review__cta-txt{padding:0}
+  .review__cta-btn .w{margin-top:30px}
+
+  .booking{padding:50px 20px}
+  .booking>.in{align-items:flex-start}
+  .booking__form-col{margin-top:30px;padding:0;align-self:flex-start;align-items:flex-start}
+  .booking__content{padding:0;margin:50px 0 0;align-self:flex-start}
+  .booking__bench{padding-left:40px}
+  .booking__list{width:100%}
+
+  .news{padding:50px 0 0}
+  .news__title{width:71%;margin-top:-4.97%}
+  .posts__col{flex-basis:100%;max-width:100%}
+
+  .site-footer{padding:50px 20px}
+  .ft-col--brand .ft-logo{text-align:right}
+  .ft-col--about{margin:40px 0 0}
+  .ft-col--links{margin-top:30px;padding-left:0}
+  .ft-col--member{margin:30px 0 0}
+  .ft-col--news{margin-top:40px}
+  .ft-list{margin-top:0}
+  .ft-news-text{margin-top:0}
+  .fb-left .heading{text-align:center}
+  .fb-right{padding:0;margin:0}
+  .fb-links{margin-top:10px;width:100%;justify-content:center}
+}
+/* mobile ≤879 – Elementor resets container widths to 100% unless a mobile width is set */
+@media (max-width:879px){
+  .hero-bar__info,.hb-item--care,.hb-item--hours,.hb-item--mail,.hb-item--addr,.counter-col,.shine__col,.svc-card,
+  .about__media,.about__content,.review__left,.review__list,.review__cta-ico,.review__cta-txt,.review__cta-btn,
+  .booking__form-col,.booking__content,.ft-col--brand,.ft-col--about,.ft-col--links,.ft-col--member,.ft-col--news,
+  .fb-left,.fb-right,.service__left,.service__grid,.service__intro{width:100%}
+}
+
+/* ---------- demo additions (content fitting only; the design above is unchanged) ---------- */
+.t-0922c9a .word b{font-weight:inherit}
+.t-0922c9a a.has-art{display:inline-flex;align-items:center;gap:10px;max-width:100%;line-height:1;vertical-align:middle}
+.t-0922c9a a.has-art img{display:block;max-height:64px;width:auto;max-width:100%;object-fit:contain}
+.t-0922c9a a.has-art .mark svg{display:block;width:44px;height:44px}
+.hero__big .heading{white-space:nowrap}
+.footer-bar{overflow-x:clip}
+.hero__car img{aspect-ratio:1920/790;object-fit:contain;object-position:center bottom}
+.hb-value a,.offcanvas__contact a{color:inherit}
+.testimonial__img.ini{display:flex;align-items:center;justify-content:center;background:var(--primary);color:var(--white);font:600 22px "Barlow",sans-serif}
+.credits{display:inline}
+.credits summary{display:inline;cursor:pointer}
+.credits a{color:var(--white);text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);background:#111;color:#fff;padding:12px 20px;border-radius:5px;font-size:15px;line-height:1.5;opacity:0;visibility:hidden;transition:all .3s;z-index:1200;pointer-events:none;width:max-content;max-width:90vw;text-align:center}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>/*__DEMO__*/</script>
+<script>
+const D = window.DEMO, S = D.settings, P = D.presets[S.niche] || Object.values(D.presets)[0], A = D.about || {};
+const X = P.shine || {};   /* optional Design 5 copy */
+const IMG = S.images || {};
+const CUTOUT = "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@e66212a22b949656e668d1bd92e89f504ceb03c2/_pipeline/assets/shine/car.webp";
+const CREDITS = (S.credits || []).slice();
+if (!IMG.cutout && !CREDITS.some(c => c.u === "raecaspar")) CREDITS.push({n:"Caspar Rae", u:"raecaspar"});   /* default hero car */
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brand = S.brandName || P.demoBrand || "";
+const short = S.logoWord || brand;
+const noun = P.noun || P.label || "Service";
+const T = v => esc(String(v ?? "").replace(/\{(\w+)\}/g, (m, k) => ({city:S.city, state:S.state, brand, owner:S.owner || "our owner", phone:S.phone, years:S.yearsInBusiness || ""}[k] ?? m)));
+const tel = "tel:" + String(S.phone || "").replace(/[^\d+]/g, "");
+const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+const initials = n => String(n || "").replace(/&.*$/, "").split(/\s+/).filter(Boolean).map(w => w[0]).join("").slice(0, 2).toUpperCase();
+const bg = (u, card, extra) => { const css = (u ? `background-image:url('${String(u).replace(/'/g, "%27")}')` : "") + (extra ? (u ? ";" : "") + extra : ""); return css ? `style="${esc(css).replace(/&#39;/g, "'")}"` : ""; };
+const services = P.services || [];
+const areas = S.areas || [];
+const place = [S.city, S.state].filter(Boolean).join(", ");
+const address = S.address ? S.address + (S.city && !S.address.includes(S.city) ? ", " + S.city : "") : "";
+const h1 = P.h1 || [];
+const title = X.title || [h1.slice(0, -1).join(" "), h1[h1.length - 1] || ""];
+const markWord = String(S.markWord || String(short).trim().split(/\s+/)[0] || "").toUpperCase();
+const hourLines = X.hourLines || (S.hours ? String(S.hours).split(/\s*(?:\||;|\n|·)\s*/).filter(Boolean).slice(0, 2).map((h, i) => [i ? "far fa-sun" : "far fa-clock", h])
+  : [["fas fa-location-arrow", "Serving {city}, {state}"], ["far fa-map", areas.find(a => a !== S.city) ? areas.find(a => a !== S.city) + " & nearby" : "And nearby areas"]]);
+const stats = (X.stats || [
+  {n: services.length, t: "Services To\nChoose From"},
+  {n: areas.length || 1, t: "Local Areas\nWe Serve"},
+  S.yearsInBusiness ? {n: S.yearsInBusiness, t: "Years Of\nExperience"} : {n: 4, t: "Easy Steps\nTo Book A Visit"},
+  {n: 24, t: "Hours A Day To\nRequest Online"}
+]).slice(0, 4);
+const badge = X.badge || (S.yearsInBusiness ? {big: S.yearsInBusiness, small: "Years of Experience"} : {big: services.length, small: "Services Offered"});
+const bench = X.bench || A.p2 || P.sub;
+const points = (X.points || A.points || []).slice(0, 3).map(p => typeof p === "string" ? p : p.t + (p.d ? ": " + p.d : ""));
+const bookList = X.bookList || ["Fill Your Name and Your Details", "Type Your Email Contact and Phone Number", "Select the Service You Need", "Wait for Our Call to Confirm"];
+const realRv = !!S.reviewsReal;
+const reviews = (P.reviews || []).slice(0, 3);
+const clip = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "").replace(/[\s,.;:]+$/, "") + "..." : t; };
+const blog = P.blog && P.blog.length ? P.blog : (P.faqs || []).map(f => ({cat: noun, t: f.q, d: f.a}));
+const posts = blog.slice(0, 3).map((p, i) => ({cat: p.cat || noun, t: clip(p.t, 62), d: clip(p.d, 105), src: IMG["news-" + i] || IMG[p.img] || (services[i] && IMG["service-" + services[i].slug]) || IMG.about}));
+const socials = [["Facebook","fa-facebook",S.facebook], ["X","fa-x-twitter",S.x], ["LinkedIn","fa-linkedin",S.linkedin], ["Instagram","fa-instagram",S.instagram]].filter(x => x[2]);
+const cols = X.footCols || [
+  {t: "About", links: [["About Us","#about"], ["Our Services","#service"], ["Reviews","#reviews"], ["Booking","#booking"], ["News","#news"], ["Contact","#booking"]]},
+  {t: "Useful Link", links: services.slice(0, 5).map(v => [v.name, "#service"])},
+  {t: "Areas", links: areas.slice(0, 4).map(a => [a, "#booking"])}
+];
+const vid = S.video ? `href="https://www.youtube.com/watch?v=${esc(S.video)}" data-video="${esc(S.video)}"` : `href="#" data-soon="Your video goes here in the full site build."`;
+const wordmark = String(short).replace(/\.+$/, "").toLowerCase() + ".";
+function logo(onDark){
+  const word = `<span class="word"><b>${esc(wordmark)}</b></span>`;
+  if (S.logoMark) return `<a class="has-art" href="#"><span class="mark" aria-hidden="true">${S.logoMark}</span>${word}</a>`;
+  const src = onDark ? (S.logoUrlDark || S.logoUrl) : (S.logoUrl || S.logoUrlDark);
+  if (src) return `<a class="has-art" href="#"><img src="${esc(src)}" alt="${esc(brand)} logo"${S.logoHeight ? ` style="max-height:min(${esc(S.logoHeight)},72px);height:${esc(S.logoHeight)}"` : ""}>${S.logoShowName ? word : ""}</a>`;
+  return `<a href="#">${word}</a>`;
+}
+/* brand color: colors.accent; text in that color on the dark panels is lightened only if it would be unreadable */
+(function(){
+  const C = S.colors || {}; if (!C.accent) return;
+  const rgb = h => { h = h.replace("#", ""); if (h.length === 3) h = h.replace(/./g, "$&$&"); return [0, 2, 4].map(i => parseInt(h.substr(i, 2), 16)); };
+  const lum = c => { const l = rgb(c).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }); return .2126 * l[0] + .7152 * l[1] + .0722 * l[2]; };
+  const cr = (a, b) => { const x = lum(a), y = lum(b); return (Math.max(x, y) + .05) / (Math.min(x, y) + .05); };
+  const mix = (a, t) => "#" + rgb(a).map(v => Math.round(v + (255 - v) * t).toString(16).padStart(2, "0")).join("");
+  let on = [C.accent, C.accentHi, C.highlight, C.bright].find(c => c && cr(c, "#1A1A1A") >= 4.5);
+  for (let t = .1; !on && t <= 1; t += .1) if (cr(mix(C.accent, t), "#1A1A1A") >= 4.5) on = mix(C.accent, t);
+  const set = (k, v) => document.documentElement.style.setProperty(k, v);
+  set("--primary", C.accent); set("--accent", C.accent); set("--accent-soft", C.accent + "7A"); set("--on-dark", on || "#FFFFFF");
+  set("--on-accent", cr(C.accent, "#1A1A1A") >= 3 ? "#1A1A1A" : "#FFFFFF");
+})();
+document.getElementById("app").innerHTML = `
+<!-- ============================== HEADER ============================== -->
+<header class="c boxed site-header" data-eid="3752367f">
+  <div class="in">
+    <div class="c hd-col hd-col--left" data-eid="4b06bcdb">
+      <div class="w offcanvas-toggle">
+        <button type="button" aria-label="Open menu" aria-controls="offcanvas" aria-expanded="false" data-offcanvas-open>
+          <svg viewBox="0 0 25 25" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <line x1="2" y1="7.5" x2="23" y2="7.5"/><line x1="5" y1="12.5" x2="23" y2="12.5"/><line x1="9" y1="17.5" x2="23" y2="17.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="c hd-col hd-col--mid" data-eid="263ee96d">
+      <div class="w logo t-0922c9a">${logo(false)}</div>
+    </div>
+    <div class="c hd-col hd-col--right" data-eid="4d898f7d">
+      <div class="w"><a class="btn btn--ghost-dark" href="#booking">${T(X.headerBtn || "Book Now")}</a></div>
+    </div>
+  </div>
+</header>
+
+<div class="offcanvas" id="offcanvas" aria-hidden="true">
+  <div class="offcanvas__backdrop" data-offcanvas-close></div>
+  <aside class="offcanvas__panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <button type="button" class="offcanvas__close" data-offcanvas-close>Close <i class="fas fa-times" aria-hidden="true"></i></button>
+    <div class="logo t-0922c9a" style="text-align:left">${logo(false)}</div>
+    <nav class="offcanvas__nav t-2ad535a">
+      <a href="#">Home</a><a href="#about">About Us</a><a href="#service">Service</a><a href="#news">News</a><a href="#booking">Contact</a>
+    </nav>
+    <div class="offcanvas__contact t-8b8a374">
+      <div><a href="${tel}">${esc(S.phone)}</a></div>${S.email ? `<div><a href="mailto:${esc(S.email)}">${esc(S.email)}</a></div>` : ""}<div>${esc(address || place)}</div>
+    </div>
+  </aside>
+</div>
+
+<main>
+<!-- ============================== 1 · HERO ============================== -->
+<section class="c hero" data-eid="5b964b1d">
+  <div class="c hero__big" data-eid="2de5df43">
+    <h2 class="w heading t-8cca5a9" aria-hidden="true">${esc(markWord)}</h2>
+  </div>
+  <div class="c hero__main" data-eid="71f9e579">
+    <div class="c boxed hero__copy" data-eid="521639cf">
+      <div class="in">
+        <h2 class="w heading hero__title t-62f0049">${T(title[0])}</h2>
+        <h2 class="w heading hero__result t-62f0049">${T(title[1])}</h2>
+        <div class="w hero__btn"><a class="btn btn--solid" href="#booking">${T(X.btn || "Request Quote")}</a></div>
+        <div class="w hero__car"><img src="${esc(IMG.cutout || CUTOUT)}" width="1920" height="790" alt="${esc(X.cutoutAlt || noun)}"></div>
+      </div>
+    </div>
+    <div class="c boxed hero-bar" data-eid="58f036b0">
+      <div class="in">
+        <div class="c hero-bar__thumb bg-cover" data-eid="670e47e3" ${bg(IMG.thumb || IMG["benefit-0"] || IMG.about)}>
+          <div class="w ekit-video"><a class="vbtn vbtn--80" ${vid} aria-label="Play video"><i class="fas fa-play" aria-hidden="true"></i></a></div>
+        </div>
+        <div class="c hero-bar__info" data-eid="78b4fa31">
+          <div class="c hb-item hb-item--care" data-eid="5b5e8f68">
+            <div class="c hb-ico" data-eid="5dc25675"><div class="w w-icon"><span class="icon-stacked"><i class="fas fa-phone-alt" aria-hidden="true"></i></span></div></div>
+            <div class="c hb-txt" data-eid="165cb999">
+              <h4 class="w heading hb-label t-7fac90a">Customer Care</h4>
+              <h3 class="w heading hb-value t-b61f963"><a href="${tel}">${esc(S.phone)}</a></h3>
+            </div>
+          </div>
+          <div class="c hb-item hb-item--hours" data-eid="75ab85fc">
+            <ul class="w icon-list hb-hours t-7fac90a">
+              ${hourLines.map(h => `<li><span class="il-icon"><i class="${h[0]}" aria-hidden="true"></i></span><span class="il-text">${T(h[1])}</span></li>`).join("")}
+            </ul>
+          </div>
+          <div class="c hb-item hb-item--mail" data-eid="3417be25">
+            <div class="c hb-ico" data-eid="59a84065"><div class="w w-icon"><span class="icon-stacked"><i class="${S.email ? "far fa-envelope" : "far fa-calendar-check"}" aria-hidden="true"></i></span></div></div>
+            <div class="c hb-txt" data-eid="7674cdb5">
+              <h4 class="w heading hb-label t-7fac90a">${S.email ? "Email" : "Online Booking"}</h4>
+              <h3 class="w heading hb-value t-b61f963">${S.email ? `<a href="mailto:${esc(S.email)}">${esc(S.email)}</a>` : `<a href="#booking">Request a Visit</a>`}</h3>
+            </div>
+          </div>
+          <div class="c hb-item hb-item--addr" data-eid="39628aa2">
+            <div class="c hb-ico" data-eid="473077f1"><div class="w w-icon"><span class="icon-stacked"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></span></div></div>
+            <div class="c hb-txt" data-eid="4a016b94">
+              <h4 class="w heading hb-label t-7fac90a">${address ? "Address" : "Service Area"}</h4>
+              <h3 class="w heading hb-value t-b61f963">${esc(address || place)}</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 2 · SHINE / COUNTERS ============================== -->
+<section class="c boxed shine bg-cover" data-eid="28ca0ca4" ${bg(IMG.shine || IMG.hero)}>
+  <div class="overlay"></div>
+  <div class="in">
+    <div class="c boxed shine__top" data-eid="d8c91b2">
+      <div class="in">
+        <div class="c shine__col" data-eid="3900b7cc">
+          <h2 class="w heading sub t-bf80a84 anim slow" data-anim="slideInDown" style="color:var(--white)">${T(X.eyebrow || P.eyebrow)}</h2>
+          <h2 class="w heading t-9694e9c anim sec2-title" data-anim="fadeInUp" data-delay="400" style="color:var(--white)">${T(X.head || `Expert ${noun} for {city} and Nearby`)}</h2>
+        </div>
+        <div class="c shine__col shine__col--video" data-eid="5320fd63">
+          <div class="w ekit-video"><a class="vbtn vbtn--100" ${vid} aria-label="Play video" style="color:var(--on-dark)"><i class="fas fa-play" aria-hidden="true"></i></a></div>
+        </div>
+      </div>
+    </div>
+    <div class="c boxed shine__counters" data-eid="798537c4">
+      <div class="in">
+        ${stats.map((c, i) => `<div class="c counter-col">
+          <div class="w counter counter--${i+1} t-9694e9c"><div class="counter__num">${/^[\d,]+$/.test(String(c.n)) ? `<span data-count="${String(c.n).replace(/,/g, "")}">${fmt(String(c.n).replace(/,/g, ""))}</span>` : `<span>${esc(c.n)}</span>`}</div></div>
+          <div class="w text-editor counter__text"><p>${T(c.t).replace(/\n/g, "<br>")}</p></div>
+        </div>`).join("")}
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3 · SERVICE ============================== -->
+<section class="c boxed service" id="service" data-eid="3f482353">
+  <div class="in">
+    <div class="c service__left" data-eid="50c6efa5">
+      <div class="c service__intro" data-eid="357516f6">
+        <h2 class="w heading t-bf80a84 anim slow" data-anim="slideInDown" style="color:var(--white)">Service</h2>
+        <h2 class="w heading t-9694e9c anim svc-title" data-anim="fadeInUp" data-delay="400" style="color:var(--white)">${T(P.svcTitle)}</h2>
+        <div class="w text-editor" style="color:var(--text-2)"><p>${T(X.svcText || P.svcSub)}</p></div>
+        <div class="w btn-wrap"><a class="btn btn--ghost-light" href="#service" data-soon>All Services</a></div>
+      </div>
+    </div>
+    <div class="c service__grid" data-eid="87e62f1">
+      ${services.slice(0, 6).map((v, i) => `<div class="c svc-card svc-card--${i+1}${["svc-card--mb","","svc-card--mt","svc-card--mb","","svc-card--mt"][i] ? " " + ["svc-card--mb","","svc-card--mt","svc-card--mb","","svc-card--mt"][i] : ""} bg-cover" ${bg(IMG["service-" + v.slug], true)}>
+        <h2 class="w heading t-170d030 anim" data-anim="fadeInUp" data-delay="400">${T(v.name)}</h2>
+      </div>`).join("")}
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 4 · ABOUT ============================== -->
+<section class="c boxed about" id="about" data-eid="799ccb18">
+  <div class="in">
+    <div class="c about__media" data-eid="49b651cb">
+      <div class="c about__video bg-cover" data-eid="35d5fec1" ${bg(IMG.about)}>
+        <div class="w ekit-video"><a class="vbtn vbtn--100" ${vid} aria-label="Play video"><i class="fas fa-play" aria-hidden="true"></i></a></div>
+      </div>
+      <div class="c about__badge" data-eid="6853f147">
+        <h2 class="w heading t-62f0049 badge-num">${T(badge.big)}</h2>
+        <h4 class="w heading badge-label t-170d030">${T(badge.small)}</h4>
+      </div>
+    </div>
+    <div class="c about__content" data-eid="47e6dd0e">
+      <h2 class="w heading sub t-bf80a84">About Us</h2>
+      <h2 class="w heading about__title t-9694e9c">${T(A.title)}</h2>
+      <div class="c boxed about__quote" data-eid="72a65c98">
+        <div class="in">
+          <div class="w text-editor about__lorem"><p>${T(X.aboutText || A.sub)}</p></div>
+          <div class="w text-editor about__bench t-ce69048 anim" data-anim="fadeInUp" data-delay="400"><p>${T(bench)}</p></div>
+        </div>
+      </div>
+      <ul class="w icon-list about__list t-text anim" data-anim="fadeInUp" data-delay="200" style="--space:11px;--indent:18px;--isize:13px">
+        ${points.map(t => `<li><span class="il-icon"><i class="fas fa-check" aria-hidden="true"></i></span><span class="il-text">${T(t)}</span></li>`).join("")}
+      </ul>
+      <div class="w about__btn"><a class="btn btn--solid" href="#about" data-soon>About Us</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5 · REVIEW ============================== -->
+<section class="c boxed review bg-cover" id="reviews" data-eid="5b2f69e6" ${bg(IMG["benefit-2"] || IMG.about, false, "background-color:var(--secondary)")}>
+  <div class="overlay"></div>
+  <div class="in">
+    <div class="c review__left" data-eid="2ceb35f9">
+      <h2 class="w heading t-bf80a84 anim slow" data-anim="slideInDown" style="color:var(--white)">Review</h2>
+      <h2 class="w heading review__title t-9694e9c anim slow" data-anim="fadeInUp" data-delay="200">${T(X.reviewTitle || (realRv ? "5-Star Reviews From Real " + short + " Customers" : "What {city} Customers Say About Our Work"))}</h2>
+      <div class="w text-editor review__text"><p>${T(X.reviewText || "Clear communication, careful work and a result you are happy to show off. That is what we want every {city} customer to say about {brand}.")}</p></div>
+      <div class="c review__cta" data-eid="20e8683a">
+        <div class="c review__cta-ico" data-eid="376fd9af"><div class="w w-icon"><span class="icon-stacked"><i class="fas fa-phone-alt" aria-hidden="true"></i></span></div></div>
+        <div class="c review__cta-txt" data-eid="43ceebd3"><h4 class="w heading t-2ad535a">${T(X.reviewCta || "If you require assistance or have inquiries, please reach out to our team.")}</h4></div>
+        <div class="c review__cta-btn" data-eid="15bf23be"><div class="w"><a class="btn btn--ghost-light" href="#booking">Contact us Now</a></div></div>
+      </div>
+    </div>
+    <div class="c review__list" data-eid="6aab651a">
+      ${reviews.map(r => `<div class="w testimonial">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">${'<i class="fas fa-star"></i>'.repeat(5)}</div>
+        <p class="testimonial__review t-text">${T(r.q)}</p>
+        <div class="testimonial__bio">
+          ${realRv && r.img ? `<div class="testimonial__img"><img src="${esc(r.img)}" width="70" height="70" alt="${esc(r.n)}" referrerpolicy="no-referrer"></div>` : `<div class="testimonial__img ini" aria-hidden="true">${esc(initials(r.n))}</div>`}
+          <div><strong class="testimonial__name t-e56442f">${esc(r.n)}</strong><span class="testimonial__des t-text">${esc(realRv ? (r.when || "Google review") : "Example review")}</span></div>
+        </div>
+      </div>`).join("")}
+    </div>
+    <div class="review__dots" role="tablist" aria-label="Choose review"></div>
+  </div>
+</section>
+
+<!-- ============================== 6 · BOOKING ============================== -->
+<section class="c boxed booking" id="booking" data-eid="7f7e7fda">
+  <div class="overlay" ${bg(IMG["benefit-1"] || IMG.hero)}></div>
+  <div class="in">
+    <div class="c booking__form-col" data-eid="2a04e75">
+      <div class="w">
+        <form class="mf-form" id="booking-form" novalidate>
+          <div class="mf-field">
+            <label class="mf-label" for="bk-name">Your Name</label>
+            <input class="mf-input" id="bk-name" name="name" type="text" placeholder="Name" autocomplete="name" required>
+          </div>
+          <div class="mf-field">
+            <label class="mf-label" for="bk-email">Email Address</label>
+            <input class="mf-input" id="bk-email" name="email" type="email" placeholder="Your Email" autocomplete="email" required>
+          </div>
+          <div class="mf-field">
+            <label class="mf-label" for="bk-phone">Phone Number</label>
+            <input class="mf-input" id="bk-phone" name="phone" type="tel" placeholder="Your Phone Number" autocomplete="tel" required>
+          </div>
+          <div class="mf-field">
+            <label class="mf-label" for="bk-service">Select Service</label>
+            <div class="mf-select">
+              <select class="mf-input" id="bk-service" name="service" required>
+                <option value="" disabled selected hidden>Select</option>
+                ${services.map(v => `<option>${T(v.name)}</option>`).join("")}
+              </select>
+            </div>
+          </div>
+          <button class="mf-btn" type="submit">${T(X.formBtn || (/detail/i.test(S.niche + " " + noun) ? "Booking Detailing" : "Request Booking"))}</button>
+          <p class="mf-response" role="status"></p>
+        </form>
+      </div>
+    </div>
+    <div class="c booking__content" data-eid="3c90c769">
+      <h2 class="w heading sub t-bf80a84">BOOKING</h2>
+      <h2 class="w heading booking__title t-9694e9c anim slow" data-anim="fadeInUp" data-delay="200">${T(X.bookTitle || P.ctaTitle)}</h2>
+      <div class="w text-editor booking__bench t-ce69048 anim" data-anim="fadeInUp" data-delay="400"><p>${T(X.bookBench || bench)}</p></div>
+      <div class="w text-editor booking__text"><p>${T(X.bookText || P.ctaSub)}</p></div>
+      <ul class="w icon-list booking__list t-text anim" data-anim="fadeInUp" data-delay="200" style="--space:11px;--indent:18px;--isize:13px">
+        ${bookList.map(t => `<li><span class="il-icon" style="color:var(--white)"><i class="fas fa-check" aria-hidden="true"></i></span><span class="il-text">${T(t)}</span></li>`).join("")}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 7 · NEWS ============================== -->
+<section class="c boxed news" id="news" data-eid="325fa852">
+  <div class="in">
+    <h2 class="w heading sub t-bf80a84">News</h2>
+    <h2 class="w heading news__title t-9694e9c anim slow" data-anim="fadeInUp" data-delay="200">${T(X.newsTitle || "News and Blog")}</h2>
+    <div class="w news__posts">
+      <div class="posts">
+        ${posts.map(p => `<div class="posts__col">
+          <article class="post-card">
+            <a class="post-card__thumb" href="#" data-soon>${p.src ? `<img src="${esc(p.src)}" width="1500" height="1000" alt="${T(p.t)}" style="aspect-ratio:3/2;object-fit:cover">` : ""}</a>
+            <div class="post-card__meta t-bf80a84">${T(p.cat)}</div>
+            <h2 class="post-card__title t-e56442f"><a href="#" data-soon>${T(p.t)}</a></h2>
+            <p class="post-card__excerpt t-8b8a374">${T(p.d)}</p>
+          </article>
+        </div>`).join("")}
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============================== FOOTER ============================== -->
+<footer>
+  <div class="c boxed site-footer" data-eid="205ee355">
+    <div class="in">
+      <div class="c ft-col ft-col--brand" data-eid="7b3930a4">
+        <div class="w ft-logo t-0922c9a">${logo(true)}</div>
+        <div class="w text-editor ft-about"><p>${T(X.footAbout || noun + " in {city}, {state}. Call {phone} to book your visit.")}</p></div>
+        ${socials.length ? `<div class="w ft-divider" aria-hidden="true"><span></span></div>
+        <h3 class="w heading ft-heading t-e56442f">Social Media</h3>
+        <div class="w social">
+          ${socials.map(x => `<a href="${esc(x[2])}" target="_blank" rel="noopener" aria-label="${x[0]}"><i class="fab ${x[1]}"></i></a>`).join("")}
+        </div>` : ""}
+      </div>
+      ${cols.map((c, i) => `<div class="c ft-col ft-col--${["about","links","member"][i]}">
+        <h3 class="w heading ft-heading t-e56442f">${T(c.t)}</h3>
+        <ul class="w icon-list ft-list t-cedd32a">
+          ${c.links.map(l => `<li><a href="${esc(l[1] || "#")}"${l[1] && l[1] !== "#" ? "" : " data-soon"}><span class="il-icon"><i class="fas fa-angle-right"></i></span><span class="il-text">${T(l[0])}</span></a></li>`).join("")}
+        </ul>
+      </div>`).join("")}
+      <div class="c ft-col ft-col--news" data-eid="55bd3d51">
+        <h3 class="w heading ft-heading t-e56442f">Newsletter</h3>
+        <div class="w text-editor ft-news-text t-cedd32a"><p>${T(X.newsText || "Get seasonal care tips and updates from our team.")}</p></div>
+        <div class="w">
+          <form class="nl-form" novalidate>
+            <label class="sr-only" for="nl-email">Email Address</label>
+            <input class="nl-input" id="nl-email" type="email" placeholder="Add email" autocomplete="email" required>
+            <button class="nl-btn" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="c boxed footer-bar" data-eid="5fc37356">
+    <div class="in">
+      <div class="c fb-left" data-eid="4dd16f41"><h2 class="w heading t-529fd87">${X.footCopy ? T(X.footCopy) : `Copyright© ${new Date().getFullYear()} ${esc(brand)}, All Rights Reserved. Web Design By <a href="https://lumeapixel.com" target="_blank" rel="noopener" style="color:inherit">LumeaPixel</a>`}${CREDITS.length ? ` <details class="credits"><summary>· Photo credits</summary> Unsplash: ${CREDITS.map(c => `<a href="https://unsplash.com/@${esc(c.u)}" target="_blank" rel="noopener">${esc(c.n)}</a>`).join(", ")}</details>` : ""}</h2></div>
+      <div class="c fb-right" data-eid="57c725de">
+        <ul class="w icon-list inline fb-links t-529fd87">
+          <li><a href="#" data-soon><span class="il-text">Term Of Use</span></a></li>
+          <li><a href="#" data-soon><span class="il-text">Cookie Policy</span></a></li>
+          <li><a href="#" data-soon><span class="il-text">Privacy Policy</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Video">
+  <div class="lightbox__inner">
+    <button type="button" class="lightbox__close" aria-label="Close video">&times;</button>
+  </div>
+</div>
+`;
+
+/* ---------- keep prospect text inside the original layout ---------- */
+(function(){
+  const q = s => document.querySelector(s), qa = s => [...document.querySelectorAll(s)];
+  const px = el => parseFloat(getComputedStyle(el).fontSize);
+  const textW = el => { const r = document.createRange(); r.selectNodeContents(el); return r.getBoundingClientRect().width; };
+  function shrink(el, over, floor){ let size = px(el); const min = size * floor; let n = 0; while (over() && size > min && n++ < 40) { size *= .96; el.style.fontSize = size + "px"; } }
+  function probe(el, text){ const old = el.innerHTML; el.textContent = text; const r = {h: el.offsetHeight, w: textW(el)}; el.innerHTML = old; return r; }
+  function fit(){
+    /* watermark: never wider than the original "PROS" */
+    const m = q(".hero__big .heading"); m.style.fontSize = "";
+    let ref = probe(m, "PROS").w; const w = textW(m); if (!S.markWord || m.textContent.length > 4) ref = Math.min(ref, m.parentElement.clientWidth - 8);
+    if (w > ref * 1.02) m.style.fontSize = px(m) * ref / w + "px";
+    /* headline: same height as the original two-part headline, so the car stays where it was designed */
+    const t = q(".hero__title"); t.style.fontSize = t.style.paddingTop = "";
+    const refH = probe(t, "Detailing Excellence in Every Detail of Our").h;
+    shrink(t, () => t.offsetHeight > refH + 2 || t.scrollWidth > t.clientWidth + 1, .62);
+    if (innerWidth > 879 && t.offsetHeight < refH - 2) t.style.paddingTop = (refH - t.offsetHeight) + "px";
+    const a = q(".hero__result"); a.style.fontSize = ""; const oneH = probe(a, "Result").h, car = q(".hero__car img");
+    shrink(a, () => { let max = a.clientWidth; if (innerWidth > 1024) max = Math.min(max, car.getBoundingClientRect().left - a.getBoundingClientRect().left + 40); return a.offsetHeight > oneH + 2 || textW(a) > max + 1; }, .55);
+    /* contact bar values (long emails and addresses) */
+    qa(".hb-value").forEach(v => { v.style.cssText = ""; v.parentElement.style.minWidth = ""; v.querySelectorAll("wbr").forEach(x => x.remove()); const link = v.firstElementChild || v, item = v.closest(".hb-item");
+      const out = () => v.getBoundingClientRect().left + textW(v) > item.getBoundingClientRect().right + 1;
+      const grow = () => { if (textW(v) > v.clientWidth + 1 && v.style.whiteSpace !== "normal") v.parentElement.style.minWidth = "max-content"; };
+      if (!out() && link.getClientRects().length < 2) return grow();
+      v.style.whiteSpace = "nowrap"; shrink(v, out, .78);
+      if (out()) { if (link.textContent.includes("@") && !link.querySelector("wbr")) link.innerHTML = link.innerHTML.replace("@", "<wbr>@"); v.style.whiteSpace = "normal"; v.style.overflowWrap = "anywhere"; v.style.lineHeight = "1.35"; v.style.marginTop = "-18px"; }
+      grow(); });
+    const b = q(".badge-num"); b.style.fontSize = ""; const bh = probe(b, "25").h; shrink(b, () => b.offsetHeight > bh + 2 || b.scrollWidth > b.clientWidth + 1, .35);
+    qa(".t-0922c9a .word b").forEach(n => { const box = n.closest(".t-0922c9a"), l = box.querySelector("a"); box.style.fontSize = ""; if (!box.clientWidth) return; shrink(box, () => l.getBoundingClientRect().width > box.clientWidth + 1 || n.getClientRects().length > 1, .5); });
+  }
+  fit(); addEventListener("resize", fit); if (document.fonts) document.fonts.ready.then(fit);
+})();
+</script>
+<script>
+(function(){
+  /* entrance animations + counters (Elementor waypoints behaviour) */
+  var anims=[].slice.call(document.querySelectorAll('.anim'));
+  var counters=[].slice.call(document.querySelectorAll('[data-count]'));
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function runCounter(el){
+    var end=+el.getAttribute('data-count'),dur=2000,t0=null;
+    if(reduce){el.textContent=fmt(end);return;}
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/dur,1);el.textContent=fmt(Math.round(end*p));if(p<1)requestAnimationFrame(step);}
+    el.textContent='0';requestAnimationFrame(step);
+  }
+  function play(el){
+    if(el.hasAttribute('data-count')){runCounter(el);return;}
+    var d=+(el.getAttribute('data-delay')||0);
+    setTimeout(function(){el.classList.add('animated',el.getAttribute('data-anim'));},d);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){io.unobserve(e.target);play(e.target);}});},{threshold:0});
+    anims.concat(counters).forEach(function(el){io.observe(el);});
+  }else{anims.concat(counters).forEach(play);}
+
+  /* off-canvas menu */
+  var oc=document.getElementById('offcanvas'),ocBtn=document.querySelector('[data-offcanvas-open]');
+  function setOc(open){oc.classList.toggle('is-open',open);oc.setAttribute('aria-hidden',open?'false':'true');ocBtn.setAttribute('aria-expanded',open?'true':'false');
+    if(open){oc.querySelector('.offcanvas__close').focus();}else{ocBtn.focus();}}
+  ocBtn.addEventListener('click',function(){setOc(true);});
+  [].forEach.call(oc.querySelectorAll('[data-offcanvas-close], .offcanvas__nav a'),function(b){b.addEventListener('click',function(){setOc(false);});});
+
+  /* pages and videos that arrive with the full site */
+  var toastEl=document.getElementById('toast'),tt;
+  document.addEventListener('click',function(e){var a=e.target.closest('[data-soon]');if(!a)return;e.preventDefault();
+    toastEl.textContent=a.getAttribute('data-soon')||'This page is part of the full site build.';toastEl.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toastEl.classList.remove('show');},2600);});
+
+  /* video popup */
+  var lb=document.getElementById('lightbox'),lbInner=lb.querySelector('.lightbox__inner'),lbClose=lb.querySelector('.lightbox__close'),lastBtn=null;
+  function closeLb(){var f=lbInner.querySelector('iframe');if(f)f.remove();lb.classList.remove('is-open');if(lastBtn)lastBtn.focus();}
+  [].forEach.call(document.querySelectorAll('[data-video]'),function(a){
+    a.addEventListener('click',function(e){
+      e.preventDefault();lastBtn=a;
+      var f=document.createElement('iframe');
+      f.src='https://www.youtube-nocookie.com/embed/'+a.getAttribute('data-video')+'?autoplay=1&rel=0';
+      f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='Video';
+      lbInner.appendChild(f);lb.classList.add('is-open');lbClose.focus();
+    });
+  });
+  lbClose.addEventListener('click',closeLb);
+  lb.addEventListener('click',function(e){if(e.target===lb)closeLb();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(lb.classList.contains('is-open'))closeLb();if(oc.classList.contains('is-open'))setOc(false);}});
+
+  /* review carousel (mobile only; desktop shows the stacked list) */
+  (function(){
+    var list=document.querySelector('.review__list'),dotsBox=document.querySelector('.review__dots');
+    if(!list||!dotsBox)return;
+    var slides=[].slice.call(list.querySelectorAll('.testimonial')),mq=window.matchMedia('(max-width:879px)'),timer=null,idle=0;
+    var dots=slides.map(function(s,i){
+      var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.setAttribute('aria-label','Review '+(i+1));
+      b.addEventListener('click',function(){go(i);idle=Date.now();dots.forEach(function(d,j){d.setAttribute('aria-current',j===i?'true':'false');});});dotsBox.appendChild(b);return b;});
+    function cur(){return Math.round(list.scrollLeft/(list.clientWidth+20));}
+    function go(i){var x=list.scrollLeft+slides[i].getBoundingClientRect().left-list.getBoundingClientRect().left;
+      list.scrollTo({left:x,behavior:reduce?'auto':'smooth'});}
+    function mark(){var c=cur();dots.forEach(function(d,i){d.setAttribute('aria-current',i===c?'true':'false');});}
+    list.addEventListener('scroll',function(){window.requestAnimationFrame(mark);},{passive:true});
+    ['touchstart','pointerdown','wheel'].forEach(function(ev){list.addEventListener(ev,function(){idle=Date.now();},{passive:true});});
+    function tick(){if(!mq.matches||document.hidden||Date.now()-idle<8000)return;var r=list.getBoundingClientRect();
+      if(r.bottom<0||r.top>window.innerHeight)return;go((cur()+1)%slides.length);}
+    mark();if(!reduce)timer=setInterval(tick,5000);
+  })();
+
+  /* forms (static: no backend) */
+  var bf=document.getElementById('booking-form');
+  bf.addEventListener('submit',function(e){
+    e.preventDefault();var r=bf.querySelector('.mf-response');
+    if(!bf.checkValidity()){r.textContent='Please fill in every field.';r.classList.add('is-visible');var bad=bf.querySelector(':invalid');if(bad)bad.focus();return;}
+    r.textContent='Thank you! We will confirm your booking shortly.';r.classList.add('is-visible');bf.reset();
+  });
+  [].forEach.call(document.querySelectorAll('.nl-form'),function(f){f.addEventListener('submit',function(e){e.preventDefault();if(f.checkValidity()){f.reset();f.querySelector('.nl-btn').textContent='Subscribed';}});});
+})();
+</script>
+<script async src="https://crm.lumeapixel.com/demo.js"></script>
+</body>
+</html>
