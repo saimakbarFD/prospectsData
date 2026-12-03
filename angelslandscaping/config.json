@@ -1,0 +1,372 @@
+{
+ "slug": "angelslandscaping",
+ "title": "Angel's Landscaping & Lawn Services | Landscaper in Lehigh Acres, FL",
+ "description": "Angel's Landscaping & Lawn Services offers landscaping, lawn mowing, mulch and rock beds, hedge trimming, sod and yard cleanups in Lehigh Acres, FL. Call (239) 878-3035 for a free quote.",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@8ea8806ddfd3d8e4e0a803bd93aded6a8d4772e6/angelslandscaping/favicon.webp",
+ "demo": {
+  "presets": {
+   "landscaping": {
+    "label": "Landscaping",
+    "noun": "Landscaping",
+    "demoBrand": "Angel's Landscaping & Lawn Services",
+    "announce": "Free quotes · Landscaping and lawn care in {city}",
+    "eyebrow": "{city} landscaper",
+    "h1": [
+     "Landscaping that makes",
+     "your {city} yard",
+     "feel like home"
+    ],
+    "sub": "Planting, mowing, mulch and rock beds and hedge trimming for {city} homes. One local call for a yard that looks cared for from the street to the back fence.",
+    "badge": {
+     "big": "Your Yard",
+     "small": "planted, trimmed, tidy"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Free quotes",
+     "Landscaping and lawn care",
+     "Clean finish every visit"
+    ],
+    "ticker": [
+     [
+      "Free quotes",
+      "Booking now"
+     ],
+     [
+      "Planting",
+      "Fresh beds"
+     ],
+     [
+      "Mowing",
+      "Weekly or biweekly"
+     ],
+     [
+      "Mulch",
+      "And rock beds"
+     ],
+     [
+      "Hedges",
+      "Shaped neat"
+     ],
+     [
+      "Lehigh Acres",
+      "Serving now"
+     ]
+    ],
+    "sunTitle": [
+     "Plant",
+     "Mow",
+     "Trim"
+    ],
+    "benefits": [
+     {
+      "t": "Designed around your home",
+      "d": "Plants, borders and beds picked to suit your house, your sunlight and how much upkeep you want, so the front yard looks pulled together."
+     },
+     {
+      "t": "Made for Southwest Florida yards",
+      "d": "Plantings and lawn care that make sense for sandy soil, summer rains and strong sun, with grass, shrubs and palms kept in shape as they grow."
+     },
+     {
+      "t": "Left clean and finished",
+      "d": "Clippings and trimmings cleared and walks and driveway blown off before we leave."
+     }
+    ],
+    "stepsTitle": "How it works",
+    "stepsSub": "From first idea to a finished yard.",
+    "steps": [
+     {
+      "t": "Get a free quote",
+      "d": "Tell us what your yard needs and we give you a clear price."
+     },
+     {
+      "t": "We do the work",
+      "d": "We plant, mow, trim and clean up on a day that works for you."
+     },
+     {
+      "t": "Enjoy your yard",
+      "d": "Your yard looks fresh and the cleanup is done before we leave."
+     }
+    ],
+    "baTitle": "Before and after.",
+    "baSub": "Example photos. Your finished yards will go here.",
+    "baTabs": [],
+    "galleryTitle": "The kind of yards we love to build",
+    "cmpTitle": "Doing it yourself vs. calling Angel's",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Weekends lost to yard work",
+     "Tools to buy and maintain",
+     "Plants that never take hold",
+     "Hedges that get away from you",
+     "Beds full of weeds"
+    ],
+    "good": [
+     "Your weekends back",
+     "A crew with the right equipment",
+     "Plantings suited to your yard",
+     "Hedges kept in shape",
+     "Fresh, tidy beds"
+    ],
+    "svcTitle": "What we do",
+    "svcSub": "Landscaping and lawn services for {city} homes.",
+    "services": [
+     {
+      "slug": "landscape-design",
+      "name": "Landscaping & planting",
+      "d": "New plants, shrubs and borders that give your yard a fresh, finished look.",
+      "long": "New shrubs, flowers and borders laid out to suit your home, whether you want to refresh one bed or redo the whole front yard.",
+      "icon": "seedling"
+     },
+     {
+      "slug": "lawn-mowing",
+      "name": "Lawn mowing & edging",
+      "d": "Regular mowing with crisp edges along walks, driveways and beds.",
+      "long": "Weekly or every other week mowing at the right height for Florida grass, with clean edges along driveways, walks and beds.",
+      "icon": "sheaf-of-rice"
+     },
+     {
+      "slug": "mulch-rock-beds",
+      "name": "Mulch & rock beds",
+      "d": "Weeded beds finished with fresh mulch or decorative rock.",
+      "long": "Old growth and weeds cleared out, then fresh mulch or decorative rock laid so your beds stay neat and are easier to look after.",
+      "icon": "potted-plant"
+     },
+     {
+      "slug": "hedge-trimming",
+      "name": "Hedge & shrub trimming",
+      "d": "Hedges and shrubs shaped and kept off walks, windows and walls.",
+      "long": "Hedges and shrubs trimmed back and shaped so they stay neat, clear of walkways and windows, with the cuttings cleared away.",
+      "icon": "herb"
+     },
+     {
+      "slug": "sod-installation",
+      "name": "Sod installation",
+      "d": "Fresh St. Augustine or Bahia sod to fill bare or patchy spots.",
+      "long": "New sod laid over bare or patchy areas for a green lawn right away.",
+      "icon": "herb"
+     },
+     {
+      "slug": "palm-trimming",
+      "name": "Palm trimming",
+      "d": "Dead fronds and seed pods removed so your palms look tidy.",
+      "long": "Dead fronds and seed pods trimmed off and hauled away.",
+      "icon": "palm-tree"
+     },
+     {
+      "slug": "yard-cleanup",
+      "name": "Yard & storm cleanups",
+      "d": "Fallen branches, leaves and overgrown areas cleared and hauled away.",
+      "long": "Overgrown corners, leaves and storm debris cleared and hauled away.",
+      "icon": "fallen-leaf"
+     }
+    ],
+    "sticker": {
+     "top": "Lehigh Acres",
+     "big": "Landscaping",
+     "band": "Plant · Mow · Trim"
+    },
+    "reviews": [
+     {
+      "q": "The new beds out front changed the whole look of our house. Everything was left clean and tidy.",
+      "n": "Maria G."
+     },
+     {
+      "q": "Our lawn and hedges finally look the way we wanted. Friendly, careful work and a fair price.",
+      "n": "James & Lisa R."
+     },
+     {
+      "q": "Easy to reach, showed up when planned and the yard looks great.",
+      "n": "Carlos D."
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What areas do you serve?",
+      "a": "Lehigh Acres and nearby areas like Fort Myers, Buckingham, Alva and Gateway. Call and we will let you know."
+     },
+     {
+      "q": "How much does landscaping cost?",
+      "a": "It depends on the size of your yard and the work you want. After a quick look, you get a clear price."
+     },
+     {
+      "q": "Do you do regular lawn care too?",
+      "a": "Yes. Mowing, edging and trimming can be booked along with planting and bed work."
+     },
+     {
+      "q": "Can you start with one small area?",
+      "a": "Yes. We can refresh a single bed or take on the whole yard."
+     }
+    ],
+    "ctaTitle": "Get your free quote",
+    "ctaSub": "Tell us about your yard and we'll call you back with a price.",
+    "formAsk": "What does your yard need?",
+    "heroSub": "Planting, lawn care & cleanups made easy.",
+    "heroNote": "Free quotes available today!",
+    "howTitle": "How Angel's works",
+    "moreTitle": "More than just mowing",
+    "moreSub": "Planting? Mulch? Yes, we do that too.",
+    "pills": [
+     {
+      "t": "Free quotes",
+      "icon": "memo"
+     },
+     {
+      "t": "Fresh planting",
+      "icon": "seedling"
+     },
+     {
+      "t": "Lawn mowing",
+      "icon": "sheaf-of-rice"
+     },
+     {
+      "t": "Crisp edges",
+      "icon": "scissors"
+     },
+     {
+      "t": "Mulch beds",
+      "icon": "potted-plant"
+     },
+     {
+      "t": "Rock beds",
+      "icon": "rock"
+     },
+     {
+      "t": "Hedge trimming",
+      "icon": "herb"
+     },
+     {
+      "t": "Palm trimming",
+      "icon": "palm-tree"
+     },
+     {
+      "t": "New sod",
+      "icon": "herb"
+     },
+     {
+      "t": "Yard cleanups",
+      "icon": "fallen-leaf"
+     }
+    ],
+    "blog": [
+     {
+      "cat": "Landscaping Tips",
+      "t": "Easy Front Yard Plants for a Lehigh Acres Home",
+      "d": "Pick plants that handle sun, sand and summer rain.",
+      "img": "service-landscape-design"
+     },
+     {
+      "cat": "Lawn Care Tips",
+      "t": "How Often Should You Mow During a Florida Summer?",
+      "d": "Warm, rainy months make grass grow fast.",
+      "img": "service-lawn-mowing"
+     },
+     {
+      "cat": "Yard Care",
+      "t": "Mulch or Rock: Which Suits Your Flower Beds?",
+      "d": "Each has its place. Here is how to choose.",
+      "img": "service-mulch-rock-beds"
+     }
+    ],
+    "bigQuote": "A yard that looks cared for, from the street to the back fence.",
+    "ctaBandTitle": "Ready For A Fresher Yard?"
+   }
+  },
+  "settings": {
+   "niche": "landscaping",
+   "brandName": "Angel's Landscaping & Lawn Services",
+   "logoWord": "Angel's",
+   "logoShowName": false,
+   "owner": "Rosaila",
+   "tagline": "Landscaping & Lawn · Lehigh Acres, FL",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "zip": "",
+   "address": "",
+   "phone": "(239) 878-3035",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "areas": [
+    "Lehigh Acres",
+    "Fort Myers",
+    "Buckingham",
+    "Alva",
+    "Gateway",
+    "North Fort Myers",
+    "Cape Coral",
+    "Estero",
+    "San Carlos Park",
+    "Bonita Springs"
+   ],
+   "colors": {
+    "primary": "#26271A",
+    "accent": "#7C6224",
+    "highlight": "#DCC88E",
+    "highlight2": "#E9DCB4",
+    "accentHi": "#DCC88E"
+   },
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@8ea8806ddfd3d8e4e0a803bd93aded6a8d4772e6/angelslandscaping/logo.webp",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@8ea8806ddfd3d8e4e0a803bd93aded6a8d4772e6/angelslandscaping/logo-dark.webp",
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1630443069393-3ed603e7f37a?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1785204148960-54ff75c77657?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1778994023470-584df08d4ea3?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1705646389601-325dc5864fbf?auto=format&fit=crop&q=70&w=900",
+    "service-landscape-design": "https://images.unsplash.com/photo-1555955207-b96159c16808?auto=format&fit=crop&q=70&w=900",
+    "service-lawn-mowing": "https://images.unsplash.com/photo-1782613064276-750c3a3ccdec?auto=format&fit=crop&q=70&w=900",
+    "service-mulch-rock-beds": "https://images.unsplash.com/photo-1775356127691-3aa87e5d8175?auto=format&fit=crop&q=70&w=900",
+    "service-hedge-trimming": "https://images.unsplash.com/photo-1764173040050-b7a87824bc22?auto=format&fit=crop&q=70&w=900"
+   },
+   "credits": [
+    {
+     "n": "Tom Nora",
+     "u": "tomnora"
+    },
+    {
+     "n": "Adhitya Sibikumar",
+     "u": "adhitya_2505"
+    },
+    {
+     "n": "QY Liu",
+     "u": "qy_liu"
+    },
+    {
+     "n": "Scott Hendrickson",
+     "u": "desertlivin"
+    },
+    {
+     "n": "Quilia",
+     "u": "heyquilia"
+    },
+    {
+     "n": "Kenny Perez",
+     "u": "kenny_kalix"
+    },
+    {
+     "n": "Leonie Clough",
+     "u": "leoniec"
+    },
+    {
+     "n": "Centre for Ageing Better",
+     "u": "ageing_better"
+    }
+   ],
+   "showTemplatePanel": false,
+   "stateName": "Florida",
+   "logoHeight": "78px"
+  },
+  "about": {
+   "title": "A yard you are proud of",
+   "sub": "{owner} and {brand} help {city} homeowners plant, tidy and care for their yards, from the first quote to the final cleanup.",
+   "points": [
+    "Landscaping and lawn care with one call.",
+    "Straight answers on price and timing.",
+    "Serving {city}, Fort Myers and nearby Lee County."
+   ]
+  }
+ },
+ "design": "summit"
+}
