@@ -4023,7 +4023,8 @@
     "Auto detailing service interior detailing"
    ],
    "demos": [
-    "design5"
+    "design5",
+    "juanitosprecisionautodetailing"
    ],
    "desc": "gloved hand spraying cleaner inside a car door",
    "n": "Towfiqu barbhuiya",
@@ -4047,7 +4048,8 @@
     "Auto detailing service ceramic coating"
    ],
    "demos": [
-    "design5"
+    "design5",
+    "juanitosprecisionautodetailing"
    ],
    "desc": "wet red sports car rear with water beading",
    "n": "Yuvraj Singh",
@@ -4076,6 +4078,149 @@
    "desc": "detailed engine bay of a blue car",
    "n": "Camilo Ayala",
    "u": "camiloayala"
+  },
+  {
+   "id": "photo-1616761879141-f485e5fed5df",
+   "topics": [
+    "car detailing hero"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing hero",
+   "photographer": "Douglas Fehr|roninfehr"
+  },
+  {
+   "id": "photo-1708805282695-ef186db20192",
+   "topics": [
+    "car detailing about"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing about",
+   "photographer": "Zac Nielson|zacherynielson"
+  },
+  {
+   "id": "photo-1708805282676-0c15476eb8a2",
+   "topics": [
+    "car detailing benefit-0"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing benefit-0",
+   "photographer": "Zac Nielson|zacherynielson"
+  },
+  {
+   "id": "photo-1708805282706-f44730b7e527",
+   "topics": [
+    "car detailing benefit-1"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing benefit-1",
+   "photographer": "Zac Nielson|zacherynielson"
+  },
+  {
+   "id": "photo-1549207107-2704df6b92ab",
+   "topics": [
+    "car detailing benefit-2"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing benefit-2",
+   "photographer": "Samuel-Elias Nadler|mrsamuelelias"
+  },
+  {
+   "id": "photo-1781890381002-8cdb499b406a",
+   "topics": [
+    "car detailing exterior-wash"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing service-exterior-wash",
+   "photographer": "Sem Ramon|ramonsem"
+  },
+  {
+   "id": "photo-1620584899131-a5ff5f8fbb03",
+   "topics": [
+    "car detailing paint-correction"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing service-paint-correction",
+   "photographer": "Neelabh Raj|neelabh_raj"
+  },
+  {
+   "id": "photo-1740239945026-b9ac0e818069",
+   "topics": [
+    "car detailing ceramic-coating"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing service-ceramic-coating",
+   "photographer": "Noelephants Flying|noelephantsflying"
+  },
+  {
+   "id": "photo-1732357624591-f2137085659b",
+   "topics": [
+    "car detailing leather-care"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing service-leather-care",
+   "photographer": "Muhammad Saad|wallpaperbysaad"
+  },
+  {
+   "id": "photo-1652898072202-5084dc85b850",
+   "topics": [
+    "car detailing headlight-restoration"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing service-headlight-restoration",
+   "photographer": "Vladyslav Lytvyshchenko|vladosek"
+  },
+  {
+   "id": "photo-1654616111851-5394318e3279",
+   "topics": [
+    "car detailing engine-bay"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing service-engine-bay",
+   "photographer": "Alex Marc Wagner|alexmarcwagner"
+  },
+  {
+   "id": "photo-1531436062681-6e2a24161410",
+   "topics": [
+    "car detailing news-0"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing news-0",
+   "photographer": "Sid Ramirez|sidneyramirez"
+  },
+  {
+   "id": "photo-1661192556905-6e5d1583465e",
+   "topics": [
+    "car detailing news-1"
+   ],
+   "demos": [
+    "juanitosprecisionautodetailing"
+   ],
+   "desc": "car detailing news-1",
+   "photographer": "Taylor|taylor_08"
   }
  ],
  "examplePairs": [
