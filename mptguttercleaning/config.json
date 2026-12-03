@@ -90,7 +90,9 @@
     ],
     "baTitle": "See the difference",
     "baSub": "Example photos.",
-    "baTabs": [],
+    "baTabs": [
+     "Gutters"
+    ],
     "galleryTitle": "Recent work",
     "cmpTitle": "Why {city} homeowners call {brand}",
     "cmpBad": "Doing it yourself",
@@ -233,10 +235,78 @@
     "highlight2": "#CFE9FF",
     "accentHi": "#8DD33A"
    },
-   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3d342e642ca2176d7058ce1885aedbee9a282434/mptguttercleaning/logo.webp",
-   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3d342e642ca2176d7058ce1885aedbee9a282434/mptguttercleaning/logo.webp",
-   "images": {},
-   "credits": [],
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@25627b68fcd8eb32d75c8bb37be81e9c072988fa/mptguttercleaning/logo.webp",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@25627b68fcd8eb32d75c8bb37be81e9c072988fa/mptguttercleaning/logo.webp",
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1645892399945-bad477acd3e3?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1569898773055-2f2b6e97e1ed?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1634853982486-c06f0e17940f?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1660020485361-baa863003991?auto=format&fit=crop&q=70&w=900",
+    "benefit-2": "https://images.unsplash.com/photo-1581578785417-e2cae8cb6af5?auto=format&fit=crop&q=70&w=900",
+    "service-gutter-cleaning": "https://images.unsplash.com/photo-1665442348932-6e16d72fe163?auto=format&fit=crop&q=70&w=900",
+    "service-downspout-flushing": "https://images.unsplash.com/photo-1654531015087-8cc3d04d1b2d?auto=format&fit=crop&q=70&w=900",
+    "service-gutter-guards": "https://images.unsplash.com/photo-1524568292009-5c8f3fe5dcc7?auto=format&fit=crop&q=70&w=900",
+    "service-roof-debris-removal": "https://images.unsplash.com/photo-1794967482774-efb8173075b3?auto=format&fit=crop&q=70&w=900",
+    "service-gutter-brightening": "https://images.unsplash.com/photo-1744044155829-610dded4cead?auto=format&fit=crop&q=70&w=900",
+    "service-storm-cleanup": "https://images.unsplash.com/photo-1754755624686-59c6d570a324?auto=format&fit=crop&q=70&w=1100",
+    "service-soffit-fascia-cleaning": "https://images.unsplash.com/photo-1775695161075-f286033564df?auto=format&fit=crop&q=70&w=1100",
+    "before-0": "https://images.unsplash.com/photo-1665442350373-c8e7fc6560de?auto=format&fit=crop&q=70&w=1400",
+    "after-0": "https://images.unsplash.com/photo-1677945451878-de79f98149c9?auto=format&fit=crop&q=70&w=1400"
+   },
+   "credits": [
+    {
+     "n": "Aarya",
+     "u": "aaryat"
+    },
+    {
+     "n": "Zachary Keimig",
+     "u": "zacharykeimig"
+    },
+    {
+     "n": "Luke Southern",
+     "u": "lukesouthern"
+    },
+    {
+     "n": "Mounish Raja",
+     "u": "mounishraja"
+    },
+    {
+     "n": "CDC",
+     "u": "cdc"
+    },
+    {
+     "n": "Jon Sailer",
+     "u": "jonmsailer"
+    },
+    {
+     "n": "Taylor Hammersla",
+     "u": "taylor_hammersla"
+    },
+    {
+     "n": "Lubomirkin",
+     "u": "lubomirkin"
+    },
+    {
+     "n": "Sean Thoman",
+     "u": "sthomanns"
+    },
+    {
+     "n": "Aleksi Partanen",
+     "u": "aleksi_p"
+    },
+    {
+     "n": "Kilian Murphy",
+     "u": "excellentcx"
+    },
+    {
+     "n": "Sebastian Schuster",
+     "u": "sschusterphotoart"
+    },
+    {
+     "n": "Ian Talmacs",
+     "u": "iantalmacs"
+    }
+   ],
    "showTemplatePanel": false,
    "stateName": "Florida",
    "logoHeight": "64px"
