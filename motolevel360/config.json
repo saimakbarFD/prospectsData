@@ -1,0 +1,265 @@
+{
+ "slug": "motolevel360",
+ "title": "MotoLevel360 | Car Detailing in Lehigh Acres, FL",
+ "description": "MotoLevel360 offers interior detailing, hand washing, paint correction, ceramic coating and motorcycle detailing in Lehigh Acres, FL. Call (201) 936-2059.",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3d342e642ca2176d7058ce1885aedbee9a282434/motolevel360/favicon.webp",
+ "design": "shine",
+ "demo": {
+  "presets": {
+   "detailing": {
+    "label": "Auto detailing",
+    "noun": "Auto Detailing",
+    "demoBrand": "MotoLevel360",
+    "eyebrow": "What we do",
+    "h1": [
+     "Detailing That Takes",
+     "Your Ride to the Next",
+     "Level"
+    ],
+    "sub": "{brand} cleans, polishes and protects cars, trucks and bikes across {city} with patient hand work and a clear quote before we start.",
+    "svcTitle": "Our Services",
+    "svcSub": "From a careful hand wash to paint correction and ceramic coating, choose what your vehicle needs and request a time that suits you.",
+    "services": [
+     {
+      "slug": "interior-detail",
+      "name": "Interior Detailing",
+      "d": "Vacuuming, shampooing and wipe-down that clears sand, spills and odors from seats, carpets and trim."
+     },
+     {
+      "slug": "exterior-wash",
+      "name": "Exterior Hand Wash",
+      "d": "A gentle hand wash for paint, wheels and glass that rinses away pollen, bugs and road film."
+     },
+     {
+      "slug": "paint-correction",
+      "name": "Paint Correction",
+      "d": "Careful machine polishing that reduces swirls, haze and light scratches to bring back depth."
+     },
+     {
+      "slug": "ceramic-coating",
+      "name": "Ceramic Coating",
+      "d": "A protective layer that helps paint stand up to Florida sun and makes water bead and slide off."
+     },
+     {
+      "slug": "motorcycle-detailing",
+      "name": "Motorcycle Detailing",
+      "d": "Hand cleaning for paint, chrome, wheels and seats, with care around chains, gauges and electrics."
+     },
+     {
+      "slug": "headlight-restoration",
+      "name": "Headlight Restoration",
+      "d": "Sanding and polishing cloudy, yellowed lenses so your headlights look clear again."
+     },
+     {
+      "slug": "engine-bay",
+      "name": "Engine Bay Cleaning",
+      "d": "Safe degreasing and dressing that leaves the engine bay clean and easy to check."
+     }
+    ],
+    "reviews": [
+     {
+      "q": "The inside of my SUV looks new again. Every cup holder and seat track was spotless.",
+      "n": "Anthony L."
+     },
+     {
+      "q": "Swirls on my black paint are gone and the shine is unreal. Clear price from the start.",
+      "n": "Yesenia M."
+     },
+     {
+      "q": "They detailed my bike and my truck the same day. Chrome and wheels look perfect.",
+      "n": "Chris B."
+     }
+    ],
+    "blog": [
+     {
+      "cat": "Care tips",
+      "t": "How often should you detail a car in Florida?",
+      "d": "A simple schedule for heat, sand, pollen and summer storms.",
+      "img": "news-0"
+     },
+     {
+      "cat": "Paint",
+      "t": "What strong sun and love bugs do to your paint",
+      "d": "Early signs of damage, and the habits that help slow it down.",
+      "img": "news-1"
+     },
+     {
+      "cat": "Protection",
+      "t": "Wax or ceramic coating: which suits you?",
+      "d": "How long each one lasts, what upkeep it needs and who it fits best.",
+      "img": "news-2"
+     }
+    ],
+    "ctaTitle": "Book Your Detail",
+    "ctaSub": "Tell us what you drive and which service you want. We will call you to confirm the price and a time.",
+    "announce": "Auto detailing in {city}, {state}",
+    "badge": {
+     "big": "7",
+     "small": "Detailing services"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Clear quotes",
+     "Careful hand work",
+     "Local to {city}"
+    ],
+    "ticker": [
+     [
+      "Interior",
+      "detailing"
+     ],
+     [
+      "Hand",
+      "washing"
+     ],
+     [
+      "Paint",
+      "correction"
+     ],
+     [
+      "Ceramic",
+      "coating"
+     ],
+     [
+      "Motorcycle",
+      "detailing"
+     ],
+     [
+      "Headlight",
+      "restoration"
+     ]
+    ],
+    "sunTitle": [
+     "Why",
+     "drivers",
+     "book us"
+    ],
+    "benefits": [
+     {
+      "t": "Careful hand work",
+      "d": "Every panel and seat gets real attention."
+     },
+     {
+      "t": "Clear quotes",
+      "d": "Know the price before work starts."
+     },
+     {
+      "t": "Florida ready",
+      "d": "Care planned around sun, sand and salt."
+     }
+    ],
+    "stepsTitle": "How It Works",
+    "stepsSub": "Booking a detail is simple.",
+    "steps": [
+     {
+      "t": "Request a quote",
+      "d": "Tell us about your car."
+     },
+     {
+      "t": "Confirm a time",
+      "d": "We call to agree the price and day."
+     },
+     {
+      "t": "Enjoy the shine",
+      "d": "Check the finished car with us."
+     }
+    ],
+    "baTitle": "Before and After",
+    "baSub": "Example photos.",
+    "baTabs": [],
+    "galleryTitle": "Our Work",
+    "cmpTitle": "The Difference",
+    "cmpBad": "Rushed wash",
+    "bad": [
+     "Swirl marks",
+     "Missed corners",
+     "Surprise charges",
+     "Harsh soaps",
+     "Water spots"
+    ],
+    "good": [
+     "Gentle method",
+     "Detailed interiors",
+     "Quote up front",
+     "Paint-safe products",
+     "Careful drying"
+    ],
+    "sticker": {
+     "top": "Book a",
+     "big": "Detail",
+     "band": "Lehigh Acres"
+    },
+    "faqs": [
+     {
+      "q": "How do I get a price?",
+      "a": "Call {phone} or send the booking form with your vehicle and the service you want."
+     },
+     {
+      "q": "How long does a detail take?",
+      "a": "It depends on the vehicle and its condition. We give you a time estimate with your quote."
+     },
+     {
+      "q": "Which areas do you serve?",
+      "a": "{city} and nearby Lee County communities."
+     },
+     {
+      "q": "Should I empty my car first?",
+      "a": "Please take out valuables and personal items before your visit."
+     }
+    ],
+    "formAsk": "Which service do you need?"
+   }
+  },
+  "settings": {
+   "niche": "detailing",
+   "brandName": "MotoLevel360",
+   "logoWord": "MotoLevel360",
+   "owner": "",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "address": "",
+   "phone": "(201) 936-2059",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "areas": [
+    "Lehigh Acres",
+    "Fort Myers",
+    "Cape Coral",
+    "Buckingham",
+    "Alva",
+    "Gateway",
+    "Fort Myers Shores",
+    "Estero",
+    "San Carlos Park"
+   ],
+   "images": {},
+   "credits": [],
+   "markWord": "MOTO",
+   "logoShowName": true,
+   "tagline": "Lehigh Acres, FL",
+   "zip": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "colors": {
+    "primary": "#1A1A1D",
+    "accent": "#C03434",
+    "highlight": "#F07A7A",
+    "accentHi": "#F07A7A"
+   },
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3d342e642ca2176d7058ce1885aedbee9a282434/motolevel360/logo.webp",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3d342e642ca2176d7058ce1885aedbee9a282434/motolevel360/logo-dark.webp",
+   "showTemplatePanel": false
+  },
+  "about": {
+   "title": "Every Detail, All The Way Around",
+   "sub": "{brand} is a car detailing service in {city} that takes care of your vehicle inside and out, with careful work and honest advice.",
+   "p2": "Every vehicle gets a full walk-around, a clear plan and a final check with you.",
+   "points": [
+    "Quote agreed before work starts",
+    "Care planned around Florida sun, sand and rain",
+    "Serving {city}, Fort Myers and Cape Coral"
+   ]
+  }
+ }
+}

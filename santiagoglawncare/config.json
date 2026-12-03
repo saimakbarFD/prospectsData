@@ -1,0 +1,330 @@
+{
+ "slug": "santiagoglawncare",
+ "title": "Santiago G. Lawncare | Lawn Care & Landscaping in Bonita Springs, FL",
+ "description": "Santiago G. Lawncare offers lawn mowing, landscaping, hedge trimming, mulch beds, palm trimming and yard cleanups in Bonita Springs, Estero and Naples, FL. Call (239) 494-2105 for a free quote.",
+ "favicon": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cpath%20d%3D%22M9%2060V31a23%2023%200%200%201%2046%200v29z%22%20fill%3D%22%231D5FA0%22%2F%3E%3Cpath%20d%3D%22M9%2048h11.5v12H9z%22%20fill%3D%22%23A6D96A%22%2F%3E%3Cpath%20d%3D%22M20.5%2048H32v12H20.5z%22%20fill%3D%22%237DBB45%22%2F%3E%3Cpath%20d%3D%22M32%2048h11.5v12H32z%22%20fill%3D%22%23A6D96A%22%2F%3E%3Cpath%20d%3D%22M43.5%2048H55v12H43.5z%22%20fill%3D%22%237DBB45%22%2F%3E%3Cpath%20d%3D%22M33.5%2048c-.6-9-1.6-17-3.6-25.5%22%20stroke%3D%22%23fff%22%20stroke-width%3D%223.6%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M30%2022c-6-4.5-13.5-3.5-18%202.5%206-1.6%2011.5-.8%2018-2.5zM30%2022c6-5.5%2014.5-5.5%2019-.5-6.2-1.3-12.6-.4-19%20.5zM30%2022c-3-6.5-9-9.5-15.5-8.5%205.4%202%2010.4%205%2015.5%208.5zM30%2022c2-6.5%208-10.5%2014.5-9.5-5.4%202.2-10.4%205.4-14.5%209.5zM30%2022c7.5.2%2012.6%204.5%2013.6%2011-4-4.6-8.4-7-13.6-11z%22%20fill%3D%22%23fff%22%2F%3E%3C%2Fsvg%3E",
+ "demo": {
+  "presets": {
+   "landscaping": {
+    "label": "Lawn care & landscaping",
+    "noun": "Lawn Care",
+    "demoBrand": "Santiago G. Lawncare",
+    "announce": "Free quotes · Lawn care and landscaping in {city}",
+    "eyebrow": "{city} lawn care",
+    "h1": [
+     "Lawn care that keeps",
+     "your {city} yard",
+     "green and sharp"
+    ],
+    "sub": "Mowing, edging, planting, mulch beds and hedge trimming for {city} homes. One local call for a yard that looks cared for from the street to the lanai.",
+    "badge": {
+     "big": "Your Yard",
+     "small": "mowed, trimmed, tidy"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Free quotes",
+     "Lawn care and landscaping",
+     "Clean finish every visit"
+    ],
+    "ticker": [
+     [
+      "Free quotes",
+      "Booking now"
+     ],
+     [
+      "Mowing",
+      "Weekly or biweekly"
+     ],
+     [
+      "Edging",
+      "Crisp lines"
+     ],
+     [
+      "Mulch",
+      "And rock beds"
+     ],
+     [
+      "Hedges",
+      "Shaped neat"
+     ],
+     [
+      "Bonita Springs",
+      "Serving now"
+     ]
+    ],
+    "sunTitle": [
+     "Mow",
+     "Plant",
+     "Trim"
+    ],
+    "benefits": [
+     {
+      "t": "A lawn that stays sharp",
+      "d": "Mowed at the right height for Florida grass, with clean edges along the driveway, walks and beds every visit."
+     },
+     {
+      "t": "Made for Gulf Coast yards",
+      "d": "Care that suits sandy soil, summer rains and strong sun, with grass, shrubs and palms kept in shape as they grow."
+     },
+     {
+      "t": "Left clean and finished",
+      "d": "Clippings and trimmings cleared and walks and driveway blown off before we leave."
+     }
+    ],
+    "stepsTitle": "How it works",
+    "stepsSub": "From the first call to a tidy yard.",
+    "steps": [
+     {
+      "t": "Get a free quote",
+      "d": "Tell us what your yard needs and we give you a clear price."
+     },
+     {
+      "t": "We do the work",
+      "d": "We mow, plant, trim and clean up on a day that works for you."
+     },
+     {
+      "t": "Enjoy your yard",
+      "d": "Your yard looks fresh and the cleanup is done before we leave."
+     }
+    ],
+    "baTitle": "Before and after.",
+    "baSub": "Example photos. Your finished yards will go here.",
+    "baTabs": [],
+    "galleryTitle": "The kind of yards we love to care for",
+    "cmpTitle": "Doing it yourself vs. calling Santiago G.",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Weekends lost to yard work",
+     "Tools to buy and maintain",
+     "Plants that never take hold",
+     "Hedges that get away from you",
+     "Beds full of weeds"
+    ],
+    "good": [
+     "Your weekends back",
+     "A crew with the right equipment",
+     "Plantings suited to your yard",
+     "Hedges kept in shape",
+     "Fresh, tidy beds"
+    ],
+    "svcTitle": "What we do",
+    "svcSub": "Lawn care and landscaping for {city} homes.",
+    "services": [
+     {
+      "slug": "lawn-mowing",
+      "name": "Lawn mowing & edging",
+      "d": "Regular mowing with crisp edges along walks, driveways and beds.",
+      "long": "Weekly or every other week mowing at the right height for St. Augustine and other Florida grasses, with clean edges along driveways, walks and beds.",
+      "icon": "sheaf-of-rice"
+     },
+     {
+      "slug": "landscaping-planting",
+      "name": "Landscaping & planting",
+      "d": "New plants, shrubs and borders that give your yard a fresh, finished look.",
+      "long": "New shrubs, flowers and borders laid out to suit your home, whether you want to refresh one bed or redo the whole front yard.",
+      "icon": "seedling"
+     },
+     {
+      "slug": "hedge-trimming",
+      "name": "Hedge & shrub trimming",
+      "d": "Hedges and shrubs shaped and kept off walks, windows and walls.",
+      "long": "Hedges and shrubs trimmed back and shaped so they stay neat and clear of walkways, windows and the lanai, with the cuttings cleared away.",
+      "icon": "herb"
+     },
+     {
+      "slug": "mulch-rock-beds",
+      "name": "Mulch & rock beds",
+      "d": "Weeded beds finished with fresh mulch or decorative rock.",
+      "long": "Old growth and weeds cleared out, then fresh mulch or decorative rock laid so your beds stay neat and are easier to look after.",
+      "icon": "potted-plant"
+     },
+     {
+      "slug": "palm-trimming",
+      "name": "Palm trimming",
+      "d": "Dead fronds and seed pods removed so your palms look tidy.",
+      "long": "Dead fronds and seed pods trimmed off and hauled away.",
+      "icon": "palm-tree"
+     },
+     {
+      "slug": "sod-installation",
+      "name": "Sod installation",
+      "d": "Fresh St. Augustine or Bahia sod to fill bare or patchy spots.",
+      "long": "New sod laid over bare or patchy areas for a green lawn right away.",
+      "icon": "herb"
+     },
+     {
+      "slug": "yard-cleanup",
+      "name": "Yard & storm cleanups",
+      "d": "Fallen branches, fronds and overgrown areas cleared and hauled away.",
+      "long": "Overgrown corners, fallen fronds and storm debris cleared and hauled away.",
+      "icon": "fallen-leaf"
+     }
+    ],
+    "sticker": {
+     "top": "Bonita Springs",
+     "big": "Lawn Care",
+     "band": "Mow · Plant · Trim"
+    },
+    "reviews": [
+     {
+      "q": "Our lawn has never looked this even. The edges along the driveway are perfect every week.",
+      "n": "Linda M."
+     },
+     {
+      "q": "They cleaned up the beds, added fresh mulch and trimmed the hedges. The house looks so much better.",
+      "n": "Robert & Ann K."
+     },
+     {
+      "q": "Easy to reach, shows up when planned and leaves everything tidy.",
+      "n": "Jorge P."
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What areas do you serve?",
+      "a": "Bonita Springs and nearby areas like Estero, Naples, San Carlos Park and Fort Myers. Call and we will let you know."
+     },
+     {
+      "q": "How much does lawn care cost?",
+      "a": "It depends on the size of your yard and how often you want service. After a quick look, you get a clear price."
+     },
+     {
+      "q": "Do you do landscaping too?",
+      "a": "Yes. Planting, mulch and rock beds and hedge trimming can be booked along with regular mowing."
+     },
+     {
+      "q": "Can you start with one small area?",
+      "a": "Yes. We can refresh a single bed or take on the whole yard."
+     }
+    ],
+    "ctaTitle": "Get your free quote",
+    "ctaSub": "Tell us about your yard and we'll call you back with a price.",
+    "formAsk": "What does your yard need?",
+    "heroSub": "Mowing, planting & cleanups made easy.",
+    "heroNote": "Free quotes available today!",
+    "howTitle": "How Santiago G. works",
+    "moreTitle": "More than just mowing",
+    "moreSub": "Planting? Mulch? Yes, we do that too.",
+    "pills": [
+     {
+      "t": "Free quotes",
+      "icon": "memo"
+     },
+     {
+      "t": "Fresh planting",
+      "icon": "seedling"
+     },
+     {
+      "t": "Lawn mowing",
+      "icon": "sheaf-of-rice"
+     },
+     {
+      "t": "Crisp edges",
+      "icon": "scissors"
+     },
+     {
+      "t": "Mulch beds",
+      "icon": "potted-plant"
+     },
+     {
+      "t": "Rock beds",
+      "icon": "rock"
+     },
+     {
+      "t": "Hedge trimming",
+      "icon": "herb"
+     },
+     {
+      "t": "Palm trimming",
+      "icon": "palm-tree"
+     },
+     {
+      "t": "New sod",
+      "icon": "herb"
+     },
+     {
+      "t": "Yard cleanups",
+      "icon": "fallen-leaf"
+     }
+    ],
+    "blog": [
+     {
+      "cat": "Lawn Care Tips",
+      "t": "How Often Should You Mow During a Florida Summer?",
+      "d": "Warm, rainy months make grass grow fast.",
+      "img": "service-lawn-mowing"
+     },
+     {
+      "cat": "Landscaping Tips",
+      "t": "Easy Front Yard Plants for a Bonita Springs Home",
+      "d": "Pick plants that handle sun, sand and summer rain.",
+      "img": "service-landscaping-planting"
+     },
+     {
+      "cat": "Yard Care",
+      "t": "When to Trim Hedges and Shrubs in Southwest Florida",
+      "d": "Timing that keeps them full and tidy.",
+      "img": "service-hedge-trimming"
+     }
+    ],
+    "bigQuote": "A yard that looks cared for, from the street to the lanai.",
+    "ctaBandTitle": "Ready For A Greener Yard?"
+   }
+  },
+  "settings": {
+   "niche": "landscaping",
+   "brandName": "Santiago G. Lawncare",
+   "logoWord": "Santiago G.",
+   "logoShowName": true,
+   "owner": "Santiago",
+   "tagline": "Lawn Care · Bonita Springs, FL",
+   "city": "Bonita Springs",
+   "state": "FL",
+   "zip": "",
+   "address": "",
+   "phone": "(239) 494-2105",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "areas": [
+    "Bonita Springs",
+    "Estero",
+    "Naples",
+    "North Naples",
+    "Pelican Bay",
+    "Golden Gate",
+    "San Carlos Park",
+    "Three Oaks",
+    "Fort Myers",
+    "Fort Myers Beach"
+   ],
+   "colors": {
+    "primary": "#14301F",
+    "accent": "#1D5FA0",
+    "highlight": "#A6D96A",
+    "highlight2": "#E3F3CF",
+    "accentHi": "#A6D96A"
+   },
+   "logoUrl": "",
+   "logoUrlDark": "",
+   "images": {},
+   "credits": [],
+   "showTemplatePanel": false,
+   "stateName": "Florida",
+   "logoMark": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\"><path d=\"M9 60V31a23 23 0 0 1 46 0v29z\" fill=\"#1D5FA0\"/><path d=\"M9 48h11.5v12H9z\" fill=\"#A6D96A\"/><path d=\"M20.5 48H32v12H20.5z\" fill=\"#7DBB45\"/><path d=\"M32 48h11.5v12H32z\" fill=\"#A6D96A\"/><path d=\"M43.5 48H55v12H43.5z\" fill=\"#7DBB45\"/><path d=\"M33.5 48c-.6-9-1.6-17-3.6-25.5\" stroke=\"#fff\" stroke-width=\"3.6\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M30 22c-6-4.5-13.5-3.5-18 2.5 6-1.6 11.5-.8 18-2.5zM30 22c6-5.5 14.5-5.5 19-.5-6.2-1.3-12.6-.4-19 .5zM30 22c-3-6.5-9-9.5-15.5-8.5 5.4 2 10.4 5 15.5 8.5zM30 22c2-6.5 8-10.5 14.5-9.5-5.4 2.2-10.4 5.4-14.5 9.5zM30 22c7.5.2 12.6 4.5 13.6 11-4-4.6-8.4-7-13.6-11z\" fill=\"#fff\"/></svg>"
+  },
+  "about": {
+   "title": "Lawn care with a personal touch",
+   "sub": "{owner} and {brand} keep {city} lawns mowed, beds fresh and hedges in shape, with one local call for the whole yard.",
+   "points": [
+    "Mowing, planting and trimming from one crew.",
+    "Straight answers on price and timing.",
+    "Serving {city}, Estero, Naples and nearby communities."
+   ]
+  }
+ },
+ "design": "summit"
+}
