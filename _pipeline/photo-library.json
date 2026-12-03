@@ -349,7 +349,8 @@
     "Roofing & siding"
    ],
    "demos": [
-    "globaldynamicresources"
+    "globaldynamicresources",
+    "uslegacyremodeling"
    ]
   },
   {
@@ -3823,6 +3824,90 @@
    "desc": "modern house with palm trees along a green lawn",
    "n": "Alef Morais",
    "u": "alef_visuals"
+  },
+  {
+   "id": "photo-1787094473734-4ecf0bbb62dd",
+   "topics": [
+    "white brick two-story house with curved columned porch and green lawn"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "White brick two-story house with curved columned porch and green lawn",
+   "n": "Roger Starnes Sr",
+   "u": "rstar50"
+  },
+  {
+   "id": "photo-1788616051964-19e17fe8e0b3",
+   "topics": [
+    "workers using cordless drills on a house roof under repair"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "Workers using cordless drills on a house roof under repair",
+   "n": "LXS Photography",
+   "u": "lxsphotography"
+  },
+  {
+   "id": "photo-1488812690953-601000f207e4",
+   "topics": [
+    "gabled house rooflines under dark storm clouds"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "Gabled house rooflines under dark storm clouds",
+   "n": "Alexander Andrews",
+   "u": "alex_andrews"
+  },
+  {
+   "id": "photo-1716037991590-c975184b37df",
+   "topics": [
+    "contractor in a white hard hat reviewing a paper floor plan"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "Contractor in a white hard hat reviewing a paper floor plan",
+   "n": "Wesley Pacífico",
+   "u": "wpacifico"
+  },
+  {
+   "id": "photo-1788217158679-5f7a52049ecc",
+   "topics": [
+    "modern kitchen with walnut cabinets and white island"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "Modern kitchen with walnut cabinets and white island",
+   "n": "Clay Banks",
+   "u": "claybanks"
+  },
+  {
+   "id": "photo-1733431772808-82d878e59000",
+   "topics": [
+    "freshly hung drywall with taped and mudded joints"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "Freshly hung drywall with taped and mudded joints",
+   "n": "Brian Wangenheim",
+   "u": "brianwangenheim"
+  },
+  {
+   "id": "photo-1792628953846-c6101b841068",
+   "topics": [
+    "new wooden privacy fence around a grassy backyard"
+   ],
+   "demos": [
+    "uslegacyremodeling"
+   ],
+   "desc": "New wooden privacy fence around a grassy backyard",
+   "n": "Josh Lemmon",
+   "u": "wolfie_website"
   }
  ],
  "examplePairs": [

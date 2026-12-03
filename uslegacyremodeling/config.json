@@ -2,7 +2,7 @@
  "slug": "uslegacyremodeling",
  "title": "US Legacy Home Improvements | Roofing & Remodeling in Houston, TX",
  "description": "US Legacy Home Improvements handles roofing, kitchen and bathroom remodels, sheetrock, painting and fencing in Houston, TX. Free estimates. Call (713) 377-4041.",
- "favicon": "",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@86eac519dc027f383eea949aff645d9f92342347/uslegacyremodeling/favicon.webp",
  "demo": {
   "presets": {
    "remodel": {
@@ -12,8 +12,8 @@
     "announce": "Free estimates · Roofing, remodeling and fencing in {city}",
     "eyebrow": "{city} home improvement contractor",
     "h1": [
-     "Roofs, remodels",
-     "and fences",
+     "Houston roofing,",
+     "remodeling and fences",
      "done right."
     ],
     "sub": "Roofing, kitchen and bathroom remodels, sheetrock, painting and fencing across {city}. Clear communication and a written quote before work begins.",
@@ -230,12 +230,54 @@
     "highlight2": "#E4E9FB",
     "accentHi": "#FF6B6B"
    },
-   "logoUrl": "",
-   "images": {},
-   "credits": [],
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@86eac519dc027f383eea949aff645d9f92342347/uslegacyremodeling/logo.webp",
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1787094473734-4ecf0bbb62dd?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1788616051964-19e17fe8e0b3?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1488812690953-601000f207e4?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1716037991590-c975184b37df?auto=format&fit=crop&q=70&w=900",
+    "service-roofing": "https://images.unsplash.com/photo-1633759593085-1eaeb724fc88?auto=format&fit=crop&q=70&w=1100",
+    "service-kitchen-bath": "https://images.unsplash.com/photo-1788217158679-5f7a52049ecc?auto=format&fit=crop&q=70&w=1100",
+    "service-sheetrock": "https://images.unsplash.com/photo-1733431772808-82d878e59000?auto=format&fit=crop&q=70&w=1100",
+    "service-fencing": "https://images.unsplash.com/photo-1792628953846-c6101b841068?auto=format&fit=crop&q=70&w=1100"
+   },
+   "credits": [
+    {
+     "n": "Roger Starnes Sr",
+     "u": "rstar50"
+    },
+    {
+     "n": "LXS Photography",
+     "u": "lxsphotography"
+    },
+    {
+     "n": "Alexander Andrews",
+     "u": "alex_andrews"
+    },
+    {
+     "n": "Wesley Pacífico",
+     "u": "wpacifico"
+    },
+    {
+     "n": "Zohair Mirza",
+     "u": "zamclicks"
+    },
+    {
+     "n": "Clay Banks",
+     "u": "claybanks"
+    },
+    {
+     "n": "Brian Wangenheim",
+     "u": "brianwangenheim"
+    },
+    {
+     "n": "Josh Lemmon",
+     "u": "wolfie_website"
+    }
+   ],
    "showTemplatePanel": false,
    "stateName": "Texas",
-   "logoUrlDark": "",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@86eac519dc027f383eea949aff645d9f92342347/uslegacyremodeling/logo-dark.webp",
    "logoHeight": "96px"
   },
   "about": {
