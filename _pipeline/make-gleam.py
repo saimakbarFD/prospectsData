@@ -46,6 +46,8 @@ def fix_url(m):
 css = re.sub(r"url\(([^)]*)\)", fix_url, css)
 if not CMP:
     css = css.replace('"Font Awesome 5 Pro"', '"Font Awesome 5 Free"').replace("'Font Awesome 5 Pro'", '"Font Awesome 5 Free"')
+    # Font Awesome Free only has the solid (900) weight for these glyphs; Pro's thin/light/regular weights would render blank
+    css = re.sub(r"\{([^{}]*(?:Font Awesome 5 Free|var\(--fontawesome\))[^{}]*)\}", lambda m: "{" + re.sub(r"font-weight:\s*[0-9]+", "font-weight:900", m.group(1)) + "}", css)
 
 # ---------- body ----------
 soup = BeautifulSoup(rd(PAGE), "lxml")
