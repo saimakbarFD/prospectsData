@@ -2,7 +2,7 @@
  "slug": "lopezplumbing",
  "title": "Lopez Plumbing | Plumber in Lehigh Acres, FL",
  "description": "Lopez Plumbing handles new construction, residential and commercial plumbing, remodels and repairs in Lehigh Acres, FL and nearby. Call (239) 645-2645.",
- "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3dbcd13b8d551a0abcf6f705a35a0931743c912b/mercedescleaningservice/favicon.webp",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/favicon.webp",
  "demo": {
   "presets": {
    "plumbing": {
@@ -401,12 +401,131 @@
     "highlight": "#C9D9FF",
     "bright": "#C9D9FF"
    },
-   "images": {},
-   "credits": [],
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1611021061421-93741ec41ce1?auto=format&fit=crop&q=70&w=1800",
+    "hero2": "https://images.unsplash.com/photo-1631048499052-e6d9f305d2c0?auto=format&fit=crop&q=70&w=1800",
+    "year": "https://images.unsplash.com/photo-1584774354932-62ceb99e6053?auto=format&fit=crop&q=70&w=1600",
+    "choose": "https://images.unsplash.com/photo-1676210134190-3f2c0d5cf58d?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/van.webp",
+    "service-new-construction-plumbing": "https://images.unsplash.com/photo-1768321913920-d3ac011e0683?auto=format&fit=crop&q=70&w=900",
+    "service-plumbing-repair": "https://images.unsplash.com/photo-1620653713380-7a34b773fef8?auto=format&fit=crop&q=70&w=900",
+    "service-bathroom-kitchen-remodels": "https://images.unsplash.com/photo-1613849925352-96348d26bc51?auto=format&fit=crop&q=70&w=900",
+    "service-residential-plumbing": "https://images.unsplash.com/photo-1775359924006-557dba8c862b?auto=format&fit=crop&q=70&w=900",
+    "service-commercial-plumbing": "https://images.unsplash.com/photo-1711361234578-1845b58b20c0?auto=format&fit=crop&q=70&w=900",
+    "service-shower-tub-installation": "https://images.unsplash.com/photo-1656646523907-97b094c7e63a?auto=format&fit=crop&q=70&w=900",
+    "service-fixture-installation": "https://images.unsplash.com/photo-1609210884848-2d530cfb2a07?auto=format&fit=crop&q=70&w=900",
+    "step-0": "https://images.unsplash.com/photo-1758876201450-cf77ab8b95bc?auto=format&fit=crop&q=70&w=900",
+    "step-1": "https://images.unsplash.com/photo-1676210133055-eab6ef033ce3?auto=format&fit=crop&q=70&w=900",
+    "step-2": "https://images.unsplash.com/photo-1542013936693-884638332954?auto=format&fit=crop&q=70&w=900",
+    "team-0": "https://images.unsplash.com/photo-1655759738595-418970010986?auto=format&fit=crop&q=70&w=900",
+    "team-2": "https://images.unsplash.com/photo-1765648580890-732fa6d769c5?auto=format&fit=crop&q=70&w=900",
+    "news-0": "https://images.unsplash.com/photo-1596394723269-b2cbca4e6313?auto=format&fit=crop&q=70&w=900",
+    "news-1": "https://images.unsplash.com/photo-1608303588026-884930af2559?auto=format&fit=crop&q=70&w=900",
+    "news-2": "https://images.unsplash.com/photo-1676802540678-2dceb1820113?auto=format&fit=crop&q=70&w=900",
+    "project-3": "https://images.unsplash.com/photo-1564540579594-0930edb6de43?auto=format&fit=crop&q=70&w=900",
+    "project-4": "https://images.unsplash.com/photo-1609210884848-2d530cfb2a07?auto=format&fit=crop&q=70&w=900",
+    "team-1": "https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&q=70&w=800&h=950&crop=focalpoint&fp-x=0.36&fp-y=0.45&fp-z=1.6",
+    "project-0": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/shower-valve.webp",
+    "project-1": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/van.webp",
+    "project-2": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/shower-head.webp"
+   },
+   "credits": [
+    {
+     "n": "Austin Ramsey",
+     "u": "austin__ramsey"
+    },
+    {
+     "n": "Point3D Commercial Imaging Ltd.",
+     "u": "3dottawa"
+    },
+    {
+     "n": "Ra Dragon",
+     "u": "radragon"
+    },
+    {
+     "n": "Timur Shakerzianov",
+     "u": "shaker_jpg"
+    },
+    {
+     "n": "Olek Buzunov",
+     "u": "olek_bznv_photo"
+    },
+    {
+     "n": "Marian Florinel Condruz",
+     "u": "gottapics"
+    },
+    {
+     "n": "Zac Gudakov",
+     "u": "zacgudakov"
+    },
+    {
+     "n": "Franco Debartolo",
+     "u": "francotheshooter"
+    },
+    {
+     "n": "Kenny Miller",
+     "u": "kennymllr"
+    },
+    {
+     "n": "Vitaly Gariev",
+     "u": "silverkblack"
+    },
+    {
+     "n": "Jacek Dylag",
+     "u": "dylu"
+    },
+    {
+     "n": "Omar Lopez",
+     "u": "omarlopez1"
+    },
+    {
+     "n": "Josh Olalde",
+     "u": "josholalde"
+    },
+    {
+     "n": "FOTOGRAFÍA EDITORIAL",
+     "u": "fotografiaeditorial"
+    },
+    {
+     "n": "Christian Mackie",
+     "u": "mackiec"
+    },
+    {
+     "n": "Callum Hill",
+     "u": "inkyhills"
+    },
+    {
+     "n": "Elimende Inagella",
+     "u": "elimendeinagella"
+    },
+    {
+     "n": "Pedro Miranda",
+     "u": "mirandanef"
+    },
+    {
+     "n": "Troy Mortier",
+     "u": "troyscanon"
+    }
+   ],
    "showTemplatePanel": false,
    "stateName": "Florida",
-   "logoUrl": "",
-   "logoUrlDark": ""
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/logo.webp",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/logo-dark.webp",
+   "cutouts": {
+    "estimate": {
+     "src": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/cut-wrench.webp",
+     "n": "Robert Ruggiero",
+     "u": "robert2301"
+    },
+    "search": {
+     "src": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/cut-van.webp"
+    },
+    "footer": {
+     "src": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@422003ddad34b33bb5fc98f3d12e3c0fb94a1aec/lopezplumbing/cut-hand.webp",
+     "n": "Recha Oktaviani",
+     "u": "rechaoktaviani"
+    }
+   }
   },
   "about": {
    "title": "Plumbing from {brand}",
