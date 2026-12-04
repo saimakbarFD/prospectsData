@@ -7253,7 +7253,13 @@ const fh = $1('[data-k="fcHours"]');
 if (S.hours) $1(".content", fh).innerHTML = `<strong>Opening Hours:</strong> ${String(S.hours).split("|").map(T).join("<br>")}`;
 else $1(".content", fh).innerHTML = `<strong>Service Area:</strong> ${T((S.areas || []).slice(0, 3).join(", ") || city)}`;
 setK("fcPhone", `<strong>Phone:</strong> <a href="${telHref}">${esc(S.phone || "")}</a>`);
-const cutouts = [{ n: "Krišjānis Kazaks", u: "kazaks" }, { n: "Towfiqu barbhuiya", u: "towfiqu999999" }, { n: "CDC", u: "cdc" }];
+/* optional settings.cutouts.{estimate|search|footer} = {src, n, u} swaps a decorative cut-out and its credit; {} removes it */
+const CO = S.cutouts || {};
+const cutouts = [["estimate", ".estimate-area .fixed-shape-left img", { n: "Krišjānis Kazaks", u: "kazaks" }], ["search", ".search-service-area .illustration img", { n: "Towfiqu barbhuiya", u: "towfiqu999999" }], ["footer", "footer .animate-illustration img", { n: "CDC", u: "cdc" }]].map(([key, sel, base]) => {
+  const o = CO[key]; if (!o) return base;
+  const img = document.querySelector(sel); if (img) { if (o.src) img.src = o.src; else img.remove(); }
+  return o.src && o.u ? { n: o.n, u: o.u } : null;
+}).filter(Boolean);
 const credits = [...(S.credits || []), ...cutouts].map(c => `<a href="https://unsplash.com/@${esc(c.u)}?utm_source=lumeapixel&utm_medium=referral" target="_blank" rel="noopener">${esc(c.n)}</a>`).join(", ");
 setK("copyright", `&copy; Copyright ${new Date().getFullYear()} ${esc(brand)}. Web Design By <a href="https://lumeapixel.com" target="_blank" rel="noopener">LumeaPixel</a> <details><summary>· Photos</summary> Unsplash: ${credits}</details>`);
 document.title = document.title || brand;

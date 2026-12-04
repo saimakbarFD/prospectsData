@@ -1,0 +1,423 @@
+{
+ "slug": "lopezplumbing",
+ "title": "Lopez Plumbing | Plumber in Lehigh Acres, FL",
+ "description": "Lopez Plumbing handles new construction, residential and commercial plumbing, remodels and repairs in Lehigh Acres, FL and nearby. Call (239) 645-2645.",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3dbcd13b8d551a0abcf6f705a35a0931743c912b/mercedescleaningservice/favicon.webp",
+ "demo": {
+  "presets": {
+   "plumbing": {
+    "label": "Plumbing",
+    "noun": "Plumbing",
+    "demoBrand": "Lopez Plumbing",
+    "announce": "Plumbing for new construction, remodels and repairs in {city}",
+    "eyebrow": "{city} plumber",
+    "h1": [
+     "Plumbing done",
+     "right"
+    ],
+    "sub": "New construction, remodels and repairs for homes and businesses in {city}.",
+    "badge": {
+     "big": "Call",
+     "small": "for an estimate"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Residential and commercial",
+     "New construction to repairs"
+    ],
+    "ticker": [
+     [
+      "New construction",
+      "Rough-in to finish"
+     ],
+     [
+      "Repairs",
+      "Leaks and clogs"
+     ],
+     [
+      "Remodels",
+      "Baths and kitchens"
+     ],
+     [
+      "Residential",
+      "Homes of all sizes"
+     ],
+     [
+      "Commercial",
+      "Shops and offices"
+     ],
+     [
+      "Fixtures",
+      "Set and tested"
+     ]
+    ],
+    "sunTitle": [
+     "Pipes",
+     "Fixtures",
+     "Repairs"
+    ],
+    "benefits": [
+     {
+      "t": "New construction to repairs",
+      "d": "One plumber for a brand new build, a bathroom remodel or the leak that cannot wait.",
+      "icon6": "tools"
+     },
+     {
+      "t": "Homes and businesses",
+      "d": "Residential and commercial plumbing in {city} and the towns around it.",
+      "icon6": "home-check"
+     },
+     {
+      "t": "Direct phone line",
+      "d": "Call {phone} and tell us what is going on.",
+      "icon6": "clock"
+     }
+    ],
+    "stepsTitle": "From first call <br> to working water",
+    "stepsSub": "Simple, friendly house cleaning from first call to final wipe.",
+    "steps": [
+     {
+      "t": "Call or send a request",
+      "d": "Tell us what is leaking, what you are building or what you want changed."
+     },
+     {
+      "t": "We look at the job",
+      "d": "We check the pipes, plans or fixtures and talk you through the work and the price."
+     },
+     {
+      "t": "Plumbing gets done",
+      "d": "The work gets completed and tested, so water goes only where it should."
+     }
+    ],
+    "baTitle": "Before and after",
+    "baSub": "Example photos.",
+    "baTabs": [],
+    "galleryTitle": "A look at the work",
+    "cmpTitle": "Doing it yourself vs. calling Lopez Plumbing",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Repeat trips to the hardware store",
+     "Leaks that come back",
+     "Water damage behind the wall",
+     "Fixtures that sit crooked",
+     "A weekend lost to one job"
+    ],
+    "good": [
+     "The right parts for the job",
+     "The source of the leak addressed",
+     "Connections tested",
+     "Fixtures set square",
+     "Your weekend back"
+    ],
+    "svcTitle": "Plumbing services <br> for every job",
+    "svcSub": "From the first rough-in on a new build to the repair you need today.",
+    "services": [
+     {
+      "slug": "new-construction-plumbing",
+      "name": "New construction plumbing",
+      "d": "Rough-in, water and drain lines and final fixtures for new homes and buildings.",
+      "icon6": "hammer"
+     },
+     {
+      "slug": "plumbing-repair",
+      "name": "Plumbing repairs",
+      "d": "Leaks, clogs, running toilets and broken fixtures tracked down and fixed.",
+      "icon6": "tools"
+     },
+     {
+      "slug": "bathroom-kitchen-remodels",
+      "name": "Bathroom & kitchen remodels",
+      "d": "Moving lines, new valves and fixtures so your remodel works as good as it looks.",
+      "icon6": "bath"
+     },
+     {
+      "slug": "residential-plumbing",
+      "name": "Residential plumbing",
+      "d": "Everyday plumbing for houses, from a dripping faucet to a full fixture swap.",
+      "icon6": "home"
+     },
+     {
+      "slug": "commercial-plumbing",
+      "name": "Commercial plumbing",
+      "d": "Plumbing for shops, offices and other commercial spaces around Lee County.",
+      "icon6": "building"
+     },
+     {
+      "slug": "shower-tub-installation",
+      "name": "Shower & tub installation",
+      "d": "Shower valves, shower heads, tub spouts and trim installed clean and square.",
+      "icon6": "droplet"
+     },
+     {
+      "slug": "fixture-installation",
+      "name": "Fixture installation",
+      "d": "Faucets, sinks and toilets set, connected and checked for leaks.",
+      "icon6": "tool"
+     }
+    ],
+    "sticker": {
+     "top": "Southwest Florida",
+     "big": "Plumbing",
+     "band": "New construction · Remodels · Repair"
+    },
+    "reviews": [
+     {
+      "q": "We had a leak under the kitchen sink. They found the problem, explained it in plain words and had it fixed without leaving a mess.",
+      "n": "Sample homeowner"
+     },
+     {
+      "q": "They handled the plumbing on our new build from rough-in to the last fixture. Good communication the whole way through.",
+      "n": "Sample builder"
+     },
+     {
+      "q": "Our restroom needed work and we could not stay closed. They planned around our hours and got everything running again.",
+      "n": "Sample business owner"
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What areas do you serve?",
+      "a": "{city} and nearby towns around Lee County. Call and we will confirm your address."
+     },
+     {
+      "q": "Do you take new construction jobs?",
+      "a": "Yes. New construction is a core part of the work, along with remodels and repairs."
+     },
+     {
+      "q": "Do you work on commercial properties?",
+      "a": "Yes, both residential and commercial plumbing."
+     },
+     {
+      "q": "How do I get an estimate?",
+      "a": "Call {phone} or send the request form and we will get back to you."
+     }
+    ],
+    "ctaTitle": "Get your estimate",
+    "ctaSub": "Tell us about the job and we will call you back.",
+    "formAsk": "What plumbing help do you need?",
+    "heroSub": "New construction, remodels and repairs.",
+    "heroNote": "Estimates available",
+    "howTitle": "How Lopez Plumbing works",
+    "moreTitle": "More than just repairs",
+    "moreSub": "New builds and remodels too.",
+    "pills": [
+     {
+      "t": "New construction",
+      "icon": "house"
+     },
+     {
+      "t": "Residential",
+      "icon": "house"
+     },
+     {
+      "t": "Commercial",
+      "icon": "house"
+     },
+     {
+      "t": "Remodels",
+      "icon": "house"
+     },
+     {
+      "t": "Repairs",
+      "icon": "house"
+     },
+     {
+      "t": "Fixtures",
+      "icon": "house"
+     },
+     {
+      "t": "Showers",
+      "icon": "house"
+     },
+     {
+      "t": "Tubs",
+      "icon": "house"
+     },
+     {
+      "t": "Sinks",
+      "icon": "house"
+     },
+     {
+      "t": "Toilets",
+      "icon": "house"
+     }
+    ],
+    "blog": [
+     {
+      "cat": "Plumbing tips",
+      "t": "Signs of a hidden water leak in a Florida home",
+      "d": "A higher water bill, warm spots on the floor or a musty smell can all point to a leak.",
+      "by": "Lopez Plumbing",
+      "date": "Guide"
+     },
+     {
+      "cat": "Remodeling",
+      "t": "Plan the plumbing before your bathroom remodel",
+      "d": "Where the shower, tub and vanity go decides how much pipe has to move.",
+      "by": "Lopez Plumbing",
+      "date": "Guide"
+     },
+     {
+      "cat": "New construction",
+      "t": "When to bring a plumber into your new build",
+      "d": "Early planning for drains and water lines helps avoid costly changes after the slab.",
+      "by": "Lopez Plumbing",
+      "date": "Guide"
+     }
+    ],
+    "bigQuote": "Water where you want it, and nowhere you do not.",
+    "slides": [
+     {
+      "t": "Local plumbing",
+      "s": "done right",
+      "p": "New construction, remodels and repairs for homes and businesses in {city}. Call and tell us what you need."
+     },
+     {
+      "t": "New builds and",
+      "s": "remodels",
+      "p": "From the first rough-in to the last fixture, plumbing for new construction, bathrooms and kitchens."
+     }
+    ],
+    "chooseTitle": "A plumber for homes and businesses in {city}",
+    "stepsEyebrow": "How it works",
+    "svcEyebrow": "Our services",
+    "revEyebrow": "Sample reviews",
+    "revTitle": "Your customer reviews <br> will show here",
+    "heroBtn": "Request an Estimate",
+    "features": [
+     {
+      "slug": "new-construction-plumbing",
+      "name": "New construction",
+      "d": "Rough-in through final fixtures.",
+      "icon6": "hammer"
+     },
+     {
+      "slug": "bathroom-kitchen-remodels",
+      "name": "Remodels",
+      "d": "Bathrooms and kitchens updated.",
+      "icon6": "bath"
+     },
+     {
+      "slug": "plumbing-repair",
+      "name": "Repairs",
+      "d": "Leaks, clogs and broken fixtures.",
+      "icon6": "tools"
+     }
+    ],
+    "yearNum": "7",
+    "yearText": "Plumbing services <br> under one number",
+    "chooseEyebrow": "Why choose us",
+    "searchTitle": "Need a plumber <br> near {city}?",
+    "searchPoints": [
+     "Residential and commercial",
+     "New construction, remodels and repair"
+    ],
+    "teamEyebrow": "Who we help",
+    "teamTitle": "Plumbing for every <br> kind of project",
+    "teamSub": "Whether it is your own house, a new build or your place of business.",
+    "team": [
+     {
+      "n": "Homeowners",
+      "role": "Repairs and remodels"
+     },
+     {
+      "n": "Builders",
+      "role": "New construction"
+     },
+     {
+      "n": "Businesses",
+      "role": "Commercial plumbing"
+     }
+    ],
+    "galleryEyebrow": "Our work",
+    "gallerySub": "From the Lopez Plumbing van to finished shower fixtures. Some photos are examples.",
+    "projects5": [
+     {
+      "t": "Shower valve and tub spout",
+      "cat": "Shower install",
+      "slug": "p0"
+     },
+     {
+      "t": "On the job locally",
+      "cat": "Lopez Plumbing",
+      "slug": "p1"
+     },
+     {
+      "t": "Tiled shower fixtures",
+      "cat": "Shower install",
+      "slug": "p2"
+     },
+     {
+      "t": "Bathroom vanity",
+      "cat": "Example photo",
+      "slug": "p3"
+     },
+     {
+      "t": "Kitchen sink",
+      "cat": "Example photo",
+      "slug": "p4"
+     }
+    ],
+    "blogEyebrow": "Plumbing tips",
+    "blogTitle": "Helpful to know",
+    "blogSub": "Quick guides for homeowners and builders in {city}.",
+    "footerAbout": "Lopez Plumbing handles new construction, residential and commercial plumbing, remodels and repairs in {city}, FL.",
+    "callLabel": "Call for plumbing"
+   }
+  },
+  "settings": {
+   "niche": "plumbing",
+   "brandName": "Lopez Plumbing",
+   "logoWord": "Lopez Plumbing",
+   "logoShowName": false,
+   "owner": "",
+   "tagline": "Lehigh Acres, FL",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "zip": "",
+   "address": "",
+   "phone": "(239) 645-2645",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "areas": [
+    "Lehigh Acres",
+    "Fort Myers",
+    "Cape Coral",
+    "North Fort Myers",
+    "Buckingham",
+    "Alva",
+    "Gateway",
+    "Estero",
+    "Bonita Springs",
+    "LaBelle"
+   ],
+   "colors": {
+    "primary": "#14245E",
+    "accent": "#C01712",
+    "accentDark": "#0F1B45",
+    "highlight": "#C9D9FF",
+    "bright": "#C9D9FF"
+   },
+   "images": {},
+   "credits": [],
+   "showTemplatePanel": false,
+   "stateName": "Florida",
+   "logoUrl": "",
+   "logoUrlDark": ""
+  },
+  "about": {
+   "title": "Plumbing from {brand}",
+   "sub": "{brand} is a {city} plumber taking on new construction, remodels and repairs.",
+   "p2": "Residential and commercial jobs, big or small.",
+   "points": [
+    "Residential and commercial plumbing",
+    "New construction and remodel work",
+    "Repairs for leaks, clogs and fixtures"
+   ]
+  }
+ },
+ "design": "gleam"
+}
