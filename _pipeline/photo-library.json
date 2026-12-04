@@ -2156,7 +2156,8 @@
     "pressure washing service-roof-soft-washing"
    ],
    "demos": [
-    "marlinpressurewashing"
+    "marlinpressurewashing",
+    "leeprowash"
    ],
    "desc": "Clay tile roof close-up, Florida",
    "photographer": "David Cashbaugh|dcashbaugh"
@@ -2223,8 +2224,10 @@
     "pressure washing service: driveway cleaning"
    ],
    "demos": [
-    "hotshotspressurecleaning"
-   ]
+    "hotshotspressurecleaning",
+    "leeprowash"
+   ],
+   "photographer": "Salvo Media LLC|salvomedia"
   },
   {
    "id": "photo-1605450099279-533bd3ce379a",
@@ -4685,6 +4688,149 @@
    ],
    "desc": "gutter after: clean",
    "photographer": "Ian Talmacs|iantalmacs"
+  },
+  {
+   "id": "photo-1690337083718-68a120f3531a",
+   "topics": [
+    "pressure washing hero"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Nozzle blasting a wide fan of water spray, dark background",
+   "photographer": "fr0ggy5|fr0ggy5"
+  },
+  {
+   "id": "photo-1718152422704-bd21030a1a99",
+   "topics": [
+    "pressure washing about"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Man in hi-vis vest pressure washing pavement, palm trees",
+   "photographer": "The Graphic Space|thegraphicspace"
+  },
+  {
+   "id": "photo-1779517226302-029fb0f68ba1",
+   "topics": [
+    "pressure washing benefit-0"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Spray wand shooting a tight water jet",
+   "photographer": "Bernd Dittrich|hdbernd"
+  },
+  {
+   "id": "photo-1783431590506-63ef9f0b1987",
+   "topics": [
+    "pressure washing benefit-1"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Wet pavement with sun reflection",
+   "photographer": "Tanya Prodaan|tannnpro"
+  },
+  {
+   "id": "photo-1642667462112-951801f4e7f0",
+   "topics": [
+    "pressure washing benefit-2"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Fine water spray on near-black background",
+   "photographer": "sergey raikin|raikin"
+  },
+  {
+   "id": "photo-1761418022097-621b807bea0f",
+   "topics": [
+    "pressure washing service-house-washing"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "White stucco house with palm trees",
+   "photographer": "Zach Miller|zvchmiller"
+  },
+  {
+   "id": "photo-1687894081445-8c79e0204de4",
+   "topics": [
+    "pressure washing service-pool-deck-cleaning"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Swimming pool with paver deck",
+   "photographer": "Jordan Whitt|jwwhitt"
+  },
+  {
+   "id": "photo-1564636411045-10f68d6d2b4a",
+   "topics": [
+    "pressure washing service-fence-deck-cleaning"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Wet red-brown wood deck boards",
+   "photographer": "Pontus Wellgraf|wellgraf"
+  },
+  {
+   "id": "photo-1718152521147-817b3a991291",
+   "topics": [
+    "pressure washing service-commercial-washing"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Worker running surface cleaner on street-side pavement",
+   "photographer": "The Graphic Space|thegraphicspace"
+  },
+  {
+   "id": "photo-1756064173162-326c8e85215d",
+   "topics": [
+    "pressure washing news-0"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "White stucco home with palms and paved drive",
+   "photographer": "Adrian Kusznirewicz|adikusz_media"
+  },
+  {
+   "id": "photo-1581883579507-019c44b711cb",
+   "topics": [
+    "pressure washing news-1"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Man using spray wand on stone ledge",
+   "photographer": "zibik|zibik"
+  },
+  {
+   "id": "photo-1782643978091-515066e91e67",
+   "topics": [
+    "pressure washing news-2"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "Rain-wet stained pavers",
+   "photographer": "mdreza jalali|mdrezajalali"
+  },
+  {
+   "id": "photo-1768400554801-2002b63e0591",
+   "topics": [
+    "pressure washing cutout"
+   ],
+   "demos": [
+    "leeprowash"
+   ],
+   "desc": "White cargo van, front three-quarter view (used cut out)",
+   "photographer": "Autotrader UK|autotraderuk"
   }
  ],
  "examplePairs": [
