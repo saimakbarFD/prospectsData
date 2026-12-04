@@ -9,6 +9,7 @@ that match nothing are removed as text, so all other CSS stays byte-for-byte.
 import json, re, subprocess, sys, os, tempfile
 
 raw, fixture, out = sys.argv[1:4]
+EXTRA_KEEP = tuple(t for t in (sys.argv[4] if len(sys.argv) > 4 else "").split(",") if t)  # optional: comma-separated tokens for classes scripts add later
 html = open(raw, encoding="utf-8").read()
 start = html.index("<style>") + len("<style>")
 end = html.index("</style>", start)
@@ -122,7 +123,7 @@ subprocess.check_call(["node", jsf, sel_file, os.path.abspath(fixture)], env=env
 match = json.load(open(sel_file + ".out"))
 
 def keep_sel(s):
-    if any(k in s for k in KEEP_TOKENS): return True
+    if any(k in s for k in KEEP_TOKENS + EXTRA_KEEP): return True
     r = match.get(test_form(s))
     return r is True or r == "err"
 

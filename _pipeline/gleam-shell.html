@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<link rel="icon" href="__FAVICON__">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yantramanav:wght@100;300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@5.15.4/css/all.min.css">
+<!-- Design 6 ("gleam"): the Cleanu cleaning-services layout (index-op-3), kept exactly. Content, images and colors come from window.DEMO. -->
+<style>
+/*__CSS__*/
+/* ---- gleam helpers (not part of the original page) ---- */
+.gl-ico svg{display:inline-block;width:1em;height:1em;vertical-align:-.12em}
+.gl-phone{display:block;margin-right:15px;flex:none}
+img[data-img],img[data-f="avatar"]{object-fit:cover}
+.features-style-two .thumb img[data-img]{aspect-ratio:1188/980}
+.process-items img[data-img]{aspect-ratio:1/1}
+.team-style-one img[data-img]{aspect-ratio:534/625}
+.gl-pf-0 img{aspect-ratio:600/1100}.gl-pf-1 img{aspect-ratio:1/1}.gl-pf-2 img{aspect-ratio:4/3}.gl-pf-3 img{aspect-ratio:1/1}.gl-pf-4 img{aspect-ratio:4/3}
+.blog-items img[data-img]{aspect-ratio:4/3}
+.testimonial-carousel img[data-f="avatar"]{aspect-ratio:1/1}
+/* the original used Font Awesome Pro light/thin glyphs here; Free has no thin weight, so these are drawn as masks */
+nav.navbar.validnavs ul.nav>li.dropdown>a.dropdown-toggle::after{font-weight:900}
+.search-service-box .text-left ul li::after{content:"";width:13.125px;height:35px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 12'%3E%3Cpath d='M1 6.5l4 4L13 1.5' fill='none' stroke='%23000' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 14 12'%3E%3Cpath d='M1 6.5l4 4L13 1.5' fill='none' stroke='%23000' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/13px no-repeat}
+.gl-toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#232323;color:#fff;font:400 15px/1.4 var(--font-default);padding:12px 18px;border-radius:8px;opacity:0;transition:all .3s;z-index:100000;pointer-events:none;max-width:90vw;text-align:center}
+.gl-toast.show{opacity:1;transform:translate(-50%,0)}
+.footer-bottom-box details{display:inline}
+.footer-bottom-box summary{display:inline;cursor:pointer;list-style:none}
+.footer-bottom-box summary::-webkit-details-marker{display:none}
+</style>
+</head>
+<body class="__BODYCLASS__">
+<!--__BODY__-->
+<div class="gl-toast" id="glToast" role="status" aria-live="polite"></div>
+<script>/*__CMP__*/</script>
+<script>/*__DEMO__*/</script>
+<script>
+(function(){
+const D = window.DEMO, S = D.settings, P = D.presets[S.niche] || Object.values(D.presets)[0], A = D.about || {};
+const IMG = S.images || {}, C = S.colors || {}, CMP = !!window.GL_CMP;
+const ICONS = __ICONS__;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brand = S.brandName || P.demoBrand || "";
+const short = S.logoWord || brand;
+const city = S.city || "", state = S.state || "";
+const noun = P.noun || P.label || "";
+const T = s => esc(String(s ?? "").replace(/\{(\w+)\}/g, (m, k) => ({city, state, brand, short, owner: S.owner || "our owner", phone: S.phone, years: S.yearsInBusiness || "", noun}[k] ?? m)));
+const TB = s => T(s).replace(/&lt;br\s*\/?&gt;/g, "<br>");   // allows a literal <br> in titles
+const telHref = "tel:" + String(S.phone || "").replace(/[^\d+]/g, "").replace(/^(\d{10})$/, "+1$1");
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const $1 = (s, r = document) => r.querySelector(s);
+const setK = (k, html) => $$(`[data-k="${k}"]`).forEach(e => { e.innerHTML = html; });
+const trust = P.trust || [];
+const services = (P.services || []);
+const svc6 = services.slice(0, 6);
+const img = k => IMG[k] || "";
+const pick = (...ks) => { for (const k of ks) if (k && IMG[k]) return IMG[k]; return ""; };
+const setImg = (el, src, alt) => { if (!el) return; if (src) el.src = src; el.alt = alt || ""; };
+
+/* colors: the blue of the original is the brand color (white text on it); the yellow is the bright color (dark text on it) */
+const root = document.documentElement.style;
+const brandC = C.accent || C.primary;
+if (brandC) {
+  root.setProperty("--color-primary", brandC);
+  root.setProperty("--dark", C.accentDark || `color-mix(in srgb, ${brandC} 72%, #000)`);
+  root.setProperty("--dark-secondary", C.accentDark || `color-mix(in srgb, ${brandC} 72%, #000)`);
+}
+const brightC = C.bright || C.highlight;
+if (brightC) root.setProperty("--color-secondary", brightC);
+
+/* icons */
+const ICON_RULES = [
+  [/window|glass/, "window"], [/carpet|rug|upholster|floor/, "vacuum-cleaner"], [/kitchen|dish|oven|appliance/, "tools-kitchen-2"],
+  [/bath|shower|tub/, "bath"], [/toilet|restroom/, "toilet-paper"], [/move|moving/, "truck"], [/office|commercial|business|janitor/, "building"],
+  [/deep|spring|detail/, "sparkles"], [/covid|disinfect|sanit|virus|germ/, "virus-off"], [/laundry|iron|linen/, "wash-machine"],
+  [/furniture|sofa|couch/, "sofa"], [/bed|airbnb|rental|vacation|turnover/, "bed"], [/pressure|power ?wash|driveway|soft ?wash/, "droplet"],
+  [/lawn|garden|yard|landscap|mow|sod|mulch/, "plant"], [/tree|trim|prun/, "trees"], [/pool|spa/, "swimming"], [/paint|stain/, "paint"],
+  [/drywall|wall/, "wall"], [/electric|light|wiring/, "bolt"], [/plumb|water|leak|drain|pipe/, "droplet"], [/hvac|\bac\b|air|heat|cool|furnace/, "air-conditioning"],
+  [/snow|ice/, "snowflake"], [/fence|gate/, "fence"], [/junk|trash|haul|debris|waste/, "trash"], [/pet|dog/, "dog"], [/car\b|auto|vehicle/, "car"],
+  [/handyman|repair|fix|maint/, "tools"], [/remodel|renovat|construct|build/, "hammer"], [/stair/, "stairs"], [/door/, "door"],
+  [/house|home|residential|maid|regular|recurring|weekly/, "home"]
+];
+const ICON_ORDER = ["home", "spray", "sparkles", "bucket", "brush", "vacuum-cleaner"];
+const iconFor = (s, i) => { if (s.icon6 && (ICONS[s.icon6] || CMP)) return s.icon6; const t = ((s.slug || "") + " " + (s.name || s.t || "")).toLowerCase(); for (const [re, n] of ICON_RULES) if (re.test(t)) return n; return ICON_ORDER[i % ICON_ORDER.length]; };
+const BEN_RULES = [[/insur|trust|guarant|safe|licens|bond|secur/, "shield-check"], [/expert|team|staff|train|pro\b|professional|crew|owner/, "user-check"], [/time|fast|prompt|punctual|same.day|quick|schedul/, "clock"], [/award|rated|best|quality|top/, "award"], [/eco|green|non.toxic|safe products/, "leaf"], [/price|afford|quote|estimate|upfront/, "certificate"], [/clean|spotless|shine/, "sparkles"], [/care|friendly|local|family/, "heart-handshake"]];
+const benIcon = (b, i) => { if (b.icon6 && (ICONS[b.icon6] || CMP)) return b.icon6; const t = ((b.t || "") + " " + (b.d || "")).toLowerCase(); for (const [re, n] of BEN_RULES) if (re.test(t)) return n; return ["award", "user-check"][i % 2]; };
+const setIcon = (el, name) => {
+  if (!el) return;
+  if (CMP || !ICONS[name]) { if (String(name).startsWith("flaticon-")) { el.className = name; el.innerHTML = ""; } return; }
+  el.className = "gl-ico"; el.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICONS[name]}</svg>`;
+};
+
+/* logo: always an <img> so the original logo rules apply; without a logo file the name lockup is drawn on a canvas */
+const tagline = P.logoTag || P.label || noun;
+function lockup() {
+  return new Promise(async res => {
+    const k = 3, H = 60 * k, c = document.createElement("canvas"), g = c.getContext("2d");
+    try { await document.fonts.load(`700 ${30 * k}px Yantramanav`); await document.fonts.load(`500 ${9.5 * k}px Yantramanav`); } catch (e) {}
+    let mark = null;
+    if (S.logoMark) { mark = new Image(); mark.src = "data:image/svg+xml," + encodeURIComponent(S.logoMark.includes("xmlns") ? S.logoMark : S.logoMark.replace("<svg", '<svg xmlns="http://www.w3.org/2000/svg"')); try { await mark.decode(); } catch (e) { mark = null; } }
+    const cs = getComputedStyle(document.documentElement), heading = cs.getPropertyValue("--color-heading").trim() || "#232323", prim = cs.getPropertyValue("--color-primary").trim() || "#1239ac";
+    g.font = `700 ${30 * k}px Yantramanav, sans-serif`; const ww = g.measureText(short).width;
+    g.font = `500 ${9.5 * k}px Yantramanav, sans-serif`; const tag = String(tagline || "").toUpperCase(); const tw = tag ? g.measureText(tag).width + tag.length * .6 * k : 0;
+    const mx = mark ? 52 * k + 10 * k : 0; c.width = Math.ceil(mx + Math.max(ww, tw) + 2 * k); c.height = H;
+    if (mark) g.drawImage(mark, 0, 4 * k, 52 * k, 52 * k);
+    g.fillStyle = heading; g.font = `700 ${30 * k}px Yantramanav, sans-serif`; g.textBaseline = "alphabetic"; g.fillText(short, mx, (tag ? 33 : 41) * k);
+    if (tag) { g.fillStyle = prim; g.font = `500 ${9.5 * k}px Yantramanav, sans-serif`; if ("letterSpacing" in g) g.letterSpacing = (.6 * k) + "px"; g.fillText(tag, mx, 48 * k); }
+    res(c.toDataURL("image/png"));
+  });
+}
+const logoImgs = $$("img[data-logo]");
+logoImgs.forEach(i => i.alt = brand);
+if (S.logoUrl || S.logoUrlDark) logoImgs.forEach(i => i.src = S.logoUrl || S.logoUrlDark);
+else lockup().then(u => logoImgs.forEach(i => i.src = u));
+
+/* top bar */
+setK("tbEmail", S.email ? `<i class="fas fa-envelope-open-text"></i> ${esc(S.email)}` : `<i class="fas fa-map-marker-alt"></i> ${T(S.tagline || [city, state].filter(Boolean).join(", "))}`);
+setK("tbHours", S.hours ? `<i class="fas fa-clock"></i> Working Hours: ${T(String(S.hours).split("|")[0])}` : `<i class="fas fa-phone"></i> Call ${esc(S.phone || "")}`);
+const socials = [["facebook", "fab fa-facebook-f"], ["instagram", "fab fa-instagram"], ["twitter", "fab fa-twitter"], ["linkedin", "fab fa-linkedin-in"], ["youtube", "fab fa-youtube"], ["tiktok", "fab fa-tiktok"]].filter(([k]) => S[k]);
+setK("tbSocial", socials.map(([k, ic]) => `<li><a href="${esc(S[k])}" target="_blank" rel="noopener"><i class="${ic}"></i></a></li>`).join(""));
+
+/* nav + call box */
+setK("navServices", svc6.map(s => `<li><a href="#services">${esc(s.name)}</a></li>`).join(""));
+setK("callLabel", T(P.callLabel || "Have any question?"));
+setK("callPhone", `<a href="${telHref}">${esc(S.phone || "")}</a>`);
+$$('a[href="tel:2151234567"]').forEach(a => a.href = telHref);
+
+/* hero slides */
+const h1 = P.h1 || [];
+const slides = P.slides || [
+  { t: h1[0], s: h1[1], p: P.sub },
+  { t: h1[2] || trust[0] || short, s: P.slide2Light || (city ? `in ${city}` : ""), p: P.slide2Sub || A.sub || P.sub }
+];
+$$(".banner-area .carousel-item").forEach((it, i) => {
+  const sl = slides[i] || slides[0];
+  const h2 = $1("h2", it); h2.innerHTML = `${T(sl.t)} <span>${T(sl.s)}</span>`;
+  $1("p", it).innerHTML = T(sl.p);
+  $1("a.btn", it).textContent = P.heroBtn || "Book a Schedule";
+  const src = i === 0 ? pick("hero") : pick("hero2", "benefit-0", "about", "hero");
+  if (src) it.style.backgroundImage = `url("${src}")`;
+});
+
+/* estimate (contact form) */
+setK("estTitle", T(P.estTitle || "Get your free estimate!"));
+const opts = `<option value="">Select Service</option>` + services.map(s => `<option>${esc(s.name)}</option>`).join("") + `<option>Other</option>`;
+setK("serviceSelect", opts);
+
+/* about */
+const yrs = parseInt(S.yearsInBusiness, 10);
+const yearEl = $1('[data-k="yearNum"]');
+yearEl.textContent = P.yearNum || (yrs > 0 ? String(yrs) : String(services.length || 6));
+setK("yearText", P.yearText ? TB(P.yearText) : yrs > 0 ? `Years Of Experience <br> In ${T(city || "Business")}` : `${T(noun || "Cleaning")} Services <br> We Provide`);
+const yearImg = pick("year", "service-" + (services[0] || {}).slug, "about");
+if (yearImg) yearEl.style.backgroundImage = `url("${yearImg}")`;
+setK("aboutText", T(A.sub || P.sub));
+const feats = (P.features || services.slice(0, 3)).slice(0, 3);
+const ftpl = $1('[data-tpl="feature"]');
+feats.forEach((s, i) => {
+  const n = i ? ftpl.parentNode.appendChild(ftpl.cloneNode(true)) : ftpl;
+  setIcon($1(".icon i", n), iconFor(s, i));
+  $1(".info h4", n).innerHTML = T(s.name || s.t);
+  $1(".info p", n).innerHTML = T(s.d);
+  const a = $1(".info a", n); a.href = "#estimate"; a.dataset.svc = s.name || s.t || "";
+});
+setImg($1('[data-img="about"]'), pick("about"), brand);
+
+/* why choose us */
+const chooseSrc = pick("choose", "benefit-2", "benefit-1", "about");
+if (chooseSrc) $1('[data-bg="choose"]').style.backgroundImage = `url("${chooseSrc}")`;
+setK("chooseEyebrow", T(P.chooseEyebrow || "Why Choose Us"));
+setK("chooseTitle", TB(P.chooseTitle || A.title || `Why ${city || "local"} homes choose ${short}`));
+(P.benefits || []).slice(0, 2).forEach((b, i) => {
+  const li = $1(`[data-p="benefit-${i}"]`); if (!li) return;
+  setIcon($1(".icon i", li), benIcon(b, i));
+  $1(".info h4", li).innerHTML = T(b.t); $1(".info p", li).innerHTML = T(b.d);
+});
+
+/* services */
+setK("svcEyebrow", T(P.svcEyebrow || "What we do"));
+setK("svcTitle", TB(P.svcTitle));
+setK("svcSub", T(P.svcSub));
+const stpl = $1('[data-tpl="service"]');
+svc6.forEach((s, i) => {
+  const n = i ? stpl.parentNode.appendChild(stpl.cloneNode(true)) : stpl;
+  const src = pick("service-" + s.slug); if (src) $1(".thumb", n).style.backgroundImage = `url("${src}")`;
+  const a = $1("h4 a", n); a.innerHTML = T(s.name); a.href = "#estimate"; a.dataset.svc = s.name;
+  setIcon($1("i", n), iconFor(s, i));
+  $1("p", n).innerHTML = T(s.d);
+});
+
+/* how it works */
+setK("stepsEyebrow", T(P.stepsEyebrow || "Work Process"));
+setK("stepsTitle", TB(P.stepsTitle || "How it Works"));
+(P.steps || []).slice(0, 3).forEach((s, i) => {
+  const it = $1(`[data-p="step-${i}"]`); if (!it) return;
+  $1("h5", it).innerHTML = T(s.t);
+  setImg($1("img", it), pick("step-" + i, "benefit-" + i, "service-" + (services[i] || {}).slug), s.t);
+});
+
+/* availability band */
+setK("searchTitle", TB(P.searchTitle || "Check service availability"));
+setK("searchPoint0", T(P.searchPoints ? P.searchPoints[0] : trust[0] || "Free estimates"));
+setK("searchPoint1", T(P.searchPoints ? P.searchPoints[1] : trust[1] || "Satisfaction guaranteed"));
+
+/* team */
+setK("teamEyebrow", T(P.teamEyebrow || "Our team"));
+setK("teamTitle", TB(P.teamTitle || `The ${short} team, <br> serving ${city || "your area"}.`));
+setK("teamSub", T(P.teamSub || A.p2 || P.svcSub || ""));
+const team = P.team || [{ n: "Team lead", role: "Example team photo" }, { n: "Crew member", role: "Example team photo" }, { n: "Customer care", role: "Example team photo" }];
+team.slice(0, 3).forEach((m, i) => {
+  const it = $1(`[data-p="team-${i}"]`); if (!it) return;
+  $1(".info h4 a", it).innerHTML = T(m.n); $1(".info p", it).innerHTML = T(m.role);
+  setImg($1(".thumb img", it), m.img || pick("team-" + i), m.n);
+  const so = { facebook: S.facebook, twitter: S.twitter, instagram: S.instagram };
+  $$(".share-icon", it).forEach(a => { const k = ["facebook", "twitter", "instagram"].find(x => a.classList.contains(x)); if (so[k]) { a.href = so[k]; a.target = "_blank"; a.rel = "noopener"; } else a.dataset.soon = "social"; });
+});
+
+/* projects */
+setK("galleryEyebrow", T(P.galleryEyebrow || "Recent Projects"));
+setK("galleryTitle", TB(P.galleryTitle || "Keep your vision to our latest projects."));
+setK("gallerySub", T(P.gallerySub || `Example photos. Your finished ${noun ? noun.toLowerCase() : ""} projects will go here.`.replace("  ", " ")));
+const projs = P.projects5 || (P.projects && P.projects.length >= 5 ? P.projects : services.slice(0, 5).map(s => ({ t: s.name, cat: city ? `${city}, ${state}` : "Residential", slug: s.slug })));
+projs.slice(0, 5).forEach((p, i) => {
+  const it = $1(`[data-p="project-${i}"]`); if (!it) return;
+  $1(".info span", it).innerHTML = T(p.cat); $1(".info h4 a", it).innerHTML = T(p.t);
+  setImg($1("img", it), pick("project-" + i, "after-" + i, "service-" + (p.slug || (services[i] || {}).slug)), p.t);
+});
+
+/* testimonials */
+setK("revEyebrow", T(P.revEyebrow || "Testimonials"));
+setK("revTitle", TB(P.revTitle || "What Our Clients Say About Us"));
+const initials = n => String(n || "?").split(/\s+/).filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join("");
+const avatar = (n, i) => "data:image/svg+xml," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><rect width="200" height="200" fill="${["#e8ecf8", "#fff4d6", "#e6f7f4"][i % 3]}"/><text x="100" y="128" font-family="Arial,sans-serif" font-size="78" font-weight="700" fill="#232323" text-anchor="middle">${initials(n).replace(/[<&]/g, "")}</text></svg>`);
+const rtpl = $1('[data-tpl="review"]');
+(P.reviews || []).slice(0, 3).forEach((r, i) => {
+  const n = i ? rtpl.parentNode.appendChild(rtpl.cloneNode(true)) : rtpl;
+  setImg($1('[data-f="avatar"]', n), r.img || pick("review-" + i) || avatar(r.n, i), r.n);
+  $1(".content p", n).innerHTML = T(r.q);
+  $1(".provider h5", n).innerHTML = T(r.n);
+  if (S.reviewStars === 5) { const st = $$(".rating i", n); st[st.length - 1].className = "fas fa-star"; }
+});
+
+/* blog */
+setK("blogEyebrow", T(P.blogEyebrow || "From the blog"));
+setK("blogTitle", TB(P.blogTitle || "Latest News & Articles"));
+setK("blogSub", T(P.blogSub || `Tips from the ${short} team for ${city || "local"} homeowners.`));
+const posts = P.blog || (P.faqs || []).slice(0, 3).map(f => ({ cat: "Tips", t: f.q, d: f.a }));
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+posts.slice(0, 3).forEach((b, i) => {
+  const it = $1(`[data-p="news-${i}"]`); if (!it) return;
+  const dt = new Date(Date.now() - [9, 23, 41][i] * 864e5);
+  $1(".thumb .date", it).textContent = b.date || `${MONTHS[dt.getMonth()]} ${dt.getDate()}, ${dt.getFullYear()}`;
+  const meta = $$(".meta li a", it); if (meta[0]) meta[0].textContent = b.by || S.owner || short; if (meta[1]) meta[1].textContent = b.cat || "Tips";
+  $1(".info h4 a", it).innerHTML = T(b.t);
+  const d = String(b.d || ""); $1(".info p", it).innerHTML = T(d.length > 118 ? d.slice(0, d.lastIndexOf(" ", 115)) + "…" : d);
+  setImg($1(".thumb img", it), pick("news-" + i, b.img, "service-" + (services[(i + 3) % Math.max(services.length, 1)] || {}).slug), b.t);
+});
+
+/* footer */
+setK("footerAbout", T(P.footerAbout || A.sub || P.sub));
+const fl = [["Home", "#"], ["About us", "#about"], ["Our Services", "#services"], ["Our Team", "#team"], ["Projects", "#project"], ["Free Estimate", "#estimate"]];
+setK("footerLinks", fl.map(([t, h]) => `<li><a href="${h}"><i class="fas fa-angle-right"></i> ${t}</a></li>`).join(""));
+setK("footerServices", svc6.map(s => `<li><a href="#services"><i class="fas fa-angle-right"></i> ${esc(s.name)}</a></li>`).join(""));
+setK("fcAddress", T(S.address || [city, state].filter(Boolean).join(", ")));
+const fh = $1('[data-k="fcHours"]');
+if (S.hours) $1(".content", fh).innerHTML = `<strong>Opening Hours:</strong> ${String(S.hours).split("|").map(T).join("<br>")}`;
+else $1(".content", fh).innerHTML = `<strong>Service Area:</strong> ${T((S.areas || []).slice(0, 3).join(", ") || city)}`;
+setK("fcPhone", `<strong>Phone:</strong> <a href="${telHref}">${esc(S.phone || "")}</a>`);
+const cutouts = [{ n: "Krišjānis Kazaks", u: "kazaks" }, { n: "Towfiqu barbhuiya", u: "towfiqu999999" }, { n: "CDC", u: "cdc" }];
+const credits = [...(S.credits || []), ...cutouts].map(c => `<a href="https://unsplash.com/@${esc(c.u)}?utm_source=lumeapixel&utm_medium=referral" target="_blank" rel="noopener">${esc(c.n)}</a>`).join(", ");
+setK("copyright", `&copy; Copyright ${new Date().getFullYear()} ${esc(brand)}. Web Design By <a href="https://lumeapixel.com" target="_blank" rel="noopener">LumeaPixel</a> <details><summary>· Photos</summary> Unsplash: ${credits}</details>`);
+document.title = document.title || brand;
+
+/* behaviour that doesn't need the libraries */
+const toast = $1("#glToast"); let tt;
+const say = m => { toast.textContent = m; toast.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => toast.classList.remove("show"), 3200); };
+document.addEventListener("click", e => {
+  const a = e.target.closest("[data-soon]");
+  if (a) { e.preventDefault(); say(a.dataset.soon === "video" ? "Your video goes here." : a.dataset.soon === "social" ? "Your social profile links go here." : "This page is part of the full website build."); return; }
+  const g = e.target.closest("a[data-svc]");
+  if (g) { const sel = $1("#contactForm select"); if (sel) { sel.value = g.dataset.svc; if (window.jQuery && jQuery.fn.niceSelect) jQuery(sel).niceSelect("update"); } }
+});
+document.addEventListener("submit", e => {
+  e.preventDefault(); const f = e.target;
+  say(f.id === "contactForm" ? `Thanks! ${short} will call you back shortly.` : f.dataset.form === "newsletter" ? "Thanks for subscribing!" : `Thanks! We'll confirm availability with you shortly.`);
+  f.reset && f.reset(); if (window.jQuery && jQuery.fn.niceSelect) jQuery("select", f).niceSelect("update");
+});
+/* long text must never overflow (only ever shrinks) */
+function fit() {
+  $$(".banner-area .content h2, .experience .year h2").forEach(h => {
+    h.style.fontSize = ""; let fs = parseFloat(getComputedStyle(h).fontSize), n = 0;
+    const box = h.parentElement.clientWidth;
+    while ((h.scrollWidth > box + 1 || [...h.childNodes].some(c => c.nodeType === 1 && c.scrollWidth > box + 1)) && n++ < 40) { fs *= .95; h.style.fontSize = fs + "px"; }
+  });
+}
+window.GL_FIT = fit;
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery.easing@1.4.1/jquery.easing.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/imagesloaded@4.1.1/imagesloaded.pkgd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/jquery-nice-select@1.1.0/js/jquery.nice-select.min.js"></script>
+<script>/*__VALIDNAVS__*/</script>
+<script>
+(function ($) {
+  "use strict";
+  $(function () {
+    /* hero caption animations (as in the original main.js) */
+    function doAnimations(elems) { elems.each(function () { var $t = $(this), a = $t.data("animation"); $t.addClass(a).one("webkitAnimationEnd animationend", function () { $t.removeClass(a); }); }); }
+    var $c = $(".animate_text");
+    $c.carousel && $c.carousel();
+    doAnimations($c.find(".item:first").find("[data-animation ^= 'animated']"));
+    $c.on("slide.bs.carousel", function (e) { doAnimations($(e.relatedTarget).find("[data-animation ^= 'animated']")); });
+    var nav = window.GL_CMP ? ["<i class='arrow_left'></i>", "<i class='arrow_right'></i>"] : ["<i class='fas fa-angle-left'></i>", "<i class='fas fa-angle-right'></i>"];
+    $(".feature-service-carousel").owlCarousel({ loop: true, nav: false, margin: 30, dots: true, autoplay: true, items: 1, navText: nav });
+    $(".services-4-col-carousel").owlCarousel({ loop: true, margin: 0, nav: true, navText: nav, dots: false, autoplay: true,
+      responsive: { 0: { items: 1 }, 768: { items: 2, margin: 30 }, 992: { items: 3, stagePadding: 0 }, 1367: { items: 3, stagePadding: 100, center: true } } });
+    $(".testimonial-carousel").owlCarousel({ loop: false, nav: false, margin: 30, dots: true, autoplay: true, items: 1, navText: nav });
+    $("#portfolio-grid").imagesLoaded(function () { $("#portfolio-grid").isotope({ itemSelector: ".pf-item", percentPosition: true, masonry: { columnWidth: ".pf-item" } }); });
+    $("select").niceSelect();
+    if (window.GL_FIT) { window.GL_FIT(); $(window).on("resize", window.GL_FIT); if (document.fonts) document.fonts.ready.then(window.GL_FIT); }
+  });
+})(jQuery);
+</script>
+</body>
+</html>
