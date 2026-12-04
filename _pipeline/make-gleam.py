@@ -150,7 +150,7 @@ attr(q("footer .f-item.about p"), data_k="footerAbout")
 nf = q("footer .f-item.about form"); nf["action"] = "#"; attr(nf, data_form="newsletter")
 links = qa("footer .f-item.link ul"); attr(links[0], data_k="footerLinks"); attr(links[1], data_k="footerServices")
 cw = qa("footer .contact-widget .address li"); attr(cw[0], data_k="fcAddress"); attr(cw[1], data_k="fcHours"); attr(cw[2].select_one(".content"), data_k="fcPhone")
-attr(q(".footer-bottom-box p"), data_k="copyright")
+cp = q(".footer-bottom-box p"); attr(cp, data_k="copyright"); cp.string = "\u00a9 Copyright"
 for a in qa(".footer-bottom-box .link a"): a["href"] = "#"; a["data-soon"] = "legal"
 q("footer > .fixed-shape-left img")["src"] = (CMP + "/assets/img/shape/5-theme.png") if CMP else ASSETS + "sparkles-small.svg"
 
