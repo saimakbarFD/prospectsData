@@ -3,7 +3,7 @@
  "design": "gleam",
  "title": "Select Property Resources | Cleaning & Home Watch in Fort Myers, FL",
  "description": "Select Property Resources offers home cleaning, home watch and vacation rental turnovers in Fort Myers, Cape Coral and Naples, FL. Call (239) 209-0779.",
- "favicon": "@FAV",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@01e3f1098903882df299aaca61a8ae8874892cbd/selectpropertyresources/favicon.webp",
  "demo": {
   "presets": {
    "housecleaning": {
@@ -276,8 +276,8 @@
     "bigQuote": "A fresh, cared for property, whether you are home or away.",
     "slides": [
      {
-      "t": "Cleaning, home watch",
-      "s": "and rentals",
+      "t": "Cleaning and",
+      "s": "home watch",
       "p": "Home cleaning, home watch and vacation rental turnovers for {city}, Cape Coral and Naples."
      },
      {
@@ -414,13 +414,124 @@
     "accentHi": "#F5BA42",
     "bright": "#F5BA42"
    },
-   "logoUrl": "@LOGO",
-   "logoUrlDark": "@LOGODARK",
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@01e3f1098903882df299aaca61a8ae8874892cbd/selectpropertyresources/logo.webp",
+   "logoUrlDark": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@01e3f1098903882df299aaca61a8ae8874892cbd/selectpropertyresources/logo-dark.webp",
    "logoHeight": "66px",
    "showTemplatePanel": false,
    "reviewStars": 5,
-   "images": {},
-   "credits": []
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1768609239321-1cfe14893e80?auto=format&fit=crop&q=70&w=1800",
+    "hero2": "https://images.unsplash.com/photo-1779314687592-7d64bea77e8a?auto=format&fit=crop&q=70&w=1800",
+    "year": "https://images.unsplash.com/photo-1577369117918-7e3785e39cb7?auto=format&fit=crop&q=70&w=1600",
+    "choose": "https://images.unsplash.com/photo-1626800681383-a069a314d98c?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1758273238795-c284e5ae09b6?auto=format&fit=crop&q=70&w=900",
+    "service-home-cleaning": "https://images.unsplash.com/photo-1758691030988-c7c55ab2ba18?auto=format&fit=crop&q=70&w=900",
+    "service-deep-cleaning": "https://images.unsplash.com/photo-1772911141560-9663e1d814f3?auto=format&fit=crop&q=70&w=900",
+    "service-vacation-rental-turnovers": "https://images.unsplash.com/photo-1631049421450-348ccd7f8949?auto=format&fit=crop&q=70&w=900",
+    "service-home-watch": "https://images.unsplash.com/photo-1733244766159-f58f4184fd38?auto=format&fit=crop&q=70&w=900",
+    "service-move-in-out-cleaning": "https://images.unsplash.com/photo-1792628952686-e0ee639e5fae?auto=format&fit=crop&q=70&w=900",
+    "service-seasonal-home-care": "https://images.unsplash.com/photo-1778597929052-c27bb18bf628?auto=format&fit=crop&q=70&w=900",
+    "step-0": "https://images.unsplash.com/photo-1745474633597-be94033b16d6?auto=format&fit=crop&q=70&w=900",
+    "step-1": "https://images.unsplash.com/photo-1775871104536-698d830fea10?auto=format&fit=crop&q=70&w=900",
+    "step-2": "https://images.unsplash.com/photo-1758523420543-d047d0af29ff?auto=format&fit=crop&q=70&w=900",
+    "team-0": "https://images.unsplash.com/photo-1765005204058-10418f5123c5?auto=format&fit=crop&q=70&w=800&h=950&crop=focalpoint&fp-x=0.5&fp-y=0.4",
+    "team-1": "https://images.unsplash.com/photo-1618217455656-25e2140c170a?auto=format&fit=crop&q=70&w=800&h=950&crop=focalpoint&fp-x=0.5&fp-y=0.4",
+    "team-2": "https://images.unsplash.com/photo-1649768870222-17848797d6b4?auto=format&fit=crop&q=70&w=800&h=950&crop=focalpoint&fp-x=0.5&fp-y=0.4",
+    "project-0": "https://images.unsplash.com/photo-1772475385350-d130ebe22bf5?auto=format&fit=crop&q=70&w=900",
+    "project-1": "https://images.unsplash.com/photo-1773867567838-3292f16e4aca?auto=format&fit=crop&q=70&w=900",
+    "project-2": "https://images.unsplash.com/photo-1770414173168-f6c666501225?auto=format&fit=crop&q=70&w=900",
+    "project-3": "https://images.unsplash.com/photo-1790118232184-7c4319ae2454?auto=format&fit=crop&q=70&w=900",
+    "project-4": "https://images.unsplash.com/photo-1790276317950-cd0cad99655d?auto=format&fit=crop&q=70&w=900",
+    "news-0": "https://images.unsplash.com/photo-1737442886747-9fb768b96ed2?auto=format&fit=crop&q=70&w=900",
+    "news-1": "https://images.unsplash.com/photo-1605742055648-d52e55d2f9bf?auto=format&fit=crop&q=70&w=900",
+    "news-2": "https://images.unsplash.com/photo-1706201901028-0bc4632db11f?auto=format&fit=crop&q=70&w=900"
+   },
+   "credits": [
+    {
+     "n": "rawkkim",
+     "u": "rawkkim"
+    },
+    {
+     "n": "Scott Goodwill",
+     "u": "scottagoodwill"
+    },
+    {
+     "n": "Volodymyr Hryshchenko",
+     "u": "lunarts"
+    },
+    {
+     "n": "Brandon Cormier",
+     "u": "brandoncormier"
+    },
+    {
+     "n": "Vitaly Gariev",
+     "u": "silverkblack"
+    },
+    {
+     "n": "Point3D Commercial Imaging Ltd.",
+     "u": "3dottawa"
+    },
+    {
+     "n": "Kenny",
+     "u": "kennyzhang29"
+    },
+    {
+     "n": "Jakub Zerdzicki",
+     "u": "jakubzerdzicki"
+    },
+    {
+     "n": "Josh Lemmon",
+     "u": "wolfie_website"
+    },
+    {
+     "n": "Osmany M Leyva Aldana",
+     "u": "ozym"
+    },
+    {
+     "n": "Rashmi Kalburgie",
+     "u": "rkalburgie"
+    },
+    {
+     "n": "Joecalih",
+     "u": "joecalih"
+    },
+    {
+     "n": "Md Mahdi",
+     "u": "mahdi17"
+    },
+    {
+     "n": "Bangun Stock Production",
+     "u": "bangunstockproductions"
+    },
+    {
+     "n": "Caroline Badran",
+     "u": "___atmos"
+    },
+    {
+     "n": "Franco Debartolo",
+     "u": "francotheshooter"
+    },
+    {
+     "n": "amelia elite",
+     "u": "ameliaelite"
+    },
+    {
+     "n": "Thuy Duong Nguyen",
+     "u": "duonguyen"
+    },
+    {
+     "n": "Rosemary Media",
+     "u": "rosemarymedia"
+    },
+    {
+     "n": "Kikki Starr",
+     "u": "kikki_s"
+    },
+    {
+     "n": "C Cai",
+     "u": "asabasai"
+    }
+   ]
   },
   "about": {
    "title": "Owner-led, every visit",
