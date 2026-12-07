@@ -1,0 +1,435 @@
+{
+ "slug": "selectpropertyresources",
+ "design": "gleam",
+ "title": "Select Property Resources | Cleaning & Home Watch in Fort Myers, FL",
+ "description": "Select Property Resources offers home cleaning, home watch and vacation rental turnovers in Fort Myers, Cape Coral and Naples, FL. Call (239) 209-0779.",
+ "favicon": "@FAV",
+ "demo": {
+  "presets": {
+   "housecleaning": {
+    "label": "Cleaning & Home Watch",
+    "noun": "Cleaning",
+    "demoBrand": "Select Property Resources",
+    "announce": "Cleaning, home watch and vacation rental care in {city}",
+    "eyebrow": "{city} cleaning & home watch",
+    "h1": [
+     "Cleaning and care",
+     "for Florida homes"
+    ],
+    "sub": "Home cleaning, home watch and vacation rental turnovers for {city}, Cape Coral and Naples. One local team for the property you love.",
+    "badge": {
+     "big": "5.0",
+     "small": "star rated"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Cleaning, home watch and rentals",
+     "Lee and Collier counties"
+    ],
+    "ticker": [
+     [
+      "Home cleaning",
+      "Fresh every visit"
+     ],
+     [
+      "Home watch",
+      "Checked while you are away"
+     ],
+     [
+      "Vacation rentals",
+      "Guest ready turnovers"
+     ],
+     [
+      "Deep cleaning",
+      "Top to bottom"
+     ],
+     [
+      "Move in & out",
+      "Ready to hand over"
+     ],
+     [
+      "Southwest Florida",
+      "Serving now"
+     ]
+    ],
+    "sunTitle": [
+     "Clean",
+     "Watch",
+     "Welcome"
+    ],
+    "benefits": [
+     {
+      "t": "Cleaning and home watch together",
+      "d": "One team that cleans your property and keeps an eye on it, so you only make one call.",
+      "icon6": "home-check"
+     },
+     {
+      "t": "Made for rentals and second homes",
+      "d": "Turnovers, arrival prep and regular checks for vacation rentals and part year homes.",
+      "icon6": "bed"
+     },
+     {
+      "t": "Talk to the owner",
+      "d": "Call {phone} and speak with {owner} directly about your property.",
+      "icon6": "user-check"
+     }
+    ],
+    "stepsTitle": "How it works",
+    "stepsSub": "Simple, friendly service from first call to final walkthrough.",
+    "steps": [
+     {
+      "t": "Call or send a request",
+      "d": "Tell us about your property and whether you need cleaning, home watch or both."
+     },
+     {
+      "t": "We plan the visits",
+      "d": "We set a schedule that fits your stays, your guests or your time away."
+     },
+     {
+      "t": "Your property is cared for",
+      "d": "We clean, check and report back, so you can relax wherever you are."
+     }
+    ],
+    "baTitle": "Before and after the clean.",
+    "baSub": "Example photos.",
+    "baTabs": [],
+    "galleryTitle": "The kind of spaces we care for",
+    "cmpTitle": "Doing it yourself vs. calling Select Property",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Driving over to check on an empty house",
+     "Rushed turnovers between guests",
+     "Supplies and equipment to buy",
+     "Hours lost on a weekend",
+     "Worry while you are away"
+    ],
+    "good": [
+     "Regular checks by a local team",
+     "Guest ready turnovers on time",
+     "Pro supplies, no shopping",
+     "Your weekend back",
+     "Peace of mind"
+    ],
+    "svcTitle": "Cleaning and home watch <br> for every property",
+    "svcSub": "Cleaning, home watch and vacation rental care for {city}, Cape Coral and Naples.",
+    "services": [
+     {
+      "slug": "home-cleaning",
+      "name": "Home cleaning",
+      "d": "Dusting, vacuuming, mopping and wiping so every room in your Fort Myers home stays fresh and tidy.",
+      "icon6": "home"
+     },
+     {
+      "slug": "deep-cleaning",
+      "name": "Deep cleaning",
+      "d": "A detailed top to bottom clean that reaches baseboards, appliances, tile and the spots that get missed.",
+      "icon6": "sparkles"
+     },
+     {
+      "slug": "vacation-rental-turnovers",
+      "name": "Vacation rental turnovers",
+      "d": "Fresh linens, spotless bathrooms and a guest ready property between every stay.",
+      "icon6": "bed"
+     },
+     {
+      "slug": "home-watch",
+      "name": "Home watch",
+      "d": "Regular walk throughs of your empty home, so you know everything is in order while you are away.",
+      "icon6": "home-check"
+     },
+     {
+      "slug": "move-in-out-cleaning",
+      "name": "Move in & move out cleaning",
+      "d": "Empty homes cleaned ceiling to floor, ready for new owners, tenants or your final walkthrough.",
+      "icon6": "truck"
+     },
+     {
+      "slug": "seasonal-home-care",
+      "name": "Seasonal home care",
+      "d": "Cleaning and checks timed to your arrival and departure, for part year Southwest Florida residents.",
+      "icon6": "home-heart"
+     },
+     {
+      "slug": "arrival-departure-prep",
+      "name": "Arrival & departure prep",
+      "d": "Your home aired out, cleaned and ready before you land, and closed up properly when you leave.",
+      "icon6": "shield-check"
+     }
+    ],
+    "sticker": {
+     "top": "Southwest Florida",
+     "big": "Home Care",
+     "band": "Cleaning · Home Watch · Rentals"
+    },
+    "reviews": [
+     {
+      "q": "They keep our second home spotless and check on it while we are up north. We always walk into a fresh, ready house.",
+      "n": "Sample snowbird"
+     },
+     {
+      "q": "Our vacation rental turnovers are handled quickly and the place always looks guest ready. It takes a lot off my plate.",
+      "n": "Sample rental owner"
+     },
+     {
+      "q": "Friendly, careful and easy to reach. The whole home looked brand new after the deep clean.",
+      "n": "Sample homeowner"
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What areas do you serve?",
+      "a": "Fort Myers, Cape Coral, Naples and nearby towns in Lee and Collier counties. Call and we will confirm your address."
+     },
+     {
+      "q": "What is home watch?",
+      "a": "Regular visits to your empty home to check on it while you are away. Call {phone} to talk through what the visits would cover for your property."
+     },
+     {
+      "q": "Do you clean vacation rentals?",
+      "a": "Yes. We handle turnover cleaning between guests, from fresh linens to spotless kitchens and bathrooms."
+     },
+     {
+      "q": "What is the difference between standard and deep cleaning?",
+      "a": "A standard clean keeps a tidy home fresh. A deep clean goes further, with baseboards, appliances and other spots that build up over time."
+     },
+     {
+      "q": "How do I get a quote?",
+      "a": "Call {phone} or send the request form with a few details about your property and we will get back to you."
+     }
+    ],
+    "ctaTitle": "Get your quote",
+    "ctaSub": "Tell us about your property and we will call you back.",
+    "formAsk": "What do you need help with?",
+    "heroSub": "Cleaning, home watch and vacation rentals.",
+    "heroNote": "Quotes available today!",
+    "howTitle": "How Select Property works",
+    "moreTitle": "More than just cleaning",
+    "moreSub": "Home watch and rentals too.",
+    "pills": [
+     {
+      "t": "Free quotes",
+      "icon": "memo"
+     },
+     {
+      "t": "Home cleaning",
+      "icon": "house"
+     },
+     {
+      "t": "Home watch",
+      "icon": "house"
+     },
+     {
+      "t": "Vacation rentals",
+      "icon": "house"
+     },
+     {
+      "t": "Deep cleaning",
+      "icon": "sparkles"
+     },
+     {
+      "t": "Move in and out",
+      "icon": "door"
+     },
+     {
+      "t": "Talk to Tadas direct",
+      "icon": "speech-balloon"
+     },
+     {
+      "t": "Rental turnovers",
+      "icon": "bubbles"
+     },
+     {
+      "t": "Made for Florida homes",
+      "icon": "sun"
+     },
+     {
+      "t": "Quick scheduling",
+      "icon": "alarm-clock"
+     }
+    ],
+    "blog": [
+     {
+      "cat": "Home Watch",
+      "t": "Home Watch Checklist for Southwest Florida Homeowners",
+      "d": "What a regular visit to an empty home looks at, and why it matters in Florida weather.",
+      "img": "news-0",
+      "by": "Select Property Resources",
+      "date": "Guide"
+     },
+     {
+      "cat": "Vacation Rentals",
+      "t": "What a Good Vacation Rental Turnover Covers",
+      "d": "Linens, bathrooms, kitchens and the small details that keep guests happy.",
+      "img": "news-1",
+      "by": "Select Property Resources",
+      "date": "Guide"
+     },
+     {
+      "cat": "Cleaning Guide",
+      "t": "Deep Cleaning vs. Standard Cleaning: What Is the Difference?",
+      "d": "Not every clean is the same. Here is what each one covers and when a deep clean makes sense.",
+      "img": "news-2",
+      "by": "Select Property Resources",
+      "date": "Guide"
+     }
+    ],
+    "bigQuote": "A fresh, cared for property, whether you are home or away.",
+    "slides": [
+     {
+      "t": "Cleaning, home watch",
+      "s": "and rentals",
+      "p": "Home cleaning, home watch and vacation rental turnovers for {city}, Cape Coral and Naples."
+     },
+     {
+      "t": "Local care for",
+      "s": "Florida homes",
+      "p": "One friendly team for the home you live in, the one you visit and the one you rent out."
+     }
+    ],
+    "chooseTitle": "Why {city} owners choose Select Property",
+    "stepsEyebrow": "How it works",
+    "svcEyebrow": "Our services",
+    "revEyebrow": "Sample reviews",
+    "revTitle": "Your customer reviews <br> will show here",
+    "heroBtn": "Request a Quote",
+    "features": [
+     {
+      "slug": "home-cleaning",
+      "name": "Home cleaning",
+      "d": "Fresh and tidy every visit.",
+      "icon6": "home"
+     },
+     {
+      "slug": "home-watch",
+      "name": "Home watch",
+      "d": "Checked while you are away.",
+      "icon6": "home-check"
+     },
+     {
+      "slug": "vacation-rental-turnovers",
+      "name": "Vacation rentals",
+      "d": "Guest ready turnovers.",
+      "icon6": "bed"
+     }
+    ],
+    "yearNum": "7",
+    "yearText": "Services <br> under one roof",
+    "chooseEyebrow": "Why choose us",
+    "searchTitle": "Need cleaning or home watch <br> near {city}?",
+    "searchPoints": [
+     "Fort Myers, Cape Coral and Naples",
+     "Cleaning, home watch and rentals"
+    ],
+    "teamEyebrow": "Who we help",
+    "teamTitle": "Care for every <br> kind of property",
+    "teamSub": "Whether it is your own house, a second home or a vacation rental.",
+    "team": [
+     {
+      "n": "Homeowners",
+      "role": "Regular and deep cleaning"
+     },
+     {
+      "n": "Seasonal residents",
+      "role": "Home watch and arrival prep"
+     },
+     {
+      "n": "Rental owners",
+      "role": "Turnovers between guests"
+     }
+    ],
+    "galleryEyebrow": "Our work",
+    "gallerySub": "The kind of spaces we care for. Photos are examples.",
+    "projects5": [
+     {
+      "t": "Bright living room",
+      "cat": "Home cleaning",
+      "slug": "p0"
+     },
+     {
+      "t": "Spotless kitchen",
+      "cat": "Deep cleaning",
+      "slug": "p1"
+     },
+     {
+      "t": "Fresh bathroom",
+      "cat": "Deep cleaning",
+      "slug": "p2"
+     },
+     {
+      "t": "Guest ready bedroom",
+      "cat": "Vacation rental",
+      "slug": "p3"
+     },
+     {
+      "t": "Florida lanai",
+      "cat": "Home care",
+      "slug": "p4"
+     }
+    ],
+    "blogEyebrow": "Helpful guides",
+    "blogTitle": "Good to know",
+    "blogSub": "Quick guides for homeowners and rental owners in {city}.",
+    "footerAbout": "Select Property Resources provides home cleaning, home watch and vacation rental care in {city}, Cape Coral and Naples, FL.",
+    "callLabel": "Call for a quote"
+   }
+  },
+  "settings": {
+   "niche": "housecleaning",
+   "brandName": "Select Property Resources",
+   "logoWord": "Select Property",
+   "logoShowName": false,
+   "owner": "Tadas",
+   "tagline": "Fort Myers, FL",
+   "city": "Fort Myers",
+   "state": "FL",
+   "stateName": "Florida",
+   "zip": "",
+   "address": "",
+   "phone": "(239) 209-0779",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "5.0",
+   "googleReviewCount": "",
+   "areas": [
+    "Fort Myers",
+    "Cape Coral",
+    "Naples",
+    "Estero",
+    "Bonita Springs",
+    "North Fort Myers",
+    "Fort Myers Beach",
+    "Sanibel",
+    "Lehigh Acres",
+    "Marco Island",
+    "Pine Island",
+    "Iona"
+   ],
+   "colors": {
+    "primary": "#26221C",
+    "accent": "#946B00",
+    "accentDark": "#463300",
+    "highlight": "#F5BA42",
+    "highlight2": "#FBE3A8",
+    "accentHi": "#F5BA42",
+    "bright": "#F5BA42"
+   },
+   "logoUrl": "@LOGO",
+   "logoUrlDark": "@LOGODARK",
+   "logoHeight": "66px",
+   "showTemplatePanel": false,
+   "reviewStars": 5,
+   "images": {},
+   "credits": []
+  },
+  "about": {
+   "title": "Owner-led, every visit",
+   "sub": "{owner} runs {brand} and takes pride in every property, from the first quote to the final walkthrough.",
+   "points": [
+    "You talk to the owner, not a call center.",
+    "Cleaning, home watch and rentals under one roof.",
+    "Serving {city}, Cape Coral, Naples and Lee and Collier counties."
+   ]
+  }
+ }
+}
