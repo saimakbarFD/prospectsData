@@ -1931,10 +1931,12 @@
   {
    "id": "photo-1759009237149-c0df7135f31f",
    "topics": [
-    "landscaping about"
+    "landscaping about",
+    "Landscaping svc-design"
    ],
    "demos": [
-    "greenparadisesolutions"
+    "greenparadisesolutions",
+    "lonesky-concept"
    ],
    "desc": "Palm tree in a garden bed with flowers",
    "photographer": "Ayotunde Ikuesan"
@@ -3568,10 +3570,12 @@
   {
    "id": "photo-1792829370233-63a52a7632e6",
    "topics": [
-    "aerial newly laid sod"
+    "aerial newly laid sod",
+    "Landscaping svc-sod"
    ],
    "demos": [
-    "lealfamilylandscaping"
+    "lealfamilylandscaping",
+    "lonesky-concept"
    ],
    "desc": "aerial newly laid sod",
    "n": "Iain",
@@ -3593,10 +3597,12 @@
   {
    "id": "photo-1795059405661-e83404b840fb",
    "topics": [
-    "trimming palm trees with pole"
+    "trimming palm trees with pole",
+    "Landscaping svc-trim"
    ],
    "demos": [
-    "lealfamilylandscaping"
+    "lealfamilylandscaping",
+    "lonesky-concept"
    ],
    "desc": "trimming palm trees with pole",
    "n": "Jim Luo",
@@ -3751,10 +3757,12 @@
   {
    "id": "photo-1628340981113-fe1949fe5cc0",
    "topics": [
-    "freshly cut striped lawn"
+    "freshly cut striped lawn",
+    "Landscaping svc-lawn"
    ],
    "demos": [
-    "abovebelowservices"
+    "abovebelowservices",
+    "lonesky-concept"
    ],
    "desc": "freshly cut striped lawn",
    "n": "Se. Tsuchiya",
@@ -5440,6 +5448,94 @@
    ],
    "desc": "aerial mowing stripes on green lawn",
    "photographer": "S Nieb"
+  },
+  {
+   "id": "photo-1781895975201-4efb1d83a08b",
+   "topics": [
+    "Landscaping hero"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Suburban tile-roof houses with palms and landscaped yards",
+   "photographer": "Chloe|chloe_loe"
+  },
+  {
+   "id": "photo-1641320201668-1b2bedb4a066",
+   "topics": [
+    "Landscaping about"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Hand pouring soil around a newly planted shrub, Sarasota FL",
+   "photographer": "Ashley Diane Worsham|worsham"
+  },
+  {
+   "id": "photo-1712101547105-196b4147c20b",
+   "topics": [
+    "Landscaping svc-beds"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Rock bed with palms and tropical plants before stucco building",
+   "photographer": "Rebecca R|rainporches"
+  },
+  {
+   "id": "photo-1758380410961-89bf3dfe6110",
+   "topics": [
+    "Landscaping svc-cleanup"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Wheelbarrow on sunny lawn beside young shrub",
+   "photographer": "Valentin Zickner|vzickner"
+  },
+  {
+   "id": "photo-1596481768453-8befafc2d7ae",
+   "topics": [
+    "Landscaping proj-1"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Courtyard garden with paver path and tropical plants",
+   "photographer": "Jan Canty|jcanty123"
+  },
+  {
+   "id": "photo-1722480419968-a8785b569190",
+   "topics": [
+    "Landscaping proj-2"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Key West home front with palms and tropical plantings",
+   "photographer": "Zoshua Colah|zoshuacolah"
+  },
+  {
+   "id": "photo-1635111300299-e6e677daf7b7",
+   "topics": [
+    "Landscaping proj-3"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Backyard pool surrounded by palms and landscaping",
+   "photographer": "Oak + Motion|oakandmotion"
+  },
+  {
+   "id": "photo-1507187632231-5beb21a654a2",
+   "topics": [
+    "Landscaping area"
+   ],
+   "demos": [
+    "lonesky-concept"
+   ],
+   "desc": "Coconut palms reflected in calm water",
+   "photographer": "Dan Freeman|danfreemanphoto"
   }
  ],
  "examplePairs": [
