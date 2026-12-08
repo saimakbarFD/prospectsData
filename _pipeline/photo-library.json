@@ -2381,7 +2381,8 @@
     "lawn care hero: white house beside tall palm trees, Florida"
    ],
    "demos": [
-    "precisionlawncare"
+    "precisionlawncare",
+    "lawnbarbers"
    ],
    "desc": "lawn care hero: white house beside tall palm trees, Florida",
    "photographer": "Tessa Edmiston|thewildflowerpress"
@@ -2914,7 +2915,8 @@
     "lawn care service: man using string trimmer around a tree (portrait)"
    ],
    "demos": [
-    "devotedworks"
+    "devotedworks",
+    "lawnbarbers"
    ],
    "desc": "lawn care service: man using string trimmer around a tree (portrait)",
    "photographer": "Kenny Perez|kenny_kalix"
@@ -3288,7 +3290,8 @@
    ],
    "demos": [
     "thelawnbarber",
-    "abovebelowservices"
+    "abovebelowservices",
+    "lawnbarbers"
    ]
   },
   {
@@ -3353,7 +3356,8 @@
     "lawn care Florida home lawn"
    ],
    "demos": [
-    "thelawnbarber"
+    "thelawnbarber",
+    "lawnbarbers"
    ]
   },
   {
@@ -3701,7 +3705,8 @@
    ],
    "demos": [
     "abovebelowservices",
-    "prestigiouslawnservice"
+    "prestigiouslawnservice",
+    "lawnbarbers"
    ],
    "desc": "man edging lawn with string trimmer",
    "n": "Michael Kahn",
@@ -5424,6 +5429,17 @@
    ],
    "desc": "palm trees blowing in wind under cloudy sky",
    "photographer": "Sean Foster"
+  },
+  {
+   "id": "photo-1795092014335-eb0cd0575dd1",
+   "topics": [
+    "lawn care: aerial mowing stripes on green lawn"
+   ],
+   "demos": [
+    "lawnbarbers"
+   ],
+   "desc": "aerial mowing stripes on green lawn",
+   "photographer": "S Nieb"
   }
  ],
  "examplePairs": [
