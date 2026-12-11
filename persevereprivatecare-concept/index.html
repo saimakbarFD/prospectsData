@@ -16,7 +16,7 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip;scroll-padding-top:84px}
 body{font-family:'Public Sans',system-ui,sans-serif;font-size:18px;line-height:1.6;color:var(--ink);background:var(--light);overflow-x:clip;padding-bottom:76px}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.12;color:var(--dark);letter-spacing:-.01em}
 h1{font-size:clamp(2.1rem,4.6vw,3.35rem)}
@@ -162,7 +162,7 @@ nav a:hover{border-color:var(--sun)}
 .vet{background:linear-gradient(180deg,var(--light),var(--sand));padding:84px 0}
 .vet-g{display:grid;gap:34px;align-items:center}
 .vet-img{position:relative;max-width:420px;width:100%;margin-inline:auto}
-.vet-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px var(--r) var(--r);box-shadow:var(--sh)}
+.vet-img img{width:100%;aspect-ratio:1/1.1;object-fit:cover;border-radius:200px 200px var(--r) var(--r);box-shadow:var(--sh)}
 .vet-img::after{content:"";position:absolute;inset:auto -14px -14px auto;width:60%;height:60%;border-radius:0 0 var(--r) 0;border:4px solid var(--sun);border-left:0;border-top:0;z-index:-1}
 .vet ul{list-style:none;margin:20px 0 26px;display:grid;gap:12px}
 .vet li{display:flex;gap:12px}
@@ -290,6 +290,8 @@ footer p+p{margin-top:.4em}
  .hd-phone{background:var(--pri);color:#fff;border-radius:50%;width:48px;justify-content:center;padding:0}
  .fc{left:0;top:6%}
  section{padding:64px 0}
+ .area,.vet{padding:60px 0}
+ .fam-in{min-height:300px}
 }
 @media print{
  body *{visibility:hidden}
@@ -503,7 +505,7 @@ footer p+p{margin-top:.4em}
  </div>
 </section>
 
-<section id="process" style="padding-top:0">
+<section id="process" style="padding-top:72px">
  <div class="wrap">
   <div class="sec-h rv-in"><span class="eyebrow">How it works</span><h2>Four steps from first call to first visit.</h2></div>
   <div class="pr-g">
