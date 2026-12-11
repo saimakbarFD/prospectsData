@@ -1,4 +1,4 @@
-# Whit's Pro Pressure Washing concept (whitspressurewashing-concept)
+# Whit's Pro Pressure Washing concept (whitspropressurewashing-concept)
 
 Shape: home-services-contractor. Primary task: free quote (call or text). Wedge: family-run crew, 15+ years in Manatee and Sarasota (from their own site), led by real job photos from their current site.
 
