@@ -65,10 +65,11 @@ nav a:hover{border-color:var(--sun)}
 .cl::after{content:"";position:absolute;right:-3%;bottom:20%;width:15%;aspect-ratio:1;border-radius:50%;background:var(--leaf);opacity:.9;z-index:0}
 .cl>*{position:absolute}
 .c1{right:0;top:0;width:76%;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:var(--sh);border:8px solid #fff;z-index:1}
-.c2{left:0;bottom:7%;width:46%;aspect-ratio:1;border-radius:30px;overflow:hidden;box-shadow:var(--sh);border:6px solid #fff;z-index:2}
+.c2{left:0;bottom:5%;width:46%;aspect-ratio:1;border-radius:30px;overflow:hidden;box-shadow:var(--sh);border:6px solid #fff;z-index:2}
 .c3{right:3%;bottom:0;width:44%;aspect-ratio:1.9;border-radius:999px;overflow:hidden;box-shadow:var(--sh);border:6px solid #fff;z-index:2}
 .cl img{width:100%;height:100%;object-fit:cover}
-.fc{left:-2%;top:11%;width:47%;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:var(--sh);z-index:3;font-size:.86rem;line-height:1.35}
+.c1 img{object-position:35% 30%}.c2 img{object-position:50% 30%}
+.fc{right:2%;bottom:1%;width:47%;background:#fff;border-radius:20px;padding:14px 16px;box-shadow:var(--sh);z-index:3;font-size:.86rem;line-height:1.35}
 .fc small{display:block;color:var(--mut);font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
 .fc a{display:block;font-weight:700;font-size:1rem;color:var(--pri);text-decoration:none;margin-bottom:8px}
 .fc a:last-child{margin-bottom:0}
@@ -82,7 +83,9 @@ nav a:hover{border-color:var(--sun)}
 .strip-c span{display:block;font-size:.9rem;color:#C9D8E6;line-height:1.45}
 /* about */
 .about-g{display:grid;gap:44px;align-items:center}
-.about-img{position:relative}
+.about-vis{display:flex;flex-direction:column;align-items:center;gap:22px;background:linear-gradient(160deg,#E7F2FA,var(--sand));border-radius:var(--r);box-shadow:var(--sh);padding:40px 28px}
+.about-vis img{width:min(300px,68%)}
+.about-vis .note{background:#fff;border-radius:18px;padding:14px 18px;box-shadow:var(--sh);font-size:.95rem;border-left:6px solid var(--leaf);max-width:380px}
 .about-img img{width:100%;aspect-ratio:2/1.15;object-fit:cover;border-radius:var(--r);box-shadow:var(--sh)}
 .about-img .note{position:absolute;left:18px;bottom:-26px;right:18px;max-width:380px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:var(--sh);font-size:.95rem;border-left:6px solid var(--leaf)}
 .team{display:grid;gap:14px;margin-top:26px}
@@ -112,10 +115,10 @@ nav a:hover{border-color:var(--sun)}
 .sv p{color:var(--mut);font-size:1rem}
 .sv a.more{margin-top:auto;padding-top:8px;font-weight:700;color:var(--cta);text-decoration:none;display:inline-flex;gap:6px;align-items:center;min-height:44px}
 .sv.ic{background:linear-gradient(160deg,#EAF3FA,#fff);justify-content:center}
-.sv.ic .tx{padding:28px}
+.sv.ic .tx{padding:28px;gap:10px}
 .sv .bub{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;background:var(--pri);color:#fff;margin-bottom:6px}
 .sv .bub .ico{width:28px;height:28px}
-.sv.ic:nth-child(6) .bub{background:var(--leafd)}
+.sv.ic:nth-child(even) .bub{background:var(--leafd)}.sv.ic:nth-child(3n) .bub{background:var(--cta)}
 /* guide */
 .guide{background:var(--dark);color:#fff;position:relative}
 .guide h2,.guide h3{color:#fff}
@@ -174,9 +177,11 @@ nav a:hover{border-color:var(--sun)}
 .st p{color:var(--mut);font-size:1rem;margin-top:6px}
 /* family band */
 .fam{padding:0}
-.fam-in{position:relative;border-radius:var(--r);overflow:hidden;min-height:340px;display:flex;align-items:flex-end}
+.fam-in{position:relative;border-radius:var(--r);overflow:hidden;min-height:240px;display:flex;align-items:center}
 .fam-in img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.fam-in::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,47,74,.92) 0%,rgba(15,47,74,.55) 55%,rgba(15,47,74,.1) 100%)}
+.fam-in{background:linear-gradient(120deg,var(--pri),var(--dark))}
+.fam-in::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:rgba(165,200,59,.28)}
+.fam-in::before{content:"";position:absolute;right:90px;bottom:-60px;width:150px;height:150px;border-radius:50%;background:rgba(244,180,92,.3)}
 .fam-tx{position:relative;z-index:1;padding:30px;color:#fff;max-width:640px}
 .fam-tx h2{color:#fff;margin-bottom:10px}
 .fam-tx p{color:#E2ECF5}
@@ -283,15 +288,14 @@ footer p+p{margin-top:.4em}
  .ct-g{grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
  .ft-g{grid-template-columns:1.4fr 1fr 1fr}
  .fam-tx{padding:46px}
- .fam-in{min-height:400px}
+ .fam-in{min-height:280px}
 }
 @media(max-width:959px){
  .hd-phone span{display:none}
  .hd-phone{background:var(--pri);color:#fff;border-radius:50%;width:48px;justify-content:center;padding:0}
- .fc{left:0;top:6%}
  section{padding:64px 0}
  .area,.vet{padding:60px 0}
- .fam-in{min-height:300px}
+ .fam-in{min-height:220px}
 }
 @media print{
  body *{visibility:hidden}
@@ -315,6 +319,9 @@ footer p+p{margin-top:.4em}
 <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 0 1 4.5 5"/></symbol>
 <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
 <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4M12 17.5v.01"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="2"/><path d="M12 8v6l-3 7M12 14l3.5 7M8 11l4-3 4 3"/></symbol>
+<symbol id="i-meal" viewBox="0 0 24 24"><path d="M5 9h12v5a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 11h1.5a2 2 0 0 1 0 4H17M9 3v3M13 3v3"/></symbol>
+<symbol id="i-pill" viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-45 12 12)"/><path d="m8.6 8.6 6.8 6.8"/></symbol>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </defs></svg>
 
@@ -352,9 +359,8 @@ footer p+p{margin-top:.4em}
    </div>
   </div>
   <div class="cl rv-in">
-   <div class="c1"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@66f6a97e568eba04d9fc17b35d7c0a149d45a589/persevereprivatecare-concept/care-couch.webp" alt="A smiling caregiver sitting with an older woman on a sofa" width="1400" height="1053" fetchpriority="high"></div>
-   <div class="c2"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@66f6a97e568eba04d9fc17b35d7c0a149d45a589/persevereprivatecare-concept/care-hug.webp" alt="A caregiver hugging an older woman at home" width="1000" height="1000"></div>
-   <div class="c3"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@66f6a97e568eba04d9fc17b35d7c0a149d45a589/persevereprivatecare-concept/care-hands.webp" alt="A caregiver holding an older person's hands" width="1200" height="800"></div>
+   <div class="c1"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@dcf5417a1b1324f8e8d0117e22e468f349811b67/persevereprivatecare-concept/care-hug.webp" alt="A Black caregiver hugging an older white woman at home" width="1000" height="1000" fetchpriority="high"></div>
+   <div class="c2"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@dcf5417a1b1324f8e8d0117e22e468f349811b67/persevereprivatecare-concept/care-couch.webp" alt="A smiling Black caregiver sitting with an older white woman on a sofa" width="1400" height="1053"></div>
    <div class="fc"><small>Office</small><a href="tel:+17723535493">(772) 353-5493</a><small>After hours</small><a href="tel:+17724753649">(772) 475-3649</a></div>
   </div>
  </div>
@@ -379,8 +385,8 @@ footer p+p{margin-top:.4em}
     <div class="person"><i>TB</i><div><b>Toriona Bynum</b><span>Assistant Secretary</span></div></div>
    </div>
   </div>
-  <div class="about-img rv-in">
-   <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@66f6a97e568eba04d9fc17b35d7c0a149d45a589/persevereprivatecare-concept/care-nurse.webp" alt="A nurse smiling beside an older man in a wheelchair at home" width="1400" height="700" loading="lazy">
+  <div class="about-vis rv-in">
+   <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@dcf5417a1b1324f8e8d0117e22e468f349811b67/persevereprivatecare-concept/logo.webp" alt="Persevere Private Care Agency logo: a green house held by an orange hand inside a blue heart" width="640" height="524" loading="lazy">
    <div class="note"><b>Care that Perseveres.</b> Respecting every background, supporting every journey.</div>
   </div>
  </div>
@@ -412,10 +418,10 @@ footer p+p{margin-top:.4em}
   </div>
   <div class="sv-g">
    <article class="sv ic rv-in"><div class="tx"><span class="bub"><svg class="ico"><use href="#i-heart"/></svg></span><h3>Personal care</h3><p>Help with bathing, dressing, grooming and using the bathroom, with privacy and patience.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
-   <article class="sv rv-in"><img src="https://images.unsplash.com/photo-1761055923163-517bc7a55c84?auto=format&fit=crop&q=70&w=900" alt="Two women walking arm in arm across a sunny lawn" width="900" height="563" loading="lazy"><div class="tx"><h3>Mobility and safe transfers</h3><p>Steady support getting up, moving around the house and getting in and out of beds and chairs.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
-   <article class="sv rv-in"><img src="https://images.unsplash.com/photo-1758874960195-2f748297042a?auto=format&fit=crop&q=70&w=900" alt="A grandmother preparing a fresh salad in a bright kitchen while her granddaughter films" width="900" height="563" loading="lazy"><div class="tx"><h3>Meals and nutrition</h3><p>Meal preparation and help eating, planned around favorite foods and any dietary needs.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
-   <article class="sv rv-in"><img src="https://images.unsplash.com/photo-1563213126-a4273aed2016?auto=format&fit=crop&q=70&w=900" alt="A hand reaching for a pill in a weekly pill organizer" width="900" height="563" loading="lazy"><div class="tx"><h3>Medication reminders</h3><p>Friendly reminders so doses are not missed. Reminders only, with nurses handling injections and IVs.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
-   <article class="sv rv-in"><img src="https://images.unsplash.com/photo-1762955911431-4c44c7c3f408?auto=format&fit=crop&q=70&w=900" alt="A caregiver helping an older couple with a craft activity at a table" width="900" height="563" loading="lazy"><div class="tx"><h3>Companionship and daily living</h3><p>Conversation, activities and light housekeeping that keep days full and people connected.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
+   <article class="sv ic rv-in"><div class="tx"><span class="bub"><svg class="ico"><use href="#i-walk"/></svg></span><h3>Mobility and safe transfers</h3><p>Steady support getting up, moving around the house and getting in and out of beds and chairs.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
+   <article class="sv ic rv-in"><div class="tx"><span class="bub"><svg class="ico"><use href="#i-meal"/></svg></span><h3>Meals and nutrition</h3><p>Meal preparation and help eating, planned around favorite foods and any dietary needs.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
+   <article class="sv ic rv-in"><div class="tx"><span class="bub"><svg class="ico"><use href="#i-pill"/></svg></span><h3>Medication reminders</h3><p>Friendly reminders so doses are not missed. Reminders only, with nurses handling injections and IVs.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
+   <article class="sv ic rv-in"><div class="tx"><span class="bub"><svg class="ico"><use href="#i-users"/></svg></span><h3>Companionship and daily living</h3><p>Conversation, activities and light housekeeping that keep days full and people connected.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
    <article class="sv ic rv-in"><div class="tx"><span class="bub"><svg class="ico"><use href="#i-doc"/></svg></span><h3>Care planning with your team</h3><p>One plan shared with your family and healthcare providers, and updated as needs change.</p><a class="more" href="#contact">Ask about this <svg class="ico"><use href="#i-arrow"/></svg></a></div></article>
   </div>
  </div>
@@ -520,7 +526,7 @@ footer p+p{margin-top:.4em}
 <section class="fam" style="padding-bottom:84px">
  <div class="wrap rv-in">
   <div class="fam-in">
-   <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@66f6a97e568eba04d9fc17b35d7c0a149d45a589/persevereprivatecare-concept/care-kitchen.webp" alt="A woman laughing with an older man in his kitchen" width="1200" height="600" loading="lazy">
+   
    <div class="fam-tx"><h2>Families stay in the loop.</h2><p>We encourage families to take part in planning and in daily routines, whether you live nearby or far away. You know your loved one best, and the plan should reflect that.</p></div>
   </div>
  </div>
@@ -617,7 +623,7 @@ footer p+p{margin-top:.4em}
   </div>
   <div class="ft-b">
    <span>&copy; Persevere Private Care Agency</span>
-   <details class="cred"><summary>Photo credits</summary><p>Some photos are from the current Persevere website. Others on Unsplash: <a href="https://unsplash.com/@jerseyjarhead0311?utm_source=lumeapixel&utm_medium=referral">Sal Cenicacelaya</a>, <a href="https://unsplash.com/@rigel_s_lens?utm_source=lumeapixel&utm_medium=referral">Aishwarya MV</a>, <a href="https://unsplash.com/@silverkblack?utm_source=lumeapixel&utm_medium=referral">Vitaly Gariev</a>, <a href="https://unsplash.com/@photos_muka?utm_source=lumeapixel&utm_medium=referral">Samuell Morgenstern</a>, <a href="https://unsplash.com/@agecymru?utm_source=lumeapixel&utm_medium=referral">Age Cymru</a>, <a href="https://unsplash.com/@laurynasm?utm_source=lumeapixel&utm_medium=referral">Laurynas Me</a> on Unsplash.</p></details>
+   <details class="cred"><summary>Photo credits</summary><p>Two photos are from the current Persevere website. Others on Unsplash: <a href="https://unsplash.com/@jerseyjarhead0311?utm_source=lumeapixel&utm_medium=referral">Sal Cenicacelaya</a>, <a href="https://unsplash.com/@rigel_s_lens?utm_source=lumeapixel&utm_medium=referral">Aishwarya MV</a> on Unsplash.</p></details>
    <a href="https://lumeapixel.com">Web Design By LumeaPixel</a>
   </div>
  </div>
