@@ -27,5 +27,5 @@ ISA TRAQ certification and ID, review count 14 (CRM listing), free estimates (to
 ## Design system
 Style: field-guide / arborist specimen card. Tree-ring contour backgrounds, hairline rules, numbered spec tags, 6px corners, flat offset shadows.
 Fonts: Newsreader (headings 500/600) + Albert Sans (body). Google Fonts import, display=swap.
-Colors (v2, from the logo): black #0B0B0B, black2 #171717, logo off-white #F7F7F7, grey #EBEBEB, neutral grey #B9B9B9, text #111, muted #555. Single accent: the orange from arborjoes.com's own CSS, #DD6420 (black text on it 5.32:1, link text #B34A0C on off-white 5.02:1). v1 (warm bark + lichen + #C2410C) is commit ea28f44.
+Colors (v3, from arborjoes.com header and footer): brand green #005704 (--bark2), deep green #003A04 (--bark), logo off-white #F7F7F7, pale green-grey #E8EEE5, leaf #A9CDA0, text #111, muted #555. One warm accent for buttons and pins: gold #E8B923 (black text on it). Link text on light is the brand green. v2 (black and orange) is commit c88858d, v1 (warm brown and sage) is ea28f44.
 Logo: client's own white live oak with Spanish moss from arborjoes.com (cropped, transparent), name set in Newsreader beside it with their tagline ARBORIST SERVICES & MORE. Favicon: tree on black rounded square.
