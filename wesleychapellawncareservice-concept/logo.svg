@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-label="Wesley Chapel Lawn Care">
+<rect width="64" height="64" rx="16" fill="#0E4D4A"/>
+<path d="M13 25 L22 49 L32 31 L42 49 L51 25" fill="none" stroke="#FBF7EE" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="15" r="5.5" fill="#F2B544"/>
+<text x="76" y="31" font-family="'Young Serif',Georgia,serif" font-size="24" fill="#0A3230">Wesley Chapel</text>
+<text x="77" y="52" font-family="Figtree,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3.4" fill="#B83A17">LAWN CARE</text>
+</svg>
