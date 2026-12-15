@@ -1,0 +1,356 @@
+{
+ "slug": "infiniteedgeslandscaping",
+ "title": "Infinite Edges Landscaping | Lawn Care & Landscaping in Wesley Chapel, FL",
+ "description": "Infinite Edges Landscaping: lawn mowing and edging, weed control, sod installation, mulch and rock beds, and pavers in Wesley Chapel, FL. Call (973) 396-6188 for a free quote.",
+ "favicon": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@95c3124db143546fe61a092e8778bc3f068c8321/infiniteedgeslandscaping/favicon.webp",
+ "demo": {
+  "presets": {
+   "landscaping": {
+    "label": "Lawn care & landscaping",
+    "noun": "Lawn care",
+    "demoBrand": "Infinite Edges Landscaping",
+    "announce": "Free quotes · Now booking lawn care and landscaping in {city} and nearby towns",
+    "eyebrow": "{city} lawn care & landscaping",
+    "h1": [
+     "Lawns that",
+     "look sharp",
+     "all season."
+    ],
+    "sub": "Lawn mowing, edging, weed control, sod and landscaping for {city} homes. Quick quotes, fair prices and a crew that leaves your yard clean.",
+    "badge": {
+     "big": "Quick quotes",
+     "small": "lawn care & landscaping"
+    },
+    "badgeNote": "",
+    "trust": [
+     "Free quotes",
+     "Friendly local crew",
+     "Clean finish every visit"
+    ],
+    "ticker": [
+     [
+      "Free quotes",
+      "Fast response"
+     ],
+     [
+      "Lawn care",
+      "Mow, edge, trim"
+     ],
+     [
+      "Sod",
+      "Fresh, even lawns"
+     ],
+     [
+      "Mulch & rock",
+      "Clean beds"
+     ],
+     [
+      "Pavers",
+      "Patios & walkways"
+     ],
+     [
+      "Wesley Chapel",
+      "Serving now"
+     ]
+    ],
+    "sunTitle": [
+     "Mow",
+     "Edge",
+     "Grow"
+    ],
+    "benefits": [
+     {
+      "t": "Mowing that looks sharp every week",
+      "d": "Even cuts, crisp edges and clippings blown off your driveway and walks, so the whole lawn looks cared for."
+     },
+     {
+      "t": "Fresh mulch and clean beds",
+      "d": "Neat borders, fresh mulch or rock and weeds cleared out so the front of your home looks finished."
+     },
+     {
+      "t": "Quick quotes, no runaround",
+      "d": "Tell us what your yard needs and we get back to you fast with a clear price and a date."
+     }
+    ],
+    "stepsTitle": "How it works",
+    "stepsSub": "Simple, clear and planned around your schedule.",
+    "steps": [
+     {
+      "t": "Free quote",
+      "d": "Tell us about your yard and we call you back fast to talk through what you need."
+     },
+     {
+      "t": "Clear price",
+      "d": "You get the price up front. No pressure and no surprises."
+     },
+     {
+      "t": "We get to work",
+      "d": "We mow, lay sod, refresh beds or trim, then leave the yard clean."
+     }
+    ],
+    "baTitle": "Before and after.",
+    "baSub": "Example photos. Your finished yards will go here.",
+    "baTabs": [
+     "Lawn refresh"
+    ],
+    "galleryTitle": "The kind of yards we take on",
+    "cmpTitle": "Doing it yourself vs. calling Infinite Edges",
+    "cmpBad": "Doing it yourself",
+    "bad": [
+     "Weekends lost to mowing in the Florida heat",
+     "Patchy grass and weeds that keep coming back",
+     "Edges that never come out straight",
+     "Hauling mulch, rock and sod yourself",
+     "A yard that gets away from you in rainy season"
+    ],
+    "good": [
+     "Your weekends back",
+     "A thick, even lawn",
+     "Crisp edges every visit",
+     "We bring it in and clean up after",
+     "A regular schedule so the yard stays sharp"
+    ],
+    "svcTitle": "Lawn care and landscaping, done right",
+    "svcSub": "For {city} homes and businesses.",
+    "services": [
+     {
+      "slug": "lawn-care",
+      "name": "Lawn mowing & edging",
+      "d": "Even cuts and crisp edges on a weekly or every other week schedule, with clippings blown off hard surfaces.",
+      "long": "Even cuts and crisp edges on a weekly or every other week schedule, with clippings blown off your driveway and walks."
+     },
+     {
+      "slug": "sod-installation",
+      "name": "Sod installation",
+      "d": "Thin, patchy grass replaced with fresh sod laid tight for a full, even lawn.",
+      "long": "Thin, patchy grass cleared out and fresh sod laid tight so you get a full, even lawn."
+     },
+     {
+      "slug": "mulch-installation",
+      "name": "Mulch installation",
+      "d": "Fresh mulch spread at the right depth with clean borders that keep beds neat and weeds down.",
+      "long": "Fresh mulch spread at the right depth with clean borders that keep your beds neat and weeds down."
+     },
+     {
+      "slug": "rock-beds",
+      "name": "Rock & gravel beds",
+      "d": "Decorative rock and clean edging for low-maintenance beds that hold up in Florida weather.",
+      "long": "Decorative rock and clean edging for low-maintenance beds that hold up in Florida weather."
+     },
+     {
+      "slug": "pavers",
+      "name": "Pavers & hardscape",
+      "d": "Patios, walkways and borders in pavers, laid level and finished clean.",
+      "long": "Patios, walkways and borders in pavers, laid level and finished clean."
+     },
+     {
+      "slug": "weed-control",
+      "name": "Weed control",
+      "d": "Weeds cleared from lawns and beds and kept under control, so grass can fill in thick.",
+      "long": "Weeds cleared from lawns and beds and kept under control, so grass can fill in thick."
+     },
+     {
+      "slug": "hedge-trimming",
+      "name": "Hedge & shrub trimming",
+      "d": "Hedges and shrubs shaped and cleaned up so the front of your home looks sharp.",
+      "long": "Hedges and shrubs shaped and cleaned up so the front of your home looks sharp."
+     }
+    ],
+    "sticker": {
+     "top": "{city}, {state}",
+     "big": "Lawn care",
+     "band": "Local crew"
+    },
+    "reviews": [
+     {
+      "q": "They mow every week and the edges are perfect. Quick to answer when I called and the yard always looks great.",
+      "n": "Michelle R."
+     },
+     {
+      "q": "Our back lawn was patchy and full of weeds. They laid new sod and now it is thick and green. Fair price and no mess left behind.",
+      "n": "Dan & Kristin W."
+     },
+     {
+      "q": "New mulch and rock in the front beds and the house looks brand new. Easy to deal with and they showed up on time.",
+      "n": "Tony V."
+     }
+    ],
+    "faqs": [
+     {
+      "q": "What services do you offer?",
+      "a": "Lawn mowing and edging, weed control, sod installation, mulch and rock beds, pavers and hedge trimming. Tell us what your yard needs and we will take a look."
+     },
+     {
+      "q": "How does pricing work?",
+      "a": "After you send a request, you get a clear price based on the size of the yard and the work needed. No surprises."
+     },
+     {
+      "q": "Do you offer regular lawn care?",
+      "a": "Yes. Most customers choose weekly or every other week mowing, edging and trimming, so the yard always looks sharp."
+     },
+     {
+      "q": "Which areas do you serve?",
+      "a": "{city} and the nearby towns listed above. Call {phone} if you are not sure you are in range."
+     }
+    ],
+    "ctaTitle": "Get your free quote",
+    "ctaSub": "Tell us what your yard needs and we will call you back to set up a visit.",
+    "formAsk": "What does your yard need?",
+    "heroEyebrow": "Lawn care in {city}, {state}",
+    "heroTitle": [
+     "Sharp lawns,",
+     "clean edges."
+    ],
+    "projects": [
+     {
+      "t": "Fresh sod and clean edges",
+      "cat": "Sod & lawn · {city}"
+     },
+     {
+      "t": "New mulch and rock beds",
+      "cat": "Landscaping · {city}"
+     }
+    ],
+    "steps4": [
+     {
+      "t": "Free quote",
+      "d": "Tell us about your yard and we call you back fast."
+     },
+     {
+      "t": "Clear price",
+      "d": "You get the price up front. No pressure and no surprises."
+     },
+     {
+      "t": "We get to work",
+      "d": "We mow, lay sod, refresh beds or trim on the day we say."
+     },
+     {
+      "t": "Keep it sharp",
+      "d": "Weekly or every other week lawn care so the yard stays looking great."
+     }
+    ],
+    "ctaBandTitle": "Ready for a sharper yard?",
+    "ctaBandText": "Get a free quote for your {city} yard. Call {phone} or send a request below."
+   }
+  },
+  "settings": {
+   "niche": "landscaping",
+   "brandName": "Infinite Edges Landscaping",
+   "logoWord": "Infinite Edges",
+   "logoShowName": false,
+   "owner": "",
+   "tagline": "Wesley Chapel, FL",
+   "city": "Wesley Chapel",
+   "state": "FL",
+   "zip": "",
+   "address": "",
+   "phone": "(973) 396-6188",
+   "email": "",
+   "hours": "",
+   "yearsInBusiness": "",
+   "googleRating": "",
+   "googleReviewCount": "",
+   "areas": [
+    "Wesley Chapel",
+    "Land O' Lakes",
+    "Lutz",
+    "Zephyrhills",
+    "Dade City",
+    "Odessa",
+    "Trinity",
+    "New Tampa",
+    "Saint Leo",
+    "San Antonio"
+   ],
+   "colors": {
+    "primary": "#205F35",
+    "accent": "#B05A00",
+    "highlight": "#F6AB22",
+    "highlight2": "#86C043",
+    "accentHi": "#F6AB22",
+    "bright": "#F6AB22"
+   },
+   "logoUrl": "https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@95c3124db143546fe61a092e8778bc3f068c8321/infiniteedgeslandscaping/logo.webp",
+   "logoUrlDark": "",
+   "logoHeight": "76px",
+   "images": {
+    "hero": "https://images.unsplash.com/photo-1759355787174-044355f63c55?auto=format&fit=crop&q=70&w=1800",
+    "about": "https://images.unsplash.com/photo-1605117882932-f9e32b03fea9?auto=format&fit=crop&q=70&w=1000",
+    "benefit-0": "https://images.unsplash.com/photo-1630311853242-edd0c07766c0?auto=format&fit=crop&q=70&w=900",
+    "benefit-1": "https://images.unsplash.com/photo-1721035769141-b3eb77e5cc21?auto=format&fit=crop&q=70&w=900",
+    "benefit-2": "https://images.unsplash.com/photo-1724556295135-ff92b9aa0a55?auto=format&fit=crop&q=70&w=900",
+    "service-lawn-care": "https://images.unsplash.com/photo-1596552254354-3ba557926c98?auto=format&fit=crop&q=70&w=900",
+    "service-sod-installation": "https://images.unsplash.com/photo-1756428785435-c3a6b74147d7?auto=format&fit=crop&q=70&w=900",
+    "service-mulch-installation": "https://images.unsplash.com/photo-1649043601834-21dbcc89474b?auto=format&fit=crop&q=70&w=900",
+    "service-rock-beds": "https://images.unsplash.com/photo-1712101547105-196b4147c20b?auto=format&fit=crop&q=70&w=900",
+    "service-pavers": "https://images.unsplash.com/photo-1780838446281-9394772d07a8?auto=format&fit=crop&q=70&w=900",
+    "service-weed-control": "https://images.unsplash.com/photo-1692846103303-32b5834e75e9?auto=format&fit=crop&q=70&w=1100",
+    "service-hedge-trimming": "https://images.unsplash.com/photo-1788610830488-1343095c571c?auto=format&fit=crop&q=70&w=1100",
+    "before-0": "https://images.unsplash.com/photo-1692846103303-32b5834e75e9?auto=format&fit=crop&q=70&w=1400",
+    "after-0": "https://images.unsplash.com/photo-1756428785435-c3a6b74147d7?auto=format&fit=crop&q=70&w=1400"
+   },
+   "credits": [
+    {
+     "n": "ubeyonroad",
+     "u": "ubeyonroad"
+    },
+    {
+     "n": "Jared Muller",
+     "u": "fanofthe5"
+    },
+    {
+     "n": "Adlan",
+     "u": "adlan7000"
+    },
+    {
+     "n": "marke",
+     "u": "sabinajeinku"
+    },
+    {
+     "n": "Jane Thomson",
+     "u": "janethomson"
+    },
+    {
+     "n": "Richard Catabay",
+     "u": "illest_shinobi"
+    },
+    {
+     "n": "Sebastian Schuster",
+     "u": "sschusterphotoart"
+    },
+    {
+     "n": "Sean Foster",
+     "u": "fosterious"
+    },
+    {
+     "n": "Rebecca R",
+     "u": "rainporches"
+    },
+    {
+     "n": "Sergej *****",
+     "u": "skstrannik"
+    },
+    {
+     "n": "Ted Balmer",
+     "u": "midkiffaries"
+    },
+    {
+     "n": "Mustafa Turhan",
+     "u": "mustaphaturhan"
+    }
+   ],
+   "showTemplatePanel": false,
+   "stateName": "Florida"
+  },
+  "about": {
+   "title": "Two friends, one goal: your best yard",
+   "sub": "{brand} started with two friends who wanted to build something of their own. We keep lawns and landscapes sharp across {city} with careful work, fair prices and a clean finish.",
+   "points": [
+    "Quick answers and clear prices, with no runaround.",
+    "The same friendly crew who does the work talks to you.",
+    "Serving {city}, Land O' Lakes, Lutz, Zephyrhills and nearby towns."
+   ]
+  }
+ },
+ "design": "lift"
+}

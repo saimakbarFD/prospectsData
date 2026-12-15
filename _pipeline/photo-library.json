@@ -2084,7 +2084,8 @@
     "lawn care service-hedge-trimming"
    ],
    "demos": [
-    "montelawncare"
+    "montelawncare",
+    "infiniteedgeslandscaping"
    ],
    "desc": "gardener on a ladder trimming a tall hedge",
    "photographer": "Mustafa Turhan"
@@ -3273,7 +3274,8 @@
    ],
    "demos": [
     "thelawnbarber",
-    "sanchezlawncaremaintenance"
+    "sanchezlawncaremaintenance",
+    "infiniteedgeslandscaping"
    ]
   },
   {
@@ -5323,7 +5325,8 @@
     "lawn care service: gardener weeding around ornamental grasses in a front yard"
    ],
    "demos": [
-    "sanchezlawncaremaintenance"
+    "sanchezlawncaremaintenance",
+    "infiniteedgeslandscaping"
    ],
    "desc": "gardener weeding around ornamental grasses in a front yard",
    "photographer": "Jane Thomson"
@@ -5477,7 +5480,8 @@
     "Landscaping svc-beds"
    ],
    "demos": [
-    "lonesky-concept"
+    "lonesky-concept",
+    "infiniteedgeslandscaping"
    ],
    "desc": "Rock bed with palms and tropical plants before stucco building",
    "photographer": "Rebecca R|rainporches"
@@ -5536,6 +5540,94 @@
    ],
    "desc": "Coconut palms reflected in calm water",
    "photographer": "Dan Freeman|danfreemanphoto"
+  },
+  {
+   "id": "photo-1759355787174-044355f63c55",
+   "topics": [
+    "Landscaping hero"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "hero: white stucco house with red tile roof and fresh green lawn",
+   "photographer": "ubeyonroad"
+  },
+  {
+   "id": "photo-1630311853242-edd0c07766c0",
+   "topics": [
+    "Landscaping lawn care"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "lawn care: aerial view of rider mowing striped green lawn",
+   "photographer": "Adlan"
+  },
+  {
+   "id": "photo-1721035769141-b3eb77e5cc21",
+   "topics": [
+    "Landscaping landscaping"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "landscaping: flower bed in a yard",
+   "photographer": "marke"
+  },
+  {
+   "id": "photo-1596552254354-3ba557926c98",
+   "topics": [
+    "Landscaping lawn care"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "lawn care: black and red ride-on mower on grass",
+   "photographer": "Richard Catabay"
+  },
+  {
+   "id": "photo-1756428785435-c3a6b74147d7",
+   "topics": [
+    "Landscaping sod"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "sod: close-up of fresh sod pieces laid out in a lawn",
+   "photographer": "Sebastian Schuster"
+  },
+  {
+   "id": "photo-1649043601834-21dbcc89474b",
+   "topics": [
+    "Landscaping mulch"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "mulch: pile of fresh wood chip mulch",
+   "photographer": "Sean Foster"
+  },
+  {
+   "id": "photo-1780838446281-9394772d07a8",
+   "topics": [
+    "Landscaping pavers"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "pavers: circular paved patio with low stone wall",
+   "photographer": "Sergej"
+  },
+  {
+   "id": "photo-1692846103303-32b5834e75e9",
+   "topics": [
+    "Landscaping weed control"
+   ],
+   "demos": [
+    "infiniteedgeslandscaping"
+   ],
+   "desc": "weed control: dandelions in a lawn close-up",
+   "photographer": "Ted Balmer"
   }
  ],
  "examplePairs": [
