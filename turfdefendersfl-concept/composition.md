@@ -2,7 +2,7 @@
 
 Shape: home-services-contractor. Primary task: call or free estimate (planned recurring service, form and phone side by side).
 Wedge: Family owned and pet friendly, 40+ years, plans built around the yard (from the truck wrap and the reviews). Price clarity as a secondary block (reviews praise price).
-Hero layout: sky-to-grass field, headline left, tall 9:16 crew reel (click to play, no autoplay) in a thick ink frame right, overlapping "Pet friendly" sticker and "Family owned" ribbon, a ladybug that walks the grass line under the hero.
+Hero layout: sky-to-grass field, headline left, tall 9:16 crew reel (muted autoplay loop with a sound toggle) in a thick ink frame right, overlapping "Pet friendly" sticker and "Family owned" ribbon, a ladybug that walks the grass line under the hero.
 
 ## Sections in order
 1. Sticky header: logo, nav, phone, Free estimate. Phone sticky bar on mobile.

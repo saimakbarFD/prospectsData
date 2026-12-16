@@ -68,10 +68,8 @@ section{padding:80px 0}
 .reel-w{position:relative;width:min(336px,100%);margin-inline:auto}
 .reel{position:relative;aspect-ratio:9/16;border:6px solid var(--ink);border-radius:30px;overflow:hidden;background:#000;box-shadow:0 30px 50px -26px rgba(12,26,18,.55)}
 .reel img,.reel video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:12px;padding-bottom:26px;border:0;cursor:pointer;color:#fff;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.72));font:800 15px var(--bf);letter-spacing:.06em;text-transform:uppercase}
-.pc{width:78px;height:78px;border-radius:50%;background:var(--red);display:grid;place-items:center;border:4px solid #fff;transition:transform .2s}
-.play:hover .pc{transform:scale(1.08)}
-.pc svg{width:30px;height:30px;fill:#fff;margin-left:4px}
+.snd{position:absolute;right:12px;bottom:12px;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 12px;border:2px solid #fff;border-radius:999px;background:rgba(12,26,18,.72);color:#fff;font:800 14px var(--bf);cursor:pointer;backdrop-filter:blur(4px)}
+.snd:hover{background:var(--red)}.snd svg{width:22px;height:22px;fill:#fff}.snd .w{display:none}.snd[aria-pressed=true] .w{display:block}.snd[aria-pressed=true] .x{display:none}
 .stk{position:absolute;left:-30px;top:34px;z-index:3;width:108px;height:108px;border-radius:50%;background:var(--red);color:#fff;border:4px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;font:900 20px/1 var(--hf);text-transform:uppercase;transform:rotate(-10deg);box-shadow:0 10px 22px rgba(0,0,0,.28)}
 .stk .ico{font-size:26px}
 .rib{position:absolute;right:-20px;bottom:92px;z-index:3;background:var(--ink);color:#fff;font:800 14px var(--bf);text-transform:uppercase;letter-spacing:.08em;padding:11px 24px 11px 18px;clip-path:polygon(0 0,100% 0,calc(100% - 12px) 50%,100% 100%,0 100%)}
@@ -290,9 +288,8 @@ form .btn{grid-column:1/-1;margin-top:4px}
   <div class="reel-w">
    <div class="stk"><svg class="ico"><use href="#i-paw"/></svg>Pet<br>friendly</div>
    <div class="reel">
-    <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@5b52d59564d5a749d38f85c22e01c67c3af2f975/turfdefendersfl-concept/reel-poster.webp" alt="Turf Defenders FL truck with the family owned business wrap" width="540" height="960">
-    <video id="reelv" playsinline controls preload="none" hidden data-src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@5b52d59564d5a749d38f85c22e01c67c3af2f975/turfdefendersfl-concept/reel.mp4"></video>
-    <button class="play" id="play" type="button" aria-label="Play video: meet the Turf Defenders FL crew"><span class="pc"><svg viewBox="0 0 24 24"><path d="M6 3.500v17l15-8.500z"/></svg></span>Meet the crew &middot; 0:29</button>
+    <video id="reelv" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@5b52d59564d5a749d38f85c22e01c67c3af2f975/turfdefendersfl-concept/reel.mp4" poster="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@5b52d59564d5a749d38f85c22e01c67c3af2f975/turfdefendersfl-concept/reel-poster.webp" autoplay muted loop playsinline preload="auto" aria-label="Turf Defenders FL crew treating lawns"></video>
+    <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Turn sound on"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="w" d="M16 8.500a5 5 0 0 1 0 7M18.500 6a8.500 8.500 0 0 1 0 12" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path class="x" d="m16 9 5 6m0-6-5 6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg><span>Sound off</span></button>
    </div>
   </div>
  </div>
@@ -475,9 +472,12 @@ form .btn{grid-column:1/-1;margin-top:4px}
 var $=function(s,r){return(r||document).querySelector(s)};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-var pb=$('#play'),v=$('#reelv');
-pb.addEventListener('click',function(){v.src=v.dataset.src;v.hidden=false;pb.hidden=true;var p=v.play();if(p&&p.catch)p.catch(function(){})});
-v.addEventListener('ended',function(){v.hidden=true;v.removeAttribute('src');v.load();pb.hidden=false});
+var v=$('#reelv'),sb=$('#snd');
+function lbl(){var on=!v.muted;sb.setAttribute('aria-pressed',on);sb.setAttribute('aria-label',on?'Turn sound off':'Turn sound on');sb.lastChild.textContent=on?'Sound on':'Sound off'}
+sb.addEventListener('click',function(){v.muted=!v.muted;if(v.paused){var q=v.play();if(q&&q.catch)q.catch(function(){})}lbl()});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.autoplay=false;v.pause();v.controls=true;sb.hidden=true}
+else{var pp=v.play();if(pp&&pp.catch)pp.catch(function(){v.controls=true;sb.hidden=true});
+ new IntersectionObserver(function(es){es.forEach(function(e){if(!v.controls){if(e.isIntersecting){var q=v.play();if(q&&q.catch)q.catch(function(){})}else v.pause()}})},{threshold:.25}).observe(v)}
 var rail=$('#rail');
 function step(d){rail.scrollBy({left:d*(rail.firstElementChild.offsetWidth+18),behavior:'smooth'})}
 $('#prev').addEventListener('click',function(){step(-1)});$('#next').addEventListener('click',function(){step(1)});
