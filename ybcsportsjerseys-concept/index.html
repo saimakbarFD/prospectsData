@@ -49,6 +49,9 @@ h1,h2,h3{font-family:var(--hd);text-transform:uppercase;line-height:.95;letter-s
 .nav button{background:none;border:0;color:#E6E6EC;font:700 17px var(--hd);letter-spacing:.06em;text-transform:uppercase;padding:0 14px;min-height:44px;cursor:pointer;white-space:nowrap;border-bottom:3px solid transparent}
 .nav button:hover{color:var(--gold);border-bottom-color:var(--gold)}
 .nav .hot{color:var(--gold2)}
+.lang{display:flex;border:2px solid var(--gold);border-radius:var(--r);overflow:hidden}
+.lang button{min-width:44px;min-height:42px;background:transparent;color:#fff;border:0;font:700 16px var(--hd);letter-spacing:.06em;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
 /* hero */
 .hero{position:relative;background:var(--ink) url(https://images.unsplash.com/photo-1679391029864-d46f366a456b?auto=format&fit=crop&q=70&w=1800) center/cover;color:#fff;overflow:hidden;isolation:isolate}
 .hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,10,.97) 0%,rgba(7,7,10,.9) 52%,rgba(7,7,10,.74) 100%);z-index:-1}
@@ -58,7 +61,7 @@ h1,h2,h3{font-family:var(--hd);text-transform:uppercase;line-height:.95;letter-s
 .hero h1{font-size:clamp(40px,5.3vw,68px);font-style:italic;font-weight:800;margin:8px 0 10px}
 .hero h1 em{color:var(--gold);font-style:inherit}
 .hero p.lead{color:#D4D4DB;max-width:50ch;margin-bottom:16px}
-.finder{display:grid;grid-template-columns:.8fr 1.3fr .8fr auto;gap:0;background:#fff;border-top:4px solid var(--gold);border-radius:var(--r);overflow:hidden;color:var(--ink)}
+.finder{display:grid;grid-template-columns:.8fr 1.4fr .8fr auto;gap:0;background:#fff;border-top:4px solid var(--gold);border-radius:var(--r);overflow:hidden;color:var(--ink)}
 .finder label{display:flex;flex-direction:column;padding:7px 12px 4px;border-right:1px solid var(--line);font:700 12px var(--hd);letter-spacing:.12em;text-transform:uppercase;color:var(--mut);min-width:0}
 .finder select,.finder input{border:0;background:none;min-height:34px;font:500 16px var(--bd);color:var(--ink);width:100%;outline-offset:0}
 .finder .btn{border-radius:0;border:0;box-shadow:none;min-height:56px;font-size:20px;padding:0 26px}
@@ -275,6 +278,7 @@ footer img{height:64px;width:auto;margin-bottom:10px}
 .top .wrap{gap:10px}
 .srch{order:5;flex-basis:100%}
 .ph-l{display:none}
+.lang button{min-width:38px}
 .brand{font-size:22px;flex:1}.brand img{height:50px}
 .dgrid{grid-template-columns:1fr}
 .tk{grid-template-columns:112px 1fr}.tk:before,.tk:after{left:104px}
@@ -301,6 +305,7 @@ form.f{grid-template-columns:1fr}
     <a class="brand" href="#top" aria-label="YBC Sports Jerseys home"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@4d29c228aed8dc26bc81da818bdb5139d20beadb/ybcsportsjerseys-concept/img/logo.webp" width="63" height="58" alt="YBC Sports Jerseys logo"><span><b>YBC</b> Sports Jerseys</span></a>
     <form class="srch" id="hf" role="search"><input id="hq" type="search" placeholder="Search team, player or training set" aria-label="Search the shop"><button aria-label="Search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg></button></form>
     <a class="ph-l" href="tel:+13053006646"><small>Call or text</small>(305) 300-6646</a>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
     <button class="cartb" id="cartBtn" aria-label="Open cart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 4h3l2.4 11h10l2-8H7"/><circle cx="10" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></svg><i id="cc">0</i></button>
   </div>
 </header>
@@ -616,8 +621,9 @@ function match(p){
   if(S.pr==="a"&&!(p.pr<42))return false;
   if(S.pr==="b"&&!(p.pr>=42&&p.pr<50))return false;
   if(S.pr==="c"&&!(p.pr>=50))return false;
-  if(S.q){var t=(p.n+" "+p.cl+" "+(p.bk||"")+" "+TYN[p.ty]+" "+p.sp).toLowerCase();
-    if(!S.q.toLowerCase().split(/\s+/).every(function(w){return t.indexOf(w)>-1}))return false}
+  if(S.q){var sx=function(x){return x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()},tx=window.YBCtr||function(x){return x};
+    var t=sx(p.n+" "+p.cl+" "+(p.bk||"")+" "+TYN[p.ty]+" "+p.sp+" "+tx(p.n)+" "+tx(TYN[p.ty])+" "+tx(SPN[p.sp]));
+    if(!sx(S.q).split(/\s+/).every(function(w){return t.indexOf(w)>-1}))return false}
   return true;
 }
 function render(){
@@ -738,6 +744,157 @@ if("IntersectionObserver" in window){
   $$(".sec .sh,.trust .tc,.st,.rvc,.proof .wrap>*").forEach(function(el){el.classList.add("rv");io.observe(el)});
   setTimeout(function(){$$(".rv:not(.in)").forEach(function(el){el.classList.add("in")})},4500);
 }
+})();
+</script>
+<script>
+(function(){
+var ES={
+"Example offer: training sets with shirt and shorts together":"Oferta de ejemplo: conjuntos de entrenamiento con camiseta y pantalón corto",
+"Front and back views on every card that has them":"Vista frontal y trasera en cada tarjeta que las tiene",
+"Soccer, basketball, baseball, football and hockey":"Fútbol, baloncesto, béisbol, fútbol americano y hockey",
+"Call or text (305) 300-6646":"Llama o escribe al (305) 300-6646",
+"Prices on this page are examples":"Los precios de esta página son ejemplos",
+"Store notes":"Avisos de la tienda","YBC Sports Jerseys home":"Inicio de YBC Sports Jerseys","YBC Sports Jerseys logo":"Logo de YBC Sports Jerseys",
+"Search team, player or training set":"Busca equipo, jugador o conjunto","Search the shop":"Buscar en la tienda","Search":"Buscar",
+"Call or text":"Llama o escribe","Open cart":"Abrir carrito","Language":"Idioma","Shop by sport":"Compra por deporte",
+"All":"Todo","Soccer":"Fútbol","Basketball":"Baloncesto","Baseball":"Béisbol","Football":"Fútbol americano","Hockey":"Hockey",
+"Training sets":"Conjuntos de entrenamiento","Kids kits":"Equipaciones infantiles","Deals":"Ofertas",
+"Jerseys for 5 sports":"Camisetas para 5 deportes","Your team's jersey,":"La camiseta de tu equipo,","front and back.":"por delante y por detrás.",
+"Look at the front and the back, then pick your size. Jerseys, training sets and kids kits for the teams you cheer for.":"Mira el frente y la espalda, y luego elige tu talla. Camisetas, conjuntos de entrenamiento y equipaciones infantiles de los equipos que animas.",
+"Sport":"Deporte","Team or player":"Equipo o jugador","Type":"Tipo","All sports":"Todos","All types":"Todos","Jerseys":"Camisetas","Find jerseys":"Buscar camisetas",
+"Bayern Munich":"Bayern Múnich","Philadelphia":"Filadelfia",
+"styles here /":"estilos aquí /","sports /":"deportes /","product photos":"fotos de productos","Featured jerseys":"Camisetas destacadas",
+"Tap a tile to filter the catalog.":"Toca un mosaico para filtrar el catálogo.","Ask us":"Pregúntanos","Example offers":"Ofertas de ejemplo",
+"Matchday deals":"Ofertas del día de partido","Example offers and prices for this concept.":"Ofertas y precios de ejemplo para este concepto.",
+"Front and back":"Frente y espalda","Flip a card to see both sides.":"Voltea una tarjeta para ver ambos lados.",
+"Names and numbers":"Nombres y números","Many styles pictured with print on the back.":"Muchos estilos con la impresión de la espalda.",
+"Adult and kids":"Adultos y niños","Jerseys, training sets and kids kits.":"Camisetas, conjuntos de entrenamiento y equipaciones infantiles.",
+"5 sports":"5 deportes","Soccer, basketball, baseball, football, hockey.":"Fútbol, baloncesto, béisbol, fútbol americano, hockey.",
+"New in: soccer jerseys":"Novedades: camisetas de fútbol","Back view: name and number":"Vista trasera: nombre y número",
+"Scroll left":"Desplazar a la izquierda","Scroll right":"Desplazar a la derecha",
+"Basketball / Baseball / Football / Hockey":"Baloncesto / Béisbol / Fútbol americano / Hockey","NBA, MLB, NFL and NHL too.":"También NBA, MLB, NFL y NHL.",
+"Looking for a basketball, baseball, football or hockey jersey? Call or text and ask for your team and size.":"¿Buscas una camiseta de baloncesto, béisbol, fútbol americano u hockey? Llama o escribe y pide tu equipo y tu talla.",
+"Call (305) 300-6646":"Llamar al (305) 300-6646","Text us":"Escríbenos",
+"Baseball jersey":"Camiseta de béisbol","Hockey jersey":"Camiseta de hockey","Football jersey":"Camiseta de fútbol americano",
+"Shop all":"Ver todo","Filters":"Filtros","Club":"Club","Example price":"Precio de ejemplo","Any price":"Cualquier precio",
+"Under $42":"Menos de $42","$42 to $50":"De $42 a $50","$50 and up":"$50 o más","On sale":"En oferta","Reset filters":"Borrar filtros",
+"Sort":"Ordenar","Featured":"Destacados","Price, low to high":"Precio: de menor a mayor","Price, high to low":"Precio: de mayor a menor","Name":"Nombre",
+"Shop by club":"Compra por club",
+"See before you buy":"Mira antes de comprar","Front and back, side by side.":"Frente y espalda, lado a lado.",
+"Where a style has both photos, you can flip between them on the card or in the quick view. The back shows the print, the front shows the crest and sponsor.":"Cuando un estilo tiene las dos fotos, puedes alternar entre ellas en la tarjeta o en la vista rápida. La espalda muestra la impresión y el frente muestra el escudo y el patrocinador.",
+"Open this jersey":"Abrir esta camiseta","Front":"Frente","Back":"Espalda",
+"What fans say":"Lo que dicen los aficionados","Example reviews for this concept.":"Reseñas de ejemplo para este concepto.","Example review":"Reseña de ejemplo",
+"I could see the back with the name and number before I picked a size. No guessing.":"Pude ver la espalda con el nombre y el número antes de elegir la talla. Sin adivinar.",
+"Found a training set for my son's team in two taps. Shirt and shorts were both in the photo.":"Encontré un conjunto de entrenamiento para el equipo de mi hijo en dos toques. La camiseta y el pantalón corto salían en la foto.",
+"The filters made it easy to find my club, and someone picked up when I called about sizing.":"Los filtros me ayudaron a encontrar mi club, y alguien contestó cuando llamé para preguntar por las tallas.",
+"A.R., soccer fan":"A.R., aficionado al fútbol","D.M., parent":"D.M., padre de familia","S.T., Barcelona fan":"S.T., fan del Barcelona",
+"How to order":"Cómo pedir","Find your jersey":"Encuentra tu camiseta",
+"Search, tap a sport tile or use the filters. Flip the card to see the back.":"Busca, toca un deporte o usa los filtros. Voltea la tarjeta para ver la espalda.",
+"Pick your size":"Elige tu talla","Open the quick view, choose a size and add it to your cart.":"Abre la vista rápida, elige una talla y agrégala al carrito.",
+"Send your order":"Envía tu pedido","Send the cart to YBC, or call or text":"Envía el carrito a YBC, o llama o escribe al","and say what you want.":"y di lo que quieres.",
+"Questions":"Preguntas frecuentes",
+"Can I see the back of a jersey?":"¿Puedo ver la espalda de una camiseta?",
+"Many listings have both a front and a back photo. Hover a card on a computer, or open it on your phone, and flip between them.":"Muchos productos tienen foto del frente y de la espalda. Pasa el cursor sobre la tarjeta en la computadora, o ábrela en tu teléfono, y alterna entre ellas.",
+"Do you have kids sizes?":"¿Tienen tallas para niños?",
+"Kids kits are in the catalog, like the Inter Miami set. Call or text and ask for the size you need.":"Hay equipaciones infantiles en el catálogo, como la del Inter Miami. Llama o escribe y pide la talla que necesitas.",
+"Can I get a name and number?":"¿Puedo pedir nombre y número?",
+"Several styles are shown with a player name and number on the back. Ask YBC about the version you want.":"Varios estilos se muestran con nombre y número de jugador en la espalda. Pregunta a YBC por la versión que quieres.",
+"How do I order?":"¿Cómo hago mi pedido?",
+"Add items to your cart and send the order, or call or text (305) 300-6646.":"Agrega productos al carrito y envía el pedido, o llama o escribe al (305) 300-6646.",
+"What about shipping and returns?":"¿Y los envíos y las devoluciones?",
+"Ask YBC for the current shipping and return details by phone or text before you order.":"Pide a YBC los detalles actuales de envío y devolución por teléfono o mensaje antes de pedir.",
+"Ask about a jersey":"Pregunta por una camiseta","Tell us your team and size.":"Dinos tu equipo y tu talla.",
+"Not sure which style you want, or need something that is not on this page? Send a note or call.":"¿No sabes qué estilo quieres, o necesitas algo que no está en esta página? Envía un mensaje o llama.",
+"Call or text YBC Sports Jerseys.":"Llama o escribe a YBC Sports Jerseys.","Phone or email":"Teléfono o correo",
+"Team, size, name and number":"Equipo, talla, nombre y número","Example: Real Madrid teal kit, size L":"Ejemplo: Real Madrid, equipación turquesa, talla L",
+"Send":"Enviar","Training set":"Conjunto de entrenamiento","Kids kit":"Equipación infantil","Jersey":"Camiseta",
+"Thanks! In your finished site this goes straight to YBC's phone and email.":"¡Gracias! En tu sitio terminado, esto llega directo al teléfono y al correo de YBC.",
+"Please add your name and a phone number or email.":"Agrega tu nombre y un teléfono o correo.",
+"Soccer, basketball, baseball, football and hockey jerseys, training sets and kids kits.":"Camisetas de fútbol, baloncesto, béisbol, fútbol americano y hockey, conjuntos de entrenamiento y equipaciones infantiles.",
+"Clubs":"Clubes","Sports":"Deportes","Shop":"Tienda","Help":"Ayuda","Info":"Información","All styles":"Todos los estilos","Contact":"Contacto","Call":"Llamar","Text":"Escribir","Reviews":"Reseñas",
+"© YBC Sports Jerseys. Prices, offers and reviews on this page are examples.":"© YBC Sports Jerseys. Los precios, ofertas y reseñas de esta página son ejemplos.","Photo credits":"Créditos de fotos",
+"Cart":"Carrito","Your cart":"Tu carrito","Close cart":"Cerrar carrito","Close":"Cerrar","Subtotal":"Subtotal",
+"Example prices. Shipping and tax are added by YBC before you pay.":"Precios de ejemplo. YBC agrega el envío y los impuestos antes de que pagues.",
+"Send order to YBC":"Enviar pedido a YBC",
+"This is a concept page. In the finished store this sends your cart to YBC by email and phone. Nothing is charged here.":"Esta es una página de concepto. En la tienda terminada, esto envía tu carrito a YBC por correo y teléfono. Aquí no se cobra nada.",
+"Your cart is empty. Pick a jersey and a size to start.":"Tu carrito está vacío. Elige una camiseta y una talla para empezar.","Fewer":"Menos","More":"Más",
+"Front + back":"Frente + espalda","Back view":"Vista trasera","Shirt + shorts":"Camiseta + pantalón corto","Choose size":"Elegir talla",
+"Shirt and shorts, example price":"Camiseta y pantalón corto, precio de ejemplo","Quick view":"Vista rápida","Size":"Talla","Add to cart":"Agregar al carrito",
+"Pick a size first.":"Primero elige una talla.",
+"Prices and sizes here are examples. YBC confirms the final details when you order.":"Los precios y tallas aquí son ejemplos. YBC confirma los detalles finales cuando haces tu pedido.",
+"No styles match those filters":"Ningún estilo coincide con esos filtros","Call or text YBC at":"Llama o escribe a YBC al","and ask for your team and size.":"y pide tu equipo y tu talla.",
+"Real Madrid Teal Kit":"Real Madrid, equipación turquesa","Real Madrid Pink Kit":"Real Madrid, equipación rosa","Barcelona Home Kit":"Barcelona, equipación local",
+"Bayern Munich Red Kit":"Bayern Múnich, equipación roja","Bayern Munich White Kit":"Bayern Múnich, equipación blanca",
+"Manchester City Black and Gold Kit":"Manchester City, equipación negra y dorada","Bayern Munich Floral Print Kit":"Bayern Múnich, equipación con estampado floral",
+"Inter Miami White Kids Kit":"Inter Miami, equipación infantil blanca",
+"Real Madrid Teal Kit, Name and Number":"Real Madrid, equipación turquesa, nombre y número","Real Madrid Navy Kit, Name and Number":"Real Madrid, equipación azul marino, nombre y número",
+"Real Madrid White Kit, Name and Number":"Real Madrid, equipación blanca, nombre y número","Barcelona Purple Kit, Name and Number":"Barcelona, equipación morada, nombre y número",
+"Philadelphia Basketball Jersey":"Camiseta de baloncesto de Filadelfia","Bayern Munich red kit":"Bayern Múnich, equipación roja",
+"Real Madrid White Training Set":"Real Madrid, conjunto de entrenamiento blanco","Real Madrid Black Training Set":"Real Madrid, conjunto de entrenamiento negro",
+"Real Madrid Pink Training Set":"Real Madrid, conjunto de entrenamiento rosa","Barcelona Purple Training Set":"Barcelona, conjunto de entrenamiento morado",
+"Real Madrid Black Vest Set":"Real Madrid, conjunto sin mangas negro","Real Madrid Cream and Pink Vest Set":"Real Madrid, conjunto sin mangas crema y rosa",
+"Real Madrid Teal Vest Set":"Real Madrid, conjunto sin mangas turquesa"
+};
+var RX=[
+[/^Quick view: (.+)$/,function(m){return "Vista rápida: "+tr(m[1])}],
+[/^(.+), (front|back) view$/,function(m){return tr(m[1])+", vista "+(m[2]==="front"?"frontal":"trasera")}],
+[/^(.+), (front|back)$/,function(m){return tr(m[1])+", vista "+(m[2]==="front"?"frontal":"trasera")}],
+[/^(.+) \/ (Jersey|Training set|Kids kit)$/,function(m){return tr(m[1])+" / "+tr(m[2])}],
+[/^Back: (.+)$/,function(m){return "Dorsal: "+m[1]}],
+[/^Back print shown: (.+)$/,function(m){return "Dorsal en la foto: "+m[1]}],
+[/^Save \$([\d.]+)$/,function(m){return "Ahorra $"+m[1]}],
+[/^Size ([A-Z]+)$/,function(m){return "Talla "+m[1]}],
+[/^(\d+) of (\d+) styles$/,function(m){return m[1]+" de "+m[2]+" estilos"}],
+[/^(\d+) styles? shown$/,function(m){return m[1]+(m[1]==="1"?" estilo mostrado":" estilos mostrados")}],
+[/^(\d+) styles?$/,function(m){return m[1]+(m[1]==="1"?" estilo":" estilos")}],
+[/^(\d+) sets?$/,function(m){return m[1]+(m[1]==="1"?" conjunto":" conjuntos")}],
+[/^(\d+) kits?$/,function(m){return m[1]+(m[1]==="1"?" equipación":" equipaciones")}],
+[/^(Soccer|Basketball|Baseball|Football|Hockey) styles are not photographed here yet$/,function(m){return "Los estilos de "+tr(m[1]).toLowerCase()+" aún no están fotografiados aquí"}],
+[/^(.+) on Unsplash$/,function(m){return m[1]+" en Unsplash"}]
+];
+function norm(s){return s.replace(/\s+/g," ").trim()}
+function look(s){var k=norm(s);if(!k)return null;if(Object.prototype.hasOwnProperty.call(ES,k))return ES[k];for(var i=0;i<RX.length;i++){var m=k.match(RX[i][0]);if(m)return RX[i][1](m)}return null}
+function tr(s){var t=look(s);return t===null?norm(s):t}
+window.YBCtr=tr;
+var AT=["placeholder","aria-label","alt"],lang="en";
+function doNode(n,es){
+  if(n.nodeType===3){
+    var p=n.parentNode;if(!p||/^(SCRIPT|STYLE)$/.test(p.nodeName))return;
+    if(n.__en===undefined)n.__en=n.nodeValue;
+    var v=n.__en;
+    if(es){var t=look(v);if(t!==null)v=v.match(/^\s*/)[0]+t+v.match(/\s*$/)[0]}
+    if(n.nodeValue!==v)n.nodeValue=v;
+  }else if(n.nodeType===1){
+    if(/^(SCRIPT|STYLE)$/.test(n.nodeName))return;
+    AT.forEach(function(a){
+      if(!n.hasAttribute(a))return;
+      n.__at=n.__at||{};if(n.__at[a]===undefined)n.__at[a]=n.getAttribute(a);
+      var v=n.__at[a];if(es){var t=look(v);if(t!==null)v=t}
+      if(n.getAttribute(a)!==v)n.setAttribute(a,v);
+    });
+    for(var c=n.firstChild;c;c=c.nextSibling)doNode(c,es);
+  }
+}
+var md=document.querySelector('meta[name=description]'),T0=document.title,M0=md?md.getAttribute("content"):"";
+var T1="YBC Sports Jerseys | Camisetas de fútbol, baloncesto y más",M1="YBC Sports Jerseys: camisetas de fútbol, baloncesto, béisbol, fútbol americano y hockey, conjuntos de entrenamiento y equipaciones infantiles. Mira el frente y la espalda y elige tu talla. Llama o escribe al (305) 300-6646.";
+function setLang(l,save){
+  lang=l;document.documentElement.lang=l;
+  doNode(document.body,l==="es");
+  document.title=l==="es"?T1:T0;if(md)md.setAttribute("content",l==="es"?M1:M0);
+  Array.prototype.forEach.call(document.querySelectorAll("[data-lang]"),function(b){b.setAttribute("aria-pressed",String(b.getAttribute("data-lang")===l))});
+  if(save){try{localStorage.setItem("ybc-lang",l)}catch(e){}}
+}
+function init(){
+  var q=(location.search.match(/[?&]lang=(en|es)/)||[])[1];if(q)return q;
+  try{var s=localStorage.getItem("ybc-lang");if(s==="en"||s==="es")return s}catch(e){}
+  return /^es/i.test(navigator.language||"")?"es":"en";
+}
+new MutationObserver(function(ms){
+  if(lang!=="es")return;
+  ms.forEach(function(m){Array.prototype.forEach.call(m.addedNodes,function(n){doNode(n,true)})});
+}).observe(document.body,{childList:true,subtree:true});
+document.addEventListener("click",function(e){var b=e.target.closest("[data-lang]");if(b)setLang(b.getAttribute("data-lang"),true)});
+setLang(init(),false);
 })();
 </script>
 <script async src="https://crm.lumeapixel.com/demo.js"></script>
