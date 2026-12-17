@@ -2,7 +2,7 @@
 
 Shape: ecommerce-catalog (online sports jersey shop, no address or city claimed).
 Primary task: find a jersey. Header search plus a hero "finder" (sport, club or player text, type) that filters the catalog below.
-Wedge: honest photos. Every item shows the real front and back photo (hover or tap to flip). Bad or censored photos were left out; no claims about authenticity, licensing, shipping or returns.
+Wedge: front and back views. Cards that have both photos flip between them (hover or tap); cards with one photo say so ("Back view"). Low quality or censored photos were left out. No claims about authenticity, licensing, stock, shipping or returns; prices, offers and reviews are labeled as examples.
 Hero layout: matchday board on near-black. Stadium photo under a heavy scrim, giant outlined jersey number behind, headline and finder left, three tilted product photo cards right (flip to back on hover). Compact so the category band and deals are above the fold at 1280x800.
 
 ## Sections in order
