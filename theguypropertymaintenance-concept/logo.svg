@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+<defs><clipPath id="c"><circle cx="200" cy="200" r="186"/></clipPath></defs>
+<circle cx="200" cy="200" r="190" fill="#FBF3CF" stroke="#1B2012" stroke-width="10"/>
+<g clip-path="url(#c)" stroke="#1B2012" stroke-linejoin="round" stroke-linecap="round">
+<path d="M-10 -10 L410 -10 L410 410 L-10 410Z" fill="#CFE9F5" stroke="none"/><circle cx="330" cy="96" r="0" fill="none"/>
+<path d="M-10 330 Q200 300 410 330 L410 410 L-10 410Z" fill="#8FC94A" stroke="none"/>
+<!-- arms with bottles -->
+<path d="M110 352 Q46 352 52 286" fill="none" stroke-width="54"/><path d="M110 352 Q46 352 52 286" fill="none" stroke="#D6F20F" stroke-width="42"/>
+<path d="M290 352 Q354 352 348 286" fill="none" stroke-width="54"/><path d="M290 352 Q354 352 348 286" fill="none" stroke="#D6F20F" stroke-width="42"/>
+<g stroke-width="5"><rect x="36" y="200" width="30" height="78" rx="9" fill="#E6F6FC"/><rect x="40" y="226" width="22" height="30" fill="#fff" stroke="none"/><rect x="41" y="186" width="20" height="16" rx="3" fill="#2D7FD0"/>
+<rect x="334" y="200" width="30" height="78" rx="9" fill="#E6F6FC"/><rect x="338" y="226" width="22" height="30" fill="#fff" stroke="none"/><rect x="339" y="186" width="20" height="16" rx="3" fill="#2D7FD0"/>
+<circle cx="51" cy="262" r="19" fill="#F2B592"/><circle cx="349" cy="262" r="19" fill="#F2B592"/></g>
+<!-- body -->
+<path d="M70 400 C70 335 120 306 200 306 C280 306 330 335 330 400Z" fill="#D6F20F" stroke-width="7"/>
+<path d="M150 306 Q200 346 250 306" fill="none" stroke-width="6"/>
+<path d="M92 372 Q110 350 140 340 M308 372 Q290 350 260 340" fill="none" stroke="#9DB800" stroke-width="5"/>
+<rect x="166" y="262" width="68" height="52" fill="#E0A27A" stroke-width="5"/>
+<path d="M150 306 Q200 346 250 306 L240 300 Q200 330 160 300Z" fill="#D6F20F" stroke-width="5"/>
+<!-- towel flaps -->
+<path d="M150 158 L112 170 Q104 216 110 276 L150 262 Z" fill="#fff" stroke-width="5"/>
+<path d="M250 158 L288 170 Q296 216 290 276 L250 262 Z" fill="#fff" stroke-width="5"/>
+<path d="M124 190 Q122 230 126 262 M276 190 Q278 230 274 262" fill="none" stroke="#B9C2C6" stroke-width="4"/>
+<!-- face -->
+<ellipse cx="200" cy="214" rx="62" ry="72" fill="#F2B592" stroke-width="5"/>
+<!-- beard -->
+<path d="M139 212 C136 276 164 304 200 304 C236 304 264 276 261 212 C246 238 226 244 200 244 C174 244 154 238 139 212Z" fill="#B5502B" stroke-width="5"/>
+<path d="M176 262 Q200 290 224 262 Q200 274 176 262Z" fill="#fff" stroke-width="3.5"/>
+<path d="M158 246 Q180 230 200 245 Q220 230 242 246 Q222 266 200 254 Q178 266 158 246Z" fill="#A04624" stroke-width="4"/>
+<ellipse cx="200" cy="230" rx="11" ry="9" fill="#E79F7C" stroke-width="3.5"/>
+<ellipse cx="156" cy="226" rx="10" ry="7" fill="#EE8E7A" stroke="none" opacity=".6"/><ellipse cx="244" cy="226" rx="10" ry="7" fill="#EE8E7A" stroke="none" opacity=".6"/>
+<g stroke="none"><circle cx="173" cy="204" r="7" fill="#1B2012"/><circle cx="227" cy="204" r="7" fill="#1B2012"/><circle cx="175.5" cy="201.5" r="2.2" fill="#fff"/><circle cx="229.5" cy="201.5" r="2.2" fill="#fff"/></g>
+<path d="M158 186 Q172 177 187 184 M213 184 Q228 177 242 186" fill="none" stroke="#8A3B1C" stroke-width="6"/>
+<path d="M236 168 q6 10 0 15 q-6 -5 0 -15z" fill="#8FD3F2" stroke-width="3"/>
+<!-- sombrero -->
+<ellipse cx="200" cy="128" rx="182" ry="36" fill="#E8BE68" stroke-width="6"/>
+<ellipse cx="200" cy="130" rx="150" ry="27" fill="none" stroke="#B98A3A" stroke-width="3" opacity=".8"/>
+<ellipse cx="200" cy="132" rx="122" ry="20" fill="none" stroke="#B98A3A" stroke-width="3" opacity=".8"/>
+<path d="M118 126 C112 60 150 26 200 26 C250 26 288 60 282 126 Z" fill="#F0CB7C" stroke-width="6"/>
+<path d="M150 118 C146 70 168 44 188 36 M200 118 L200 32 M250 118 C254 70 232 44 212 36" fill="none" stroke="#B98A3A" stroke-width="3" opacity=".85"/>
+<path d="M117 112 Q200 134 283 112 L284 128 Q200 150 116 128Z" fill="#E4491C" stroke-width="5"/>
+<path d="M152 138 Q200 152 248 138" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="2 9" opacity=".9"/>
+</g>
+<circle cx="200" cy="200" r="190" fill="none" stroke="#1B2012" stroke-width="10"/>
+</svg>
