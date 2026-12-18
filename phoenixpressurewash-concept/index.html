@@ -92,7 +92,7 @@ h2::after{content:"";display:block;width:84px;height:7px;margin-top:14px;backgro
 /* about */
 .about .wrap{display:grid;grid-template-columns:320px 1fr;gap:clamp(28px,6vw,80px);align-items:center}
 .tag-card{position:relative;transform:rotate(-2deg)}
-.tag-card img{width:100%;aspect-ratio:260/492;object-fit:cover;border-radius:6px;border:6px solid #fff;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.tag-card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 14%;border-radius:6px;border:6px solid #fff;box-shadow:0 14px 34px rgba(0,0,0,.28)}
 .nameplate{position:absolute;left:-12px;bottom:26px;background:var(--ink);color:#fff;padding:10px 16px 10px 14px;border-left:8px solid var(--red);box-shadow:0 8px 20px rgba(0,0,0,.3)}
 .nameplate b{display:block;font:400 1.35rem/1 var(--hf);letter-spacing:.06em}
 .nameplate span{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);font-weight:700}
@@ -121,8 +121,8 @@ h2::after{content:"";display:block;width:84px;height:7px;margin-top:14px;backgro
 .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
 .cap{margin-top:10px;font-weight:600;font-size:.9rem;color:var(--silver)}
 .cap b{color:var(--gold);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.78rem;margin-right:6px}
-.rig{display:grid;grid-template-columns:230px 1fr;gap:clamp(24px,5vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px);padding-top:clamp(36px,5vw,56px);border-top:2px dashed var(--line)}
-.rig img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:6px solid #fff;transform:rotate(2deg);box-shadow:0 14px 34px rgba(0,0,0,.5)}
+.rig{display:grid;grid-template-columns:340px 1fr;gap:clamp(24px,5vw,56px);align-items:center;margin-top:clamp(40px,6vw,72px);padding-top:clamp(36px,5vw,56px);border-top:2px dashed var(--line)}
+.rig img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 56%;border-radius:6px;border:6px solid #fff;transform:rotate(2deg);box-shadow:0 14px 34px rgba(0,0,0,.5)}
 .rig h3{font-size:clamp(1.7rem,3vw,2.4rem);margin-bottom:12px}
 .rig p{color:#D3D6DC;max-width:60ch}
 .rig .cta{margin-top:20px}
@@ -254,7 +254,7 @@ form.f .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
  .trust li:nth-child(2n){border-right:0}
  .trust li:last-child{grid-column:1/-1;border-bottom:0}
  .about .wrap{grid-template-columns:1fr}
- .tag-card{max-width:290px;margin:0 auto 16px 10px}
+ .tag-card{max-width:280px;margin:0 auto 16px 10px}
  .svc-grid{grid-template-columns:repeat(2,1fr)}
  .steps{grid-template-columns:repeat(2,1fr)}
  .contact .wrap{grid-template-columns:1fr}
@@ -264,7 +264,7 @@ form.f .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
  .board dl{grid-template-columns:1fr}.board dl div{border-right:0;border-bottom:1px solid var(--line)}
  .values{grid-template-columns:1fr}
  .ba-row{grid-template-columns:1fr}
- .rig{grid-template-columns:1fr}.rig img{max-width:240px}
+ .rig{grid-template-columns:1fr}.rig img{max-width:100%}
  .two{grid-template-columns:1fr}
  .cnt{grid-template-columns:repeat(2,1fr)}
  .ft .wrap{grid-template-columns:1fr}
@@ -370,7 +370,7 @@ form.f .row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
    </figure>
   </div>
   <div class="rig rv">
-   <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3a823007515ef12ab00c30313ffb402d170bdadf/phoenixpressurewash-concept/truck.webp" width="720" height="960" alt="The Phoenix Pressure Wash truck and trailer" loading="lazy">
+   <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@3a823007515ef12ab00c30313ffb402d170bdadf/phoenixpressurewash-concept/truck.webp" width="720" height="540" alt="The Phoenix Pressure Wash truck and trailer" loading="lazy">
    <div>
     <h3>Paver restoration and sealing</h3>
     <p>Pavers fade, grow weeds and stain. Joey cleans them, re-sands the joints and seals them with Trident products. He is a Certified Trident Technician and will help you pick the sand color so the finish looks right on your home.</p>
