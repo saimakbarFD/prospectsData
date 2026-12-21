@@ -17,3 +17,12 @@ Colors (from logo): navy #141C2E, lawn green #2F6B12, lime #9BE04F, mower yellow
 Style: bold block, camera-style precision corner marks on photos, grass-blade edge dividers, thin flag stripe from the logo, 6px corners
 Logo: client's flyer logo cut out (letters + mower); flag background and "Made with AI" badge removed
 Photo left out: the sketchbook landscape image (looks AI-generated)
+
+## Rebuild, Dec 2026 (client signed)
+Services now the five from the intake form: gutter cleaning, pressure washing, mulch installs, landscape rebuilds, brush cleanup. Mowing is not in the intake list, so it is not on the page.
+Claims shown (all ticked on intake): family owned, licensed and insured, free estimates, Mon to Fri 8am to 6pm, two years in business. No licence number, no street address (mailbox suite).
+Services section: 3 photo cards (mulch, landscape, brush) + 2 icon cards (gutters, pressure washing) because no photos of those two exist yet. Swap the icon cards for photo cards when Alex sends them.
+Hero: man in AK shirt by the company truck (library photo 3). About: owner portrait + fleet strip (truck and trailer, branded trailer, open trailer with tools).
+Work: two sliders (entrance hedge cutback, front entry bed clear-out) + 4 job photos. Hedge pair was rotated and scaled so the bin lines up; Galaxy watermark and lodge name cropped out.
+Header: American feel at client request (red top strip, star field behind logo, flag ribbon).
+Unused client photos saved in library/ for other pages (owner and truck shots, mower shots, original hedge pair).
