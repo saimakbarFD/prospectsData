@@ -38,3 +38,4 @@ Unused client photos saved in library/ for other pages (owner and truck shots, m
 - Removed the small section labels (kickers such as What we do, Our work) from every page. Slogan Where Lawn Meets Precision still appears in the footer, contact text and About heading.
 - Green removed from the page styling: palette is now navy, flag red, flag blue (#23408e) and white, with pale blue-white backgrounds. Blue is used for links, step numbers and outlines, red for buttons, check marks and active tabs, white or light red on dark. Logo and photos unchanged.
 - Slogan Where Lawn Meets Precision removed everywhere (footer, contact block, About heading now Who we are, schema).
+- Homepage contact block shows the logo icon (AK on flag with mower) instead of the large mower illustration.
