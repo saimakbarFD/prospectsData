@@ -34,8 +34,6 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1;letter-spacing:.0
 h2{font-size:clamp(42px,5.4vw,68px)}
 h3{font-size:28px}
 .wrap{width:min(1180px,100% - 36px);margin-inline:auto}
-.kicker{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--green);margin-bottom:8px}
-.kicker::before{content:"";width:34px;height:4px;background:var(--green);border-radius:4px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 24px;border-radius:6px;border:2px solid transparent;font:700 17px/1.2 'Source Sans 3',sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,filter .15s}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
 .btn-r{background:var(--red);color:#fff}
@@ -106,8 +104,6 @@ section.pad{padding:84px 0}
 
 .grass{height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30'%3E%3Cpath fill='%23141c2e' d='M0 30V22L5 8l3 14 6-20 3 21 7-13 2 12 8-22 3 22 6-12 2 11 7-19 3 19 5-10v19z'/%3E%3C/svg%3E") repeat-x bottom}
 .work{background:var(--navy);color:#fff}
-.work .kicker{color:var(--lime)}
-.work .kicker::before{background:var(--lime)}
 .work .head p{color:#c9d1e0}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .ba{position:relative;aspect-ratio:1000/925;border-radius:6px;overflow:hidden;--p:50%;touch-action:pan-y}
@@ -216,8 +212,6 @@ body{padding-bottom:74px}
 .crumbs{font-size:15px;color:#aeb8cc;margin-bottom:16px}
 .crumbs a{color:#d5dbe8;text-decoration:none}
 .crumbs a:hover{color:var(--lime)}
-.phero .kicker{color:var(--lime)}
-.phero .kicker::before{background:var(--lime)}
 .phero h1{font-size:clamp(46px,6vw,80px);max-width:14em}
 .phero p.lead{max-width:640px;margin-top:14px;font-size:19px;color:#d5dbe8}
 .grass.flip{transform:scaleY(-1);margin-top:-1px}
@@ -278,7 +272,6 @@ body{padding-bottom:74px}
 <section class="phero">
  <div class="wrap">
   <p class="crumbs"><a href="/">Home</a> / Our work</p>
-  <p class="kicker">Our work</p>
   <h1>Real jobs, real results</h1>
   <p class="lead">Photos from our own jobs around Riverview. Drag the handles to compare before and after.</p>
  </div>
@@ -287,7 +280,7 @@ body{padding-bottom:74px}
 <section class="pad">
  <div class="wrap">
   <div class="head">
-   <div><p class="kicker">Before and after</p><h2>See the difference</h2></div>
+   <div><h2>See the difference</h2></div>
    <p>Real jobs, shot by us. Drag the handle on each photo to compare.</p>
   </div>
   <div class="duo" style="color:var(--ink)">
@@ -323,7 +316,7 @@ body{padding-bottom:74px}
 <section class="pad work">
  <div class="wrap">
   <div class="head">
-   <div><p class="kicker">Job gallery</p><h2>Recent jobs</h2></div>
+   <div><h2>Recent jobs</h2></div>
    <p>Mulch, landscaping and cleanup work from around the Riverview area.</p>
   </div>
   <div class="filters" role="group" aria-label="Filter jobs">
@@ -347,7 +340,7 @@ body{padding-bottom:74px}
 
 <section class="pad">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">What we do</p><h2>Need one of these?</h2></div><p>Pick a service and send a request. The estimate is free.</p></div>
+  <div class="head"><div><h2>Need one of these?</h2></div><p>Pick a service and send a request. The estimate is free.</p></div>
   <div class="chipsl">
    <a href="/contact?service=Gutter+cleaning">Gutter cleaning</a><a href="/contact?service=Pressure+washing">Pressure washing</a><a href="/contact?service=Mulch+installs">Mulch installs</a><a href="/contact?service=Landscape+rebuilds">Landscape rebuilds</a><a href="/contact?service=Brush+cleanup">Brush cleanup</a>
   </div>

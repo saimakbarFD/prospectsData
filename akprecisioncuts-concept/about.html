@@ -34,8 +34,6 @@ h1,h2,h3{font-family:var(--head);font-weight:400;line-height:1;letter-spacing:.0
 h2{font-size:clamp(42px,5.4vw,68px)}
 h3{font-size:28px}
 .wrap{width:min(1180px,100% - 36px);margin-inline:auto}
-.kicker{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--green);margin-bottom:8px}
-.kicker::before{content:"";width:34px;height:4px;background:var(--green);border-radius:4px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:10px 24px;border-radius:6px;border:2px solid transparent;font:700 17px/1.2 'Source Sans 3',sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s,filter .15s}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.05)}
 .btn-r{background:var(--red);color:#fff}
@@ -106,8 +104,6 @@ section.pad{padding:84px 0}
 
 .grass{height:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='30'%3E%3Cpath fill='%23141c2e' d='M0 30V22L5 8l3 14 6-20 3 21 7-13 2 12 8-22 3 22 6-12 2 11 7-19 3 19 5-10v19z'/%3E%3C/svg%3E") repeat-x bottom}
 .work{background:var(--navy);color:#fff}
-.work .kicker{color:var(--lime)}
-.work .kicker::before{background:var(--lime)}
 .work .head p{color:#c9d1e0}
 .duo{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .ba{position:relative;aspect-ratio:1000/925;border-radius:6px;overflow:hidden;--p:50%;touch-action:pan-y}
@@ -216,8 +212,6 @@ body{padding-bottom:74px}
 .crumbs{font-size:15px;color:#aeb8cc;margin-bottom:16px}
 .crumbs a{color:#d5dbe8;text-decoration:none}
 .crumbs a:hover{color:var(--lime)}
-.phero .kicker{color:var(--lime)}
-.phero .kicker::before{background:var(--lime)}
 .phero h1{font-size:clamp(46px,6vw,80px);max-width:14em}
 .phero p.lead{max-width:640px;margin-top:14px;font-size:19px;color:#d5dbe8}
 .grass.flip{transform:scaleY(-1);margin-top:-1px}
@@ -277,7 +271,6 @@ body{padding-bottom:74px}
 <section class="phero">
  <div class="wrap">
   <p class="crumbs"><a href="/">Home</a> / About</p>
-  <p class="kicker">About us</p>
   <h1>Family owned, based in Riverview</h1>
   <p class="lead">Gutter cleaning, pressure washing, mulch installs, landscape rebuilds and brush cleanup for homes and buildings in Riverview and nearby.</p>
  </div>
@@ -288,7 +281,6 @@ body{padding-bottom:74px}
   <div class="about">
    <div class="marks"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/about-owner.webp" width="636" height="636" loading="lazy" alt="Alex Kessler, owner of AK Precision Cuts standing beside the company's red Ford truck"></div>
    <div>
-    <p class="kicker">Our story</p>
     <h2>Where lawn meets precision</h2>
     <p>AK Precision Cuts LLC is a family owned business based in Riverview, Florida, owned by Alex Kessler. We started two years ago and work on homes and buildings around Riverview and the towns nearby.</p>
     <p>Our work is outdoors and hands on: clearing gutters, washing sidewalks and driveways, installing mulch, rebuilding tired landscaping and cutting back overgrown brush. We bring our own truck, trailer and tools to every job.</p>
@@ -302,7 +294,7 @@ body{padding-bottom:74px}
 
 <section class="pad" style="padding-top:0">
  <div class="wrap">
-  <div class="head"><div><p class="kicker">Why hire us</p><h2>What you can count on</h2></div></div>
+  <div class="head"><div><h2>What you can count on</h2></div></div>
   <div class="vals">
    <div class="val rise"><h3>Free estimates</h3><p>Tell us about the property and what needs doing, and we quote the job for free.</p></div>
    <div class="val rise"><h3>Licensed and insured</h3><p>Our business is licensed and insured, so you can hire us with confidence.</p></div>
@@ -314,7 +306,7 @@ body{padding-bottom:74px}
 <section class="pad work">
  <div class="wrap">
   <div class="head">
-   <div><p class="kicker">Our equipment</p><h2>Ready to roll</h2></div>
+   <div><h2>Ready to roll</h2></div>
    <p>We show up with our own truck, enclosed trailer and tools, so the job gets started without delay.</p>
   </div>
   <div class="jobs eq">
