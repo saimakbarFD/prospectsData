@@ -26,3 +26,7 @@ Hero: man in AK shirt by the company truck (library photo 3). About: owner portr
 Work: two sliders (entrance hedge cutback, front entry bed clear-out) + 4 job photos. Hedge pair was rotated and scaled so the bin lines up; Galaxy watermark and lodge name cropped out.
 Header: American feel at client request (red top strip, star field behind logo, flag ribbon).
 Unused client photos saved in library/ for other pages (owner and truck shots, mower shots, original hedge pair).
+
+## Pages and logo, Dec 2026 (client signed)
+- Added About, Our work and Contact pages (about.html, our-work.html, contact.html) in the same design as the homepage. Served by the worker via `alts` on the KV pointer (paths /about, /our-work, /contact).
+- Logo redrawn as vector SVG (logo-head.svg, logo-stack.svg, favicon.svg, mower.svg): US flag block with AK letters, Bebas Neue wordmark converted to paths, flag-colored rule under the name, yellow zero-turn mower. Footer gets a flag-stripe ribbon like the header.
