@@ -29,4 +29,4 @@ Unused client photos saved in library/ for other pages (owner and truck shots, m
 
 ## Pages and logo, Dec 2026 (client signed)
 - Added About, Our work and Contact pages (about.html, our-work.html, contact.html) in the same design as the homepage. Served by the worker via `alts` on the KV pointer (paths /about, /our-work, /contact).
-- Logo redrawn as vector SVG (logo-head.svg, logo-stack.svg, favicon.svg, mower.svg): US flag block with AK letters, Bebas Neue wordmark converted to paths, flag-colored rule under the name, yellow zero-turn mower. Footer gets a flag-stripe ribbon like the header.
+- Logo: kept the client's original artwork (mower, bold AK, condensed wordmark, green swoosh). Only change: AK now sits on a US flag plate (navy letters with white outline, as on his trailer decal). Files: logo-flag.webp, favicon-flag.webp. Footer gets a flag-stripe ribbon like the header. Contact cards have icons. Photo credits line removed. Owner is Alex Kessler (named in alt text and About copy).
