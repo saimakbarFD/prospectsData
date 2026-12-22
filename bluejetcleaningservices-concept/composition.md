@@ -1,7 +1,7 @@
 # Blue Jet Cleaning Services, composition
 Shape: home-services-contractor. Primary task: free estimate or call.
 Wedge: husband and wife team (Eddie and his wife), proven by their 4 real Google reviews; windows inside and out as the showpiece.
-Hero layout: "wipe the glass": text left on white, right a framed patio-door window covered in soap (canvas); a squeegee pass clears it on load and visitors can wipe it themselves. White sill under the frame, trust cells on the sill.
+Hero layout: "wipe the glass": text left on glass-blue, right a framed patio-door window covered in soap (canvas); a squeegee pass clears it on load and visitors can wipe it themselves. White sill under the frame, trust cells on the sill.
 
 Sections: hero + sill trust cells > real reviews first (Debbie large, 3 beside) > services as one five-pane window (each presets the form) > which clean do you need (standard / deep / move table) > windows inside and out on navy with squeegee photo > example jobs (3) > how it works (3 steps) + what affects the price > area over aerial coast photo + town list > FAQ (5) > contact form > footer.
 Trust block: husband and wife team, five-star Google reviews (4 real texts), free estimates, homes and offices, Port St. Lucie.
