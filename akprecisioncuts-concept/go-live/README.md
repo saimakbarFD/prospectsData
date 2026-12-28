@@ -9,5 +9,5 @@ These files are for the real domain. The concept preview serves `noindex` pages 
 5. Security headers on the host: HTTPS only with HSTS, X-Content-Type-Options nosniff, a Referrer-Policy, and a frame-ancestors rule.
 6. Google Business Profile: same name, phone and hours as the site (name AK Precision Cuts LLC, (813) 573-5128, Monday to Friday 8am to 6pm). Hide the street address unless it is a real storefront, because it is a mailbox suite.
 7. Reviews: add more real reviews, then add `aggregateRating` to the schema only when the Google rating and review count are real numbers.
-8. Confirm the service towns with the owner, then add them to the schema `areaServed` and the area chips.
+8. Service towns were confirmed by the owner on Dec 28 and are already in the schema `areaServed`, the area chips and the footer. Add any new town in all three places.
 9. Re-test AI visibility every quarter: ask ChatGPT, Perplexity, Gemini and Claude "gutter cleaning in Riverview FL" style questions and note whether the site is cited.

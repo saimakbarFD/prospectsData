@@ -47,3 +47,8 @@ Unused client photos saved in library/ for other pages (owner and truck shots, m
 - Only the hedge slider remains (the front-bed pair is out until a cleaner "after" photo arrives); slider sits beside its text.
 - Our work gallery: `svc-mulch` and `svc-planting` removed (6 photos left).
 - Family owned (About, and the same block on the homepage): wide shot of Alex with the truck and trailer (`about-owner-truck.webp`, 3:2). Wording unchanged until the client says what to change.
+
+## Client copy changes (Dec 28, evening)
+- Contact page "Where we work": Brandon, Bloomingdale, FishHawk, Balm, Apollo Beach, Gibsonton (client's list). Area chips, footer line and schema `areaServed` use Riverview plus those six.
+- About page: body replaced with the client's "Who we are" copy (6 paragraphs, his wording); facts list removed; hero lead shortened. Photos, values band and CTA kept.
+- Homepage hero (client's highlighted text): services sentence, "15 years experience", "Serving residential and commercial properties in ..." (own line). "Two years in business" removed everywhere; the homepage About block uses his first two paragraphs.
