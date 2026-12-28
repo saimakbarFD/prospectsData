@@ -52,3 +52,5 @@ Unused client photos saved in library/ for other pages (owner and truck shots, m
 - Contact page "Where we work": Brandon, Bloomingdale, FishHawk, Balm, Apollo Beach, Gibsonton (client's list). Area chips, footer line and schema `areaServed` use Riverview plus those six.
 - About page: body replaced with the client's "Who we are" copy (6 paragraphs, his wording); facts list removed; hero lead shortened. Photos, values band and CTA kept.
 - Homepage hero (client's highlighted text): services sentence, "15 years experience", "Serving residential and commercial properties in ..." (own line). "Two years in business" removed everywhere; the homepage About block uses his first two paragraphs.
+
+- Hedge slider now uses the client's own new "after" photo (`hedge-after-d.webp`, 400x533 from a 400x600 text photo) with a matching portrait "before" crop (`hedge-before-d.webp`). Slider is 3:4, max 460px wide. Ask the client for the original file for more sharpness.
