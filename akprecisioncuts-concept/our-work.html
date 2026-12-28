@@ -117,6 +117,7 @@ section.pad{padding:84px 0}
 .marks::before,.marks::after{content:"";position:absolute;width:46px;height:46px;border:4px solid #fff}
 .marks::before{top:0;left:0;border-width:4px 0 0 4px}
 .marks::after{bottom:0;right:0;border-width:0 4px 4px 0}
+.duo.one{grid-template-columns:1.15fr .85fr;align-items:center}.duo.one .side h3{margin-top:0}
 .duo h3{font-size:36px;margin:18px 0 8px}
 .duo p{color:#c9d1e0}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:38px}
@@ -193,7 +194,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:1100px){.menu{display:inline-flex}nav{display:none;position:absolute;top:calc(100% + 8px);left:-18px;right:-18px;flex-direction:column;gap:0;background:var(--navy);padding:4px 18px 14px;box-shadow:0 24px 40px rgba(0,0,0,.5);border-bottom:4px solid var(--red)}nav.open{display:flex}nav a{min-height:54px;justify-content:flex-start;font-size:20px;border-bottom:1px solid rgba(255,255,255,.14)}nav a.mo{display:inline-flex}nav a.mo:last-child{border-bottom:0;color:#fff;font-family:var(--head);font-size:30px;letter-spacing:.03em}.quick form{grid-template-columns:1fr 1fr}.quick .btn{grid-column:1/-1}}
 @media(max-width:900px){header .tel{display:none}}
 @media(max-width:900px){
-.cards{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:auto}.card:nth-child(3){grid-column:1/-1;flex-direction:row}.card:nth-child(3) img{width:46%;aspect-ratio:auto}.trust,.steps,.jobs{grid-template-columns:1fr 1fr}.duo,.cg,.about{grid-template-columns:1fr}.rg,.fg{grid-template-columns:1fr}.about .marks{max-width:520px}
+.cards{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:auto}.card:nth-child(3){grid-column:1/-1;flex-direction:row}.card:nth-child(3) img{width:46%;aspect-ratio:auto}.trust,.steps,.jobs{grid-template-columns:1fr 1fr}.duo,.duo.one,.cg,.about{grid-template-columns:1fr}.rg,.fg{grid-template-columns:1fr}.about .marks{max-width:520px}
 section.pad,.area,.contact{padding:60px 0}
 }
 @media(max-width:700px){
@@ -280,33 +281,19 @@ body{padding-bottom:74px}
  <div class="wrap">
   <div class="head">
    <div><h2>See the difference</h2></div>
-   <p>Real jobs, shot by us. Drag the handle on each photo to compare.</p>
+   <p>Real jobs, shot by us. Drag the handle to compare.</p>
   </div>
-  <div class="duo" style="color:var(--ink)">
-   <div>
+  <div class="duo one" style="color:var(--ink)">
    <div class="marks">
     <div class="ba">
-     <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/after-hedge.webp" width="1000" height="925" loading="lazy" alt="After: the hedge cut back into a neat, even block beside the building entrance">
-     <img class="top" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/before-hedge.webp" width="1000" height="925" loading="lazy" alt="Before: a tall, overgrown hedge leaning out from the wall beside the entrance">
+     <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/hedge-after-c.webp" width="1000" height="925" loading="lazy" alt="After: the hedge cut back into a neat, even block beside the building entrance">
+     <img class="top" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/hedge-before-c.webp" width="1000" height="925" loading="lazy" alt="Before: a tall, overgrown hedge leaning out from the wall beside the entrance">
      <span class="tag" style="left:14px">Before</span><span class="tag" style="right:14px">After</span>
      <i></i><input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
     </div>
    </div>
-   <h3 style="color:var(--ink)">Entrance hedge cutback</h3>
-   <p style="color:var(--mute)">A thick, overgrown hedge beside a building entrance, cut back into a clean, even shape that opens up the walkway.</p>
-   </div>
-   <div>
-   <div class="marks">
-    <div class="ba">
-     <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/after.webp" width="1000" height="925" loading="lazy" alt="After: the front bed cleared, with the neat shrub by the door showing">
-     <img class="top" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/before.webp" width="1000" height="925" loading="lazy" alt="Before: a large overgrown flowering plant covering the front bed">
-     <span class="tag" style="left:14px">Before</span><span class="tag" style="right:14px">After</span>
-     <i></i><input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
-    </div>
-   </div>
-   <h3 style="color:var(--ink)">Front entry bed clear-out</h3>
-   <p style="color:var(--mute)">A spreading flowering plant had taken over the bed by the front door. We cut it out, cleared the growth and opened up the entry, ready for fresh mulch or new plants.</p>
-   </div>
+   <div class="side"><h3 style="color:var(--ink)">Entrance hedge cutback</h3>
+    <p style="color:var(--mute)">A thick, overgrown hedge beside a building entrance, cut back into a clean, even shape that opens up the walkway.</p></div>
   </div>
  </div>
 </section>
@@ -325,14 +312,12 @@ body{padding-bottom:74px}
    <button type="button" data-f="brush" aria-pressed="false">Brush cleanup</button>
   </div>
   <div class="gallery">
-   <figure class="rise" data-cat="mulch"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/svc-mulch.webp" width="900" height="675" loading="lazy" alt="Mulched flower bed with block edging next to a brick walkway"><figcaption>Mulched bed beside a brick walkway</figcaption></figure>
    <figure class="rise" data-cat="mulch landscape"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-side.webp" width="900" height="747" loading="lazy" alt="Side yard with new shrubs, red mulch and a cut lawn"><figcaption>Side yard with new shrubs and red mulch</figcaption></figure>
    <figure class="rise" data-cat="mulch landscape"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-front.webp" width="900" height="747" loading="lazy" alt="Front entry with trimmed shrubs, a palm and fresh mulch"><figcaption>Front entry refresh</figcaption></figure>
-   <figure class="rise" data-cat="landscape"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/svc-planting.webp" width="900" height="675" loading="lazy" alt="Row of newly planted shrubs beside a screened pool patio by the water"><figcaption>New planting along a pool patio</figcaption></figure>
    <figure class="rise" data-cat="landscape"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-pool.webp" width="900" height="747" loading="lazy" alt="New plants in a bed beside a screened pool"><figcaption>Poolside planting bed</figcaption></figure>
    <figure class="rise" data-cat="brush"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-bank.webp" width="900" height="659" loading="lazy" alt="Grass cut back along a pond bank"><figcaption>Pond bank cutback</figcaption></figure>
    <figure class="rise" data-cat="brush"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/svc-bank.webp" width="900" height="675" loading="lazy" alt="Tall grass along the water partly cut back"><figcaption>Overgrowth cut back along the water</figcaption></figure>
-   <figure class="rise" data-cat="brush"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/after-hedge.webp" width="1000" height="925" loading="lazy" alt="The hedge cut back into a neat, even block beside the building entrance"><figcaption>Entrance hedge, after cutback</figcaption></figure>
+   <figure class="rise" data-cat="brush"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/hedge-after-c.webp" width="1000" height="925" loading="lazy" alt="The hedge cut back into a neat, even block beside the building entrance"><figcaption>Entrance hedge, after cutback</figcaption></figure>
   </div>
  </div>
 </section>

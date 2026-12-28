@@ -118,6 +118,7 @@ section.pad{padding:84px 0}
 .marks::before,.marks::after{content:"";position:absolute;width:46px;height:46px;border:4px solid #fff}
 .marks::before{top:0;left:0;border-width:4px 0 0 4px}
 .marks::after{bottom:0;right:0;border-width:0 4px 4px 0}
+.duo.one{grid-template-columns:1.15fr .85fr;align-items:center}.duo.one .side h3{margin-top:0}
 .duo h3{font-size:36px;margin:18px 0 8px}
 .duo p{color:#c9d1e0}
 .cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:38px}
@@ -125,15 +126,15 @@ section.pad{padding:84px 0}
 .btn-bl{border-color:var(--blue);color:var(--blue)}
 .social{margin-top:6px}.social a{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#1b2437;border:1px solid #2a3348;transition:background .2s}.social a:hover{background:#2a3348}.social svg{width:22px;height:22px;fill:#fff}
 nav a[aria-current]{color:#ff5562}
-.jobs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.jobs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
 .jobs figure{position:relative;border-radius:6px;overflow:hidden}
-.jobs img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform .4s}
+.jobs img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .4s}
 .jobs figure:hover img{transform:scale(1.04)}
 .jobs figcaption{position:absolute;inset:auto 0 0;padding:44px 14px 12px;background:linear-gradient(transparent,rgba(12,17,30,.92));font-weight:700;line-height:1.3}
 
-.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
 .about .marks::before,.about .marks::after{border-color:var(--blue)}
-.about .marks img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:6px}
+.about .marks img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px}
 .about h2{margin-bottom:12px}
 .about p{color:var(--mute);margin-bottom:14px}
 .facts{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin:18px 0 24px}
@@ -194,7 +195,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:1100px){.menu{display:inline-flex}nav{display:none;position:absolute;top:calc(100% + 8px);left:-18px;right:-18px;flex-direction:column;gap:0;background:var(--navy);padding:4px 18px 14px;box-shadow:0 24px 40px rgba(0,0,0,.5);border-bottom:4px solid var(--red)}nav.open{display:flex}nav a{min-height:54px;justify-content:flex-start;font-size:20px;border-bottom:1px solid rgba(255,255,255,.14)}nav a.mo{display:inline-flex}nav a.mo:last-child{border-bottom:0;color:#fff;font-family:var(--head);font-size:30px;letter-spacing:.03em}.quick form{grid-template-columns:1fr 1fr}.quick .btn{grid-column:1/-1}}
 @media(max-width:900px){header .tel{display:none}}
 @media(max-width:900px){
-.cards{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:auto}.card:nth-child(3){grid-column:1/-1;flex-direction:row}.card:nth-child(3) img{width:46%;aspect-ratio:auto}.trust,.steps,.jobs{grid-template-columns:1fr 1fr}.duo,.cg,.about{grid-template-columns:1fr}.rg,.fg{grid-template-columns:1fr}.about .marks{max-width:520px}
+.cards{grid-template-columns:1fr 1fr}.card,.card.wide{grid-column:auto}.card:nth-child(3){grid-column:1/-1;flex-direction:row}.card:nth-child(3) img{width:46%;aspect-ratio:auto}.trust,.steps,.jobs{grid-template-columns:1fr 1fr}.duo,.duo.one,.cg,.about{grid-template-columns:1fr}.rg,.fg{grid-template-columns:1fr}.about .marks{max-width:520px}
 section.pad,.area,.contact{padding:60px 0}
 }
 @media(max-width:700px){
@@ -262,8 +263,8 @@ body{padding-bottom:74px}
    <p>Book one job or a few at once. Every property is different, so we quote it for free.</p>
   </div>
   <div class="cards">
-   <article class="card rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/svc-mulch.webp" width="900" height="675" loading="lazy" alt="Mulched flower bed with block edging next to a brick walkway"><div><h3>Mulch installs</h3><p>Beds weeded, edged and topped with fresh mulch for a finished look at the front door.</p><a href="#contact" data-s="Mulch installs">Free estimate →</a></div></article>
-   <article class="card rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/svc-planting.webp" width="900" height="675" loading="lazy" alt="Row of newly planted shrubs beside a screened pool patio by the water"><div><h3>Landscape rebuilds</h3><p>Worn out or overgrown beds cleared and replanted with new shrubs and screening plants.</p><a href="#contact" data-s="Landscape rebuilds">Free estimate →</a></div></article>
+   <article class="card rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/job-side.webp" width="900" height="675" loading="lazy" alt="Side yard with new shrubs, fresh red mulch and a cut lawn"><div><h3>Mulch installs</h3><p>Beds weeded, edged and topped with fresh mulch for a finished look at the front door.</p><a href="#contact" data-s="Mulch installs">Free estimate →</a></div></article>
+   <article class="card rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/job-pool.webp" width="900" height="675" loading="lazy" alt="New plants in a bed beside a screened pool"><div><h3>Landscape rebuilds</h3><p>Worn out or overgrown beds cleared and replanted with new shrubs and screening plants.</p><a href="#contact" data-s="Landscape rebuilds">Free estimate →</a></div></article>
    <article class="card rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/svc-bank.webp" width="900" height="675" loading="lazy" alt="Tall grass along the water partly cut back"><div><h3>Brush cleanup</h3><p>Overgrown brush, tall growth and thick hedges cut back so the property is open and tidy again.</p><a href="#contact" data-s="Brush cleanup">Free estimate →</a></div></article>
    <article class="card wide wash rise"><span class="ico"><svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22 32 8l26 14"/><path d="M8 30h48l-3 9H11z"/><path d="M50 39v18"/><path d="M22 45c0 3-2 5-4 5s-4-2-4-5c0-2 4-7 4-7s4 5 4 7z"/></svg></span><div><h3>Gutter cleaning</h3><p>Leaves and debris cleared out of gutters and downspouts so rain runs off the way it should.</p><a href="#contact" data-s="Gutter cleaning">Free estimate →</a></div></article>
    <article class="card wide wash rise"><span class="ico"><svg viewBox="0 0 64 64" width="44" height="44" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 50 34 33"/><path d="M33 29l8 -4 4 8-8 4z"/><path d="M48 22l10-6"/><path d="M50 31h10"/><path d="M48 40l10 6"/></svg></span><div><h3>Pressure washing</h3><p>Sidewalks and driveways washed clean, so the way into your property looks cared for.</p><a href="#contact" data-s="Pressure washing">Free estimate →</a></div></article>
@@ -276,38 +277,22 @@ body{padding-bottom:74px}
  <div class="wrap">
   <div class="head">
    <div><h2>See the difference</h2></div>
-   <p>Real jobs, shot by us. Drag the handle on each photo to compare.</p>
+   <p>Real jobs, shot by us. Drag the handle to compare.</p>
   </div>
-  <div class="duo">
-   <div>
+  <div class="duo one">
    <div class="marks">
     <div class="ba">
-     <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/after-hedge.webp" width="1000" height="925" loading="lazy" alt="After: the hedge cut back into a neat, even block beside the building entrance">
-     <img class="top" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/before-hedge.webp" width="1000" height="925" loading="lazy" alt="Before: a tall, overgrown hedge leaning out from the wall beside the entrance">
+     <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/hedge-after-c.webp" width="1000" height="925" loading="lazy" alt="After: the hedge cut back into a neat, even block beside the building entrance">
+     <img class="top" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/hedge-before-c.webp" width="1000" height="925" loading="lazy" alt="Before: a tall, overgrown hedge leaning out from the wall beside the entrance">
      <span class="tag" style="left:14px">Before</span><span class="tag" style="right:14px">After</span>
      <i></i><input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
     </div>
    </div>
-   <h3>Entrance hedge cutback</h3>
-   <p>A thick, overgrown hedge beside a building entrance, cut back into a clean, even shape that opens up the walkway.</p>
-   </div>
-   <div>
-   <div class="marks">
-    <div class="ba">
-     <img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/after.webp" width="1000" height="925" loading="lazy" alt="After: the front bed cleared, with the neat shrub by the door showing">
-     <img class="top" src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/before.webp" width="1000" height="925" loading="lazy" alt="Before: a large overgrown flowering plant covering the front bed">
-     <span class="tag" style="left:14px">Before</span><span class="tag" style="right:14px">After</span>
-     <i></i><input type="range" min="0" max="100" value="50" aria-label="Compare before and after">
-    </div>
-   </div>
-   <h3>Front entry bed clear-out</h3>
-   <p>A spreading flowering plant had taken over the bed by the front door. We cut it out, cleared the growth and opened up the entry, ready for fresh mulch or new plants.</p>
-   </div>
+   <div class="side"><h3>Entrance hedge cutback</h3>
+    <p>A thick, overgrown hedge beside a building entrance, cut back into a clean, even shape that opens up the walkway.</p></div>
   </div>
   <div class="jobs">
-   <figure class="rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-side.webp" width="900" height="747" loading="lazy" alt="Side yard with new shrubs, red mulch and a cut lawn"><figcaption>Side yard rebuild with new shrubs and red mulch</figcaption></figure>
    <figure class="rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-front.webp" width="900" height="747" loading="lazy" alt="Front entry with trimmed shrubs, a palm and fresh mulch"><figcaption>Front entry refresh</figcaption></figure>
-   <figure class="rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-pool.webp" width="900" height="747" loading="lazy" alt="New plants in a bed beside a screened pool"><figcaption>Poolside planting bed</figcaption></figure>
    <figure class="rise"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@63dfe05732f523c78353c16559413d063fc395d8/akprecisioncuts-concept/job-bank.webp" width="900" height="659" loading="lazy" alt="Grass cut back along a pond bank"><figcaption>Brush cleanup along a pond bank</figcaption></figure>
   </div>
   <p class="cta"><a class="btn btn-r" href="#contact">Get a free estimate</a><a class="btn btn-line" href="/our-work">See all our work</a></p>
@@ -317,7 +302,7 @@ body{padding-bottom:74px}
 <section class="pad" id="about">
  <div class="wrap">
   <div class="about">
-   <div class="marks"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@fbecf031e622fe4d73b54025118222f481737e86/akprecisioncuts-concept/about-owner.webp" width="636" height="636" loading="lazy" alt="Alex Kessler, owner of AK Precision Cuts standing beside the company's red Ford truck"></div>
+   <div class="marks"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@b8da42795a5d91eb7352edbe43f0d3dd513a91cf/akprecisioncuts-concept/about-owner-truck.webp" width="954" height="636" loading="lazy" alt="Alex Kessler, owner of AK Precision Cuts, leaning on the company's red Ford truck beside the work trailer"></div>
    <div>
     <h2>Family owned and based in Riverview</h2>
     <p>AK Precision Cuts LLC is a family owned business owned by Alex Kessler and serving Riverview and the towns around it. We handle gutters, pressure washing, mulch, landscape rebuilds and brush cleanup, and we arrive with our own truck, trailer and tools.</p>

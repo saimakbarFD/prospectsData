@@ -39,3 +39,11 @@ Unused client photos saved in library/ for other pages (owner and truck shots, m
 - Green removed from the page styling: palette is now navy, flag red, flag blue (#23408e) and white, with pale blue-white backgrounds. Blue is used for links, step numbers and outlines, red for buttons, check marks and active tabs, white or light red on dark. Logo and photos unchanged.
 - Slogan Where Lawn Meets Precision removed everywhere (footer, contact block, About heading now Who we are, schema).
 - Homepage contact block shows the logo icon (AK on flag with mower) instead of the large mower illustration.
+
+## Client photo feedback round (Dec 28)
+- Client rejected the weedy mulch bed, the pool-patio planting card and the weedy front-bed pair; asked for the trash can to be cropped out of the hedge photos. No AI cleanup (real photos only).
+- Hedge before/after re-cropped from the originals (`hedge-before-c.webp`, `hedge-after-c.webp`), trash can out of frame, no pixel edits.
+- Homepage cards: Mulch installs = `job-side`, Landscape rebuilds = `job-pool`. Jobs strip is now `job-front` and `job-bank` only.
+- Only the hedge slider remains (the front-bed pair is out until a cleaner "after" photo arrives); slider sits beside its text.
+- Our work gallery: `svc-mulch` and `svc-planting` removed (6 photos left).
+- Family owned (About, and the same block on the homepage): wide shot of Alex with the truck and trailer (`about-owner-truck.webp`, 3:2). Wording unchanged until the client says what to change.
