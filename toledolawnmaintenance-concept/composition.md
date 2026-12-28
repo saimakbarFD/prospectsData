@@ -7,7 +7,7 @@ Hero: headline and CTAs on pale lawn field left; own walkway photo right, cut al
 1. Hero: headline, text/estimate CTAs, 3 lines from the card (licensed and insured, many years of experience, all kinds of work) + area line
 2. Big ficus job: own photo, deep green panel
 3. Work by height: 6 rows treetops > palms > hedges > beds > grass > below ground, sticky palm drawing with a marker that moves down. Rows preset the form
-4. Recent yards: 4 own photos, offset grid on buff
+4. Recent yards: 3 own photos, offset grid on buff
 5. How it goes: 4 steps starting with a text
 6. What the price depends on + FAQ (5)
 7. Example reviews (3, labeled)
@@ -19,6 +19,6 @@ Hero: headline and CTAs on pale lawn field left; own walkway photo right, cut al
 
 ## Look
 Colors from his card and truck: deep #12401F, leaf #3A751D, lime #A9D25B, croton red CTA #C3230F, lawn mist #F1F6EA, paver buff #EFE7DC, ink #1C2A20, paver rose #A98683 / slate #8B8E96 / buff #CBB391.
-Fonts: Alegreya Sans 800 (italic 800 for the wordmark, echoing the card) + Atkinson Hyperlegible (easy to read for older homeowners).
+Fonts: Alegreya Sans 800 (italic 800 for the wordmark, echoing the card) + Cabin.
 Style: paver path. Curved paver borders, hairlines, 6px corners with one large leaf corner, no shadows.
 Logo: palm tree that doubles as a T on a leaf-corner tile, croton at the base; mark.svg, logo.svg, logo-dark.svg, favicon.webp.
