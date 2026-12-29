@@ -54,3 +54,5 @@ Unused client photos saved in library/ for other pages (owner and truck shots, m
 - Homepage hero (client's highlighted text): services sentence, "15 years experience", "Serving residential and commercial properties in ..." (own line). "Two years in business" removed everywhere; the homepage About block uses his first two paragraphs.
 
 - Hedge slider now uses the client's own new "after" photo (`hedge-after-d.webp`, 400x533 from a 400x600 text photo) with a matching portrait "before" crop (`hedge-before-d.webp`). Slider is 3:4, max 460px wide. Ask the client for the original file for more sharpness.
+
+- About page "Ready to roll" gallery: removed the "Truck and enclosed trailer" and "Branded trailer" tiles at the client's request; 4 tiles remain in a 2x2 grid (1 column on phones).
