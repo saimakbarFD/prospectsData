@@ -41,6 +41,12 @@ nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{color:var(
 .tel{font:700 1.35rem/1 var(--h);color:var(--blue);text-decoration:none;white-space:nowrap;padding:12px 0}
 header .btn{min-height:46px;padding:8px 18px}
 
+.mb{display:none;flex:none;align-items:center;justify-content:center;gap:10px;min-width:48px;height:48px;padding:0 12px;border:2px solid var(--blue);border-radius:6px;background:#fff;color:var(--blue);font:600 1.0625rem/1 var(--b);cursor:pointer}
+.mb i{position:relative;width:22px;height:16px;display:block}
+.mb i::before,.mb i::after{content:"";position:absolute;left:0;right:0;height:3px;background:currentColor;transition:transform .2s,top .2s}
+.mb i::before{top:0;box-shadow:0 6.5px 0 currentColor}.mb i::after{top:13px}
+.mb[aria-expanded=true] i::before{top:6px;transform:rotate(45deg);box-shadow:none}.mb[aria-expanded=true] i::after{top:6px;transform:rotate(-45deg)}
+
 /* hero */
 .hero{background:var(--blue);color:#fff;padding:0}
 .hero .w{display:grid;grid-template-columns:1.32fr 1fr;gap:28px 64px;align-items:end;padding:clamp(34px,4vw,56px) 0 clamp(28px,3vw,40px)}
@@ -154,7 +160,9 @@ footer a{color:#fff;text-underline-offset:4px}
 .end summary{cursor:pointer}
 .bar{display:none}
 
-@media(max-width:1120px){nav{display:none}header .tel{margin-left:auto}.svc{gap:48px 40px}.svc article{grid-template-columns:minmax(0,180px) 1fr;gap:22px}}
+@media(max-width:1120px){.mb{display:flex}
+nav{display:none;position:absolute;top:100%;left:0;right:0;margin:0;gap:0;flex-direction:column;background:#fff;border-top:1px solid var(--line);border-bottom:4px solid var(--blue);padding:6px max(24px,(100vw - 1240px)/2) 18px;max-height:calc(100dvh - 76px);overflow-y:auto}
+nav.open{display:flex}nav a{font:700 1.35rem/1.2 var(--h);padding:15px 0;border-bottom:1px solid var(--line)}nav a:last-child{border-bottom:0}header .tel{margin-left:auto}.svc{gap:48px 40px}.svc article{grid-template-columns:minmax(0,180px) 1fr;gap:22px}}
 @media(max-width:940px){
 .hero .w,.yard .top,.svc,.faq,.reach .w{grid-template-columns:1fr}
 .man .w{grid-template-columns:1fr;gap:0}.man .pic{margin-inline:-24px}.man .pic img{min-height:0;aspect-ratio:1/1}
@@ -165,7 +173,7 @@ footer a{color:#fff;text-underline-offset:4px}
 footer .w{grid-template-columns:1fr 1fr}footer .w>div:first-child{grid-column:1/-1}}
 @media(max-width:640px){
 .w{width:calc(100% - 36px)}html{scroll-padding-top:76px}
-header .btn,header .tel{display:none}header .w{min-height:64px;justify-content:center}.logo img{width:214px}
+header .btn,header .tel{display:none}header .w{min-height:64px;justify-content:space-between;gap:12px}.logo{flex:0 1 auto}.logo img{width:214px}nav{padding-inline:18px;max-height:calc(100dvh - 140px)}.mb span{display:none}
 .hero .w{gap:16px}.hero p{font-size:1.0625rem}.hero .btn{flex:1 1 100%}
 .rig img{aspect-ratio:4/3;object-position:63% 50%}
 .trust ul{flex-direction:column}
@@ -186,9 +194,10 @@ footer{padding-bottom:110px}footer .w{grid-template-columns:1fr}
 <body>
 <header><div class="w">
 <a class="logo" href="#top"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@317eb7f4c116605822f3d13420f9a7fbe03f6483/hunterirrigationwelldrilling-concept/logo.svg" width="863" height="164" alt="Hunter Irrigation & Well Drilling"></a>
-<nav aria-label="Main"><a href="#yard">What's wrong?</a><a href="#services">Services</a><a href="#hunter">Hunter</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></nav>
+<nav id="nav" aria-label="Main"><a href="#yard">What's wrong?</a><a href="#services">Services</a><a href="#hunter">Hunter</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a></nav>
 <a class="tel" href="tel:+13865031650">(386) 503-1650</a>
 <a class="btn go" href="#estimate">Get a free estimate</a>
+<button class="mb" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i aria-hidden="true"></i><span aria-hidden="true">Menu</span></button>
 </div></header>
 
 <main id="top">
@@ -373,6 +382,11 @@ var P=[
 {b:"Rust or spray on the fence",w:1,h:[2,2,2,2],r:[918,218,62],z:[540,40],rust:1,s:"Sprinkler repair",t:"The head is aimed at the fence",p:"Well water with iron in it leaves orange stains wherever it dries. Turning the head or changing the nozzle stops it, and then the stain can be cleaned."},
 {b:"A spot that stays soggy",w:.87,h:[2,2,1,0],r:[766,316,64],z:[500,140],wet:1,s:"Sprinkler repair",t:"There's likely a broken line below",p:"Water is getting out before it reaches the last heads. A cracked pipe or fitting gets dug up, replaced and buried again."},
 {b:"I don't have a well yet",w:0,h:[0,0,0,0],r:[130,470,70],z:[-60,210],s:"New well",t:"Hunter can drill one",p:"He drills the irrigation well, sets the pump and ties it into your sprinklers. If you have no sprinklers yet, he can put those in too."}];
+var nav=$('#nav'),mb=$('.mb');function menu(o){nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)}
+mb.onclick=function(){menu(!nav.classList.contains('open'))};
+nav.onclick=function(e){if(e.target.closest('a'))menu(false)};
+document.addEventListener('click',function(e){if(!e.target.closest('header'))menu(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
 var box=$('.picks'),vb=[0,0,1000,560],raf,still=matchMedia('(prefers-reduced-motion:reduce)').matches,cur=0;
 function zoom(to){cancelAnimationFrame(raf);var a=vb.slice(),t0=performance.now(),d=still?1:600;(function f(t){var k=Math.min(1,Math.max(0,(t-t0)/d));k=1-Math.pow(1-k,3);vb=a.map(function(v,i){return v+(to[i]-v)*k});svg.setAttribute('viewBox',vb.join(' '));if(k<1)raf=requestAnimationFrame(f)})(t0)}
 function show(i){cur=i;var o=P[i],small=innerWidth<=640;
