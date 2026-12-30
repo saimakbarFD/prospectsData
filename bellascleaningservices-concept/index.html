@@ -201,7 +201,17 @@ footer a{display:inline-block;padding:5px 0}
 .end summary{cursor:pointer;min-height:32px}.end details a{margin-right:16px}
 .bar{display:none}
 .js .rl{opacity:0;transform:translateY(22px);transition:opacity .6s,transform .6s}.js .rl.in2{opacity:1;transform:none}
-@media(max-width:1130px){nav{display:none}}
+.mb{display:none}
+@media(max-width:1130px){
+.mb{display:grid;place-items:center;width:50px;height:50px;flex:none;padding:0;background:var(--blue);border:3px solid #fff;border-radius:50%;cursor:pointer}
+.mb i{grid-area:1/1;width:22px;height:4px;border-radius:4px;background:#fff;transition:transform .25s,opacity .2s}
+.mb i:nth-child(1){transform:translateY(-7px)}.mb i:nth-child(3){transform:translateY(7px)}
+.mb[aria-expanded=true] i:nth-child(1){transform:rotate(45deg)}.mb[aria-expanded=true] i:nth-child(2){opacity:0}.mb[aria-expanded=true] i:nth-child(3){transform:rotate(-45deg)}
+nav{position:absolute;top:calc(100% + var(--k));left:0;right:0;flex-direction:column;gap:0;background:var(--blue);border-bottom:var(--k) solid #fff;padding:10px 20px 16px;max-height:calc(100dvh - 90px);overflow:auto;visibility:hidden;opacity:0;transform:translateY(-14px);transition:opacity .2s,transform .25s,visibility .25s}
+nav.open{visibility:visible;opacity:1;transform:none}
+nav a{font:400 1.45rem/1.2 var(--hd);color:#fff;padding:15px 4px;border-top:2px dashed rgba(255,255,255,.35)}
+nav a:first-child{border:0}nav a:hover{color:var(--yel)}
+}
 @media(max-width:980px){
 .pa{width:100%;--c:0 0,100% 0,100% calc(100% - 26px),0 100%}
 .pa>.in{min-height:0;padding:34px 30px 60px}
@@ -227,7 +237,7 @@ body{padding-bottom:78px}
 .wrap{width:calc(100% - 32px)}
 header .wrap{min-height:68px;gap:12px}header .btn{display:none}
 .logo{gap:9px}.logo img:first-child{width:50px;height:50px}.logo img+img{width:112px;height:38px}
-.tel{font-size:1.02rem}
+.tel{font-size:1rem}header .wrap{gap:9px}.logo img:first-child{width:46px;height:46px}.logo img+img{width:100px;height:34px}.mb{width:48px;height:48px}
 .hero{padding:14px 0 18px}
 .pa>.in{padding:24px 20px 50px}
 .cta{width:100%}.cta .btn{flex:1 1 100%}
@@ -250,6 +260,7 @@ form{grid-template-columns:1fr}
 .bar{display:grid;grid-template-columns:1fr 1.35fr;gap:8px;position:fixed;inset:auto 0 0;z-index:60;background:var(--ink);padding:9px 12px calc(9px + env(safe-area-inset-bottom))}
 .bar .btn{min-height:52px;font-size:1.06rem;padding:8px 10px;white-space:nowrap}
 }
+@media(max-width:345px){.tel{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .rl{opacity:1;transform:none}}
 </style>
 </head>
@@ -265,9 +276,10 @@ form{grid-template-columns:1fr}
 
 <header><div class="wrap">
 <a class="logo" href="#main" aria-label="Bella's SuperClean home"><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@0a54e7435cb2b9fb5388131bf28548e4eccd8806/bellascleaningservices-concept/logo.webp" width="62" height="62" alt=""><img src="https://cdn.jsdelivr.net/gh/saimakbarFD/prospectsData@0a54e7435cb2b9fb5388131bf28548e4eccd8806/bellascleaningservices-concept/wordmark.webp" width="136" height="46" alt="Bella's SuperClean"></a>
-<nav aria-label="Main"><a href="#services">Services</a><a href="#rooms">What we clean</a><a href="#how">How it works</a><a href="#areas">Areas</a><a href="#faq">FAQ</a></nav>
+<nav aria-label="Main" id="nav"><a href="#services">Services</a><a href="#rooms">What we clean</a><a href="#how">How it works</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#faq">FAQ</a></nav>
 <a class="tel" href="tel:+12399894832">(239) 989-4832</a>
 <a class="btn" href="#estimate">Get a free estimate</a>
+<button class="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i></i><i></i><i></i></button>
 </div></header>
 
 <main id="main">
@@ -425,6 +437,11 @@ v.querySelector('.tap').textContent=on?'Bring it back':'Clean it up';
 var n=vs.filter(function(x){return x.getAttribute('aria-pressed')==='true'}).length;
 sus.classList.toggle('won',n===6);score.textContent=n===6?"All six gone. It's super clean!":n+' of 6 cleaned'})});
 q('[data-s]').forEach(function(a){a.addEventListener('click',function(){d.getElementById('s').value=a.getAttribute('data-s')})});
+var nav=d.getElementById('nav'),mb=d.querySelector('.mb');
+function menu(on){nav.classList.toggle('open',on);mb.setAttribute('aria-expanded',on);mb.setAttribute('aria-label',on?'Close menu':'Open menu')}
+mb.addEventListener('click',function(e){e.stopPropagation();menu(!nav.classList.contains('open'))});
+d.addEventListener('click',function(e){if(e.target.closest('#nav a')||!e.target.closest('#nav'))menu(false)});
+d.addEventListener('keydown',function(e){if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);mb.focus()}});
 var f=d.getElementById('ef');
 function chk(i){var ok=i.type==='tel'?/^1?\d{10}$/.test(i.value.replace(/\D/g,'')):!!i.value.trim();i.setAttribute('aria-invalid',!ok);i.parentNode.querySelector('.err').hidden=ok;return ok}
 q('#ef [required]').forEach(function(i){i.addEventListener('input',function(){if(i.getAttribute('aria-invalid')==='true')chk(i)})});
